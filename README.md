@@ -1,173 +1,66 @@
-# Aurum Cordis
+<h1 align="center">Aurum Cordis</h1>
 
-*Aurum Cordis* (“The Gold of the Heart”) is a static website that reads the alchemical **Opus Magnum** through three lenses at once: classical alchemy, orthodox Christian theology, and Jungian depth psychology.
+<p align="center"><em>The Gold of the Heart</em> · Illuminated Edition</p>
 
-![Aurum Cordis emblem](assets/diagrams/aurum-cordis.png)
+<p align="center">
+  <a href="https://mbaldwinsmith.github.io/aurum-cordis/"><img alt="Great Work · 4 stages" src="https://img.shields.io/badge/Great%20Work-4%20stages-91621B"></a>
+  <a href="https://mbaldwinsmith.github.io/aurum-cordis/pages/cross-reference.html"><img alt="Index · 29 entries" src="https://img.shields.io/badge/Index-29%20entries-35586B"></a>
+  <a href="#reading-offline"><img alt="PWA · offline reading" src="https://img.shields.io/badge/PWA-offline%20reading-285A48"></a>
+  <a href="https://mbaldwinsmith.github.io/aurum-cordis/aurum-cordis.epub"><img alt="EPUB · illustrated" src="https://img.shields.io/badge/EPUB-illustrated-882C44"></a>
+</p>
 
-## Why this project exists
+<p align="center">
+  <a href="https://mbaldwinsmith.github.io/aurum-cordis/"><img width="260" src="epub-build/OEBPS/images/cover.jpg" alt="Aurum Cordis — The Philosopher’s Stone and the Word Made Flesh, by Mark Oriel. A golden cross encircled by an ouroboros."></a>
+</p>
 
-Most modern summaries flatten alchemy into either chemistry history or esoteric mysticism. This project instead treats alchemy as a symbolic grammar for transformation and puts it in structured dialogue with:
+<p align="center"><strong><a href="https://mbaldwinsmith.github.io/aurum-cordis/">Read online</a> &nbsp; ✦ &nbsp; <a href="https://mbaldwinsmith.github.io/aurum-cordis/aurum-cordis.epub">Download the EPUB</a></strong></p>
 
-- Patristic and classical Christian theology,
-- Scriptural exegesis,
-- Jung’s account of individuation and the unconscious.
+*What becomes of the alchemist when the work is done? He has given his attention to the metals in his furnace. Something has happened, meanwhile, to his heart.*
 
-The result is a long-form, chaptered reading experience designed for careful study rather than quick reference.
+## The Great Work
 
-## What’s in the site
+*Aurum Cordis* is an illustrated Christian reading of the alchemical *Opus Magnum*. Scripture, the Church Fathers and the depth psychology of C. G. Jung meet in the strange company of a black sun, a white rose and a phoenix rising from the fire.
 
-### Core sequence (the Great Work)
+Begin with [Prima Materia](https://mbaldwinsmith.github.io/aurum-cordis/pages/prima-materia.html), the raw material of the Work, or enter through one of its four colours.
 
-- **Foundations:** Prima Materia, Four Elements, Tria Prima, Seven Metals
-- **Stages:** Nigredo, Albedo, Citrinitas, Rubedo
-- **Synthesis:** Philosopher’s Stone, Opus Magnum
-- **Context:** Jung & Alchemy, Sophia · Wisdom at the Table
-- **Epilogue:** The Multiplication of Gold · From Theosis to Hospitality
+<p align="center">
+  <a href="https://mbaldwinsmith.github.io/aurum-cordis/pages/nigredo.html"><img width="22%" src="assets/plates/nigredo.webp" alt="Nigredo · Blackening"></a>
+  <a href="https://mbaldwinsmith.github.io/aurum-cordis/pages/albedo.html"><img width="22%" src="assets/plates/albedo.webp" alt="Albedo · Whitening"></a>
+  <a href="https://mbaldwinsmith.github.io/aurum-cordis/pages/citrinitas.html"><img width="22%" src="assets/plates/citrinitas.webp" alt="Citrinitas · Yellowing"></a>
+  <a href="https://mbaldwinsmith.github.io/aurum-cordis/pages/rubedo.html"><img width="22%" src="assets/plates/rubedo-phoenix.webp" alt="Rubedo · Reddening"></a>
+</p>
 
-### Reference appendices
+<p align="center"><em>Nigredo &nbsp; ✦ &nbsp; Albedo &nbsp; ✦ &nbsp; Citrinitas &nbsp; ✦ &nbsp; Rubedo</em></p>
 
-- **Cross-Reference Index** (`pages/cross-reference.html`): filterable theological/Jungian/scriptural index driven by JSON data.
+In [Sophia](https://mbaldwinsmith.github.io/aurum-cordis/pages/sophia.html), Wisdom lays her table and sends her servants into the streets. By the [epilogue](https://mbaldwinsmith.github.io/aurum-cordis/pages/epilogue.html), we find ourselves in an English pub at closing time, wondering what an hour of silent prayer might have to do with fetching somebody a chair.
 
-![Opus Magnum diagram](assets/diagrams/opus-magnum.png)
+For closer study, follow a symbol through the [cross-reference index](https://mbaldwinsmith.github.io/aurum-cordis/pages/cross-reference.html) or consult the [sources and editorial notes](sources.md). Four signs in the text distinguish doctrine, history, analogy and meditation.
 
-## Design and implementation
+## Reading offline
 
-This is a **no-build** web project:
+Install the web app from your browser or simply open the book and wait for **Ready to read offline**. Chapters, search, the index and illustrations travel with you. Full-resolution plates and external sources need a connection.
 
-- HTML pages in `/` and `/pages`
-- Shared styling in `css/base.css`, `css/components.css`, `css/animations.css`
-- Per-page styling in `css/pages/`
-- Lightweight vanilla JavaScript in `js/main.js`
-- Content/data assets in `assets/` and `data/`
+Use **Aa** to change the type, spacing or page colour. Bookmarks and reading position stay in your browser. For an e-reader, download the illustrated EPUB while online.
 
-### Front-end behavior
+<details>
+<summary><strong>Running and maintaining the edition</strong></summary>
 
-The JavaScript layer provides:
+The site uses HTML, CSS and vanilla JavaScript. Run `python3 -m http.server 8000` from the repository root and open [localhost:8000](http://localhost:8000). GitHub Pages serves the root of `main`.
 
-- scroll-triggered reveal animations,
-- smooth anchor scrolling,
-- active nav highlighting,
-- dropdown and mobile nav behavior,
-- lazy background and image loading,
-- optional page-specific interactions.
+Edit the chapters in `pages/` and the index in `data/cross-reference.json`. The EPUB draws its prose from the site. Regenerate the offline cache whenever a cached file changes, and commit the updated worker with the edition.
 
-## The reading edition
-
-Use **Contents** for chapters and local headings, **Search** for the complete text including notes, **Saved** for bookmarks and **Aa** to adjust the reading surface. Bookmarks, progress and preferences stay in browser storage. The [editorial register](sources.md) records what has been checked, what has been recast as meditation and which print references remain open.
-
-Serve over HTTPS or localhost to enable installation. After the first successful offline preparation, chapters, fonts, search, the cross-reference index and the smaller plates work without a connection. The EPUB, external sources and original-resolution illustrations are fetched on demand. Previously installed editions update after the old tabs close. Use the browser’s installation menu if no install button is available.
-
-### Maintaining the edition
-
-Edit the HTML chapters and index JSON first. The browser and the book share the same prose. The EPUB uses reflowable entries for wide tables, the written explanations of interactive diagrams, static chapter links, and compressed plates. The original engraving files remain in the project.
-
-From the repository root, with Python 3, beautifulsoup4, lxml, playwright, Chromium and ImageMagick available, run the following commands. Regenerate web plates only when artwork changes. Set CHROMIUM to override the Playwright executable and EPUBCHECK_JAR to the path of EPUBCheck.
+The scripts use Python 3, Beautiful Soup, lxml, Playwright, Chromium and ImageMagick. Set `EPUBCHECK_JAR` to the EPUBCheck JAR and optionally `CHROMIUM` to a browser executable.
 
 ```sh
-sh scripts/illustrations.sh
-python scripts/book.py
+sh scripts/illustrations.sh  # Only when the original artwork changes
+python3 scripts/book.py
 java -jar "$EPUBCHECK_JAR" aurum-cordis.epub
-python scripts/offline.py
-python scripts/check.py
+python3 scripts/offline.py
+python3 scripts/check.py
 ```
 
-Keep the regenerated worker in the same release as changed pages. Its cache version includes the contents of each offline file. The existing front matter carries the book’s original author name, Mark Oriel. The web edition retains the existing website credit.
+[Repository licence](LICENSE) · [EPUB imprint](epub-build/OEBPS/xhtml/copyright.xhtml)
 
-## Project structure
+</details>
 
-```text
-aurum-cordis/
-├── index.html
-├── pages/
-│   ├── prima-materia.html
-│   ├── four-elements.html
-│   ├── sulphur-mercury-salt.html
-│   ├── seven-metals.html
-│   ├── nigredo.html
-│   ├── albedo.html
-│   ├── citrinitas.html
-│   ├── rubedo.html
-│   ├── philosophers-stone.html
-│   ├── opus-magnum.html
-│   ├── jung.html
-│   ├── bibliography.html
-│   └── cross-reference.html
-├── css/
-│   ├── base.css
-│   ├── components.css
-│   ├── animations.css
-│   └── pages/
-├── js/
-│   ├── main.js
-│   ├── diagrams.js
-│   └── search.js
-├── data/
-│   └── cross-reference.json
-└── assets/
-    ├── icons/
-    └── diagrams/
-```
-
-## Run locally
-
-Because there is no build step, you can serve the project with any static file server.
-
-### Python
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open: <http://localhost:8000>
-
-### Node (optional)
-
-```bash
-npx serve .
-```
-
-## Deploy
-
-The repository is structured for straightforward GitHub Pages deployment:
-
-1. Push to your GitHub repository.
-2. Enable **Pages** in repo settings.
-3. Set source to the default branch root.
-
-## Using diagrams in documentation and pages
-
-The `/assets/diagrams/` directory contains reusable thematic artwork suitable for:
-
-- hero figures,
-- chapter headers,
-- README/documentation visuals,
-- teaching materials.
-
-Suggested highlights:
-
-- `assets/diagrams/prima-materia.png`
-- `assets/diagrams/nigredo.png`
-- `assets/diagrams/albedo.png`
-- `assets/diagrams/citrinitas.png`
-- `assets/diagrams/rubedo-phoenix.png`
-- `assets/diagrams/philosophers-stone.png`
-
-![Philosopher's Stone diagram](assets/diagrams/philosophers-stone.png)
-
-## Editorial posture
-
-This project is explicitly confessional and interpretive.
-
-- It does **not** present all alchemical traditions as equivalent.
-- It does **not** reduce theology to psychology.
-- It does **not** claim historical alchemy was “secretly modern chemistry.”
-
-Instead, it offers a comparative reading framework for symbolic theology, spiritual formation, and historical alchemical language.
-
-## License
-
-See [LICENSE](LICENSE).
-
----
-
-*Ora et Labora et Lege*
+<p align="center"><em>Ora et Labora et Lege</em></p>
