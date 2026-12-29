@@ -5,6 +5,7 @@
 }
 .epilogue .folio { background:radial-gradient(ellipse at 50% 38%,#502016 0%,#23120d 45%,transparent 78%) }
 .folio-seal {width:clamp(8rem,19vw,13rem);height:auto;filter:drop-shadow(0 0 26px #dfad3530)}
+.epilogue .folio-seal { aspect-ratio: auto; }
 .folio-label { font:1rem var(--font-label);color:var(--color-sulphur-light);letter-spacing:.18em;margin:2rem 0 1rem }
 .folio .hero__title {font-size:clamp(2.35rem,6vw,5.5rem);line-height:1.1;text-wrap:balance;margin:auto}
 .folio .hero__subtitle {margin:1rem auto 0;font-style:italic;font-size:clamp(1.35rem,3vw,1.8rem)}
