@@ -43,3 +43,5 @@ html[data-paper="light"] .triangle-wrapper .triangle-svg {
 .triangle-svg text[font-size="10"] {font-size:12px;letter-spacing:1px}
 .triangle-svg text[font-size="9"] {font-size:11px}
 .triangle-svg text[font-style="italic"] {font-size:15px}
+/* Zoom around the reading point without animating the geometry underneath it. */
+.plate-window, .plate-window > :is(svg,img) {transition:none!important;scroll-behavior:auto}

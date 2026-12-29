@@ -42,7 +42,7 @@
       plus.disabled = zoom === 4;
     }
     minus.onclick = () => scale(zoom - 1);
-    plus.onclick = () => scale(zoom + 1);
+    plus.onclick = () => scale(Math.floor(zoom) + 1);
     fit.onclick = () => scale(1);
     close.onclick = () => viewer.close();
     viewer.onclose = () => frame.replaceChildren();
@@ -51,7 +51,7 @@
     };
     viewer.addEventListener('keydown', (event) => {
       if (event.ctrlKey || event.metaKey || event.altKey) return;
-      if (event.key === '+' || event.key === '=') scale(zoom + 1);
+      if (event.key === '+' || event.key === '=') scale(Math.floor(zoom) + 1);
       if (event.key === '-') scale(zoom - 1);
     });
 
@@ -92,7 +92,7 @@
         frame.replaceChildren(copy);
         caption.textContent = name;
         viewer.showModal();
-        scale(!raster && innerWidth < 500 ? 2 : 1);
+        scale(!raster && innerWidth < 500 ? 1.36 : 1);
       });
     });
   };
