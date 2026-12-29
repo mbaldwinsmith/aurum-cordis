@@ -89,3 +89,7 @@
   color: var(--color-vellum-dark);
   background: var(--color-bg-surface);
 }
+
+.vitriol-feature__acronym, .vitriol-letter__initial { color: #9cc6a0; }
+.vitriol-feature__acronym { font-size: clamp(1.25rem, 6vw, 3.4rem); letter-spacing: .12em; }
+.vitriol-letters { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }

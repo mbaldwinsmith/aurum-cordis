@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +13,13 @@
   <link rel="stylesheet" href="../css/animations.css" />
   <link rel="stylesheet" href="../css/components.css" />
   <link rel="stylesheet" href="../css/pages/philosophers-stone.css" />
-  <link rel="icon" type="image/png" href="../assets/diagrams/aurum-cordis.png" />
+  <link rel="icon" type="image/png" href="../assets/icon-192.png" />
+  <link rel="canonical" href="https://mbaldwinsmith.github.io/aurum-cordis/pages/philosophers-stone.html" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#16100b" />
+  <link rel="apple-touch-icon" href="../assets/icon-192.png" />
+  <link rel="stylesheet" href="../css/edition.css" />
+  <link rel="stylesheet" href="../css/reader.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -23,8 +29,8 @@
   <nav class="nav" aria-label="Site navigation">
     <div class="nav__inner">
       <a href="../index.html" class="nav__brand" aria-label="Aurum Cordis — Home">
-        <img class="nav__sigil" src="../assets/diagrams/aurum-cordis.png" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
-        <div class="nav__title">Aurum Cordis<span>The Golden Heart</span></div>
+        <img class="nav__sigil" src="../assets/plates/aurum-cordis-small.webp" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
+        <div class="nav__title">Aurum Cordis<span>The Gold of the Heart</span></div>
       </a>
       <button class="nav__hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
         <span class="nav__hamburger-line"></span>
@@ -61,11 +67,13 @@
 
         <li class="nav__dropdown">
           <button class="nav__link nav__dropdown-toggle" aria-haspopup="true" aria-expanded="false">
-            Reference <span class="nav__chevron" aria-hidden="true">▾</span>
+            Further reading <span class="nav__chevron" aria-hidden="true">▾</span>
           </button>
           <ul class="nav__dropdown-menu" role="list">
             <li><a href="opus-magnum.html" class="nav__dropdown-link">Opus Magnum</a></li>
             <li><a href="jung.html" class="nav__dropdown-link">Jung &amp; Alchemy</a></li>
+            <li><a href="sophia.html" class="nav__dropdown-link">Sophia</a></li>
+            <li><a href="epilogue.html" class="nav__dropdown-link">Epilogue</a></li>
             <li><a href="bibliography.html" class="nav__dropdown-link">Bibliography</a></li>
             <li><a href="cross-reference.html" class="nav__dropdown-link">Index</a></li>
           </ul>
@@ -76,7 +84,8 @@
 
   <!-- Hero -->
   <section class="lap-hero" aria-labelledby="lap-title">
-      <img class="ouroboros-emblem animate-on-scroll" src="../assets/diagrams/philosophers-stone.png" alt="Ouroboros — the serpent devouring its own tail: the Philosopher's Stone as the beginning that is also the end" fetchpriority="high" decoding="async" />
+      <div class="lap-hero__content">
+      <img class="ouroboros-emblem animate-on-scroll" src="../assets/plates/philosophers-stone.webp" data-full="../assets/diagrams/philosophers-stone.png" alt="Ouroboros — the serpent devouring its own tail: the Philosopher's Stone as the beginning that is also the end" fetchpriority="high" decoding="async" />
 
       <p class="hero__eyebrow animate-on-scroll delay-1">The End and the Beginning</p>
       <h1 class="hero__title animate-on-scroll delay-2" id="lap-title">The Philosopher’s Stone</h1>
@@ -87,34 +96,24 @@
     </div>
   </section>
 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1">
 
     <!-- ── Task 8.1: Alchemical Theory ── -->
     <section class="section" id="alchemical-theory" aria-labelledby="theory-title">
       <div class="container container--narrow">
 
         <p class="page-header__eyebrow animate-on-scroll">Alchemical Theory</p>
-        <h2 id="theory-title" class=" section-heading section-heading--smanimate-on-scroll">
+        <p class="register"><a href="../index.html#intro-title">❧ History</a></p>
+        <h2 id="theory-title" class=" section-heading section-heading--sm animate-on-scroll">
           The Stone That Is Not a Stone
         </h2>
 
         <!-- Lapis noster quote -->
         <div class="lapis-quote animate-on-scroll">
-          <p class="lapis-quote__source">Rosarium Philosophorum, c. 1550</p>
+          <p class="lapis-quote__source">A paradox for contemplation</p>
           <p class="lapis-quote__latin">“Lapis noster non est lapis”</p>
           <p class="lapis-quote__translation">“Our stone is not a stone”</p>
-          <p class="lapis-quote__commentary">
-            This paradox, repeated in varying forms across centuries of alchemical writing,
-            is not an evasion but a precision. The alchemists were at pains to insist that
-            the <span class="latin">Lapis Philosophorum</span> is not a material object that
-            can be found lying on the ground, purchased, stored on a shelf.
-            It is a substance in the alchemical sense — a <em>perfected principle</em>,
-            a quality of transmutation that cannot be contained in any merely physical description.
-            It is found everywhere and found by almost no one. It costs nothing and costs everything.
-            Every person has encountered it and almost no one has recognised it.
-            The paradox is the point: what cannot be grasped by ordinary categories
-            can only be indicated by the collision of ordinary categories against each other.
-          </p>
+          <p class="lapis-quote__commentary">For many alchemists, the Stone was a substance to be made and tested in the workshop. In the reading offered here it is also a paradox. It costs nothing and costs everything. We have walked past it a hundred times on the way to look for it.</p>
         </div>
 
         <div class="content-prose content-prose--full animate-on-scroll">
@@ -138,28 +137,9 @@
         </div>
 
         <div class="content-prose content-prose--full animate-on-scroll" style="margin-top:var(--space-4);">
-          <h3>Three Grades and the Universal Medicine</h3>
-          <p>
-            The alchemical tradition distinguished three grades of the Stone, corresponding to
-            the three levels of the work’s completion. The <strong>white stone</strong>
-            (<span class="latin">lapis albus</span>) is the achievement of Albedo —
-            able to transmute base metals into silver, the lesser work. The <strong>red stone</strong>
-            (<span class="latin">lapis rubeus</span>) is the achievement of Rubedo —
-            able to transmute into gold, the greater work. Above both is the
-            <strong>universal medicine</strong> (<span class="latin">medicina universalis</span>),
-            the Stone in its fullest development: not merely a transmuting agent for metals
-            but a healing principle for all things — the <span class="latin">Elixir Vitae</span>
-            (Elixir of Life), the <span class="latin">Alkahest</span> (Universal Solvent),
-            the <span class="latin">Panacea</span>.
-          </p>
-          <p>
-            These three grades suggest an important theological point: the Stone does not operate
-            at only one level. It works on matter, but also on soul, and also on spirit.
-            The Christian theologian recognises here the triple effect of grace: sanctification
-            (the working on disordered passions), illumination (the working on the darkened mind),
-            and union (the direct participation in the divine life). Three grades of one tincture;
-            one tincture at three depths.
-          </p>
+          <h3>Silver, Gold and the Hope of Healing</h3>
+          <p>The white stone was sought for silver, the red for gold. Alongside the dream of transmutation we find the hope of a medicine capable of preserving life. There is a world of difference between longing to fill a purse and longing to keep a loved one alive through the winter.</p>
+          <p>Set these hopes beside the old Christian language of purification, illumination and union. What would it mean to long for the healing of a friendship as earnestly as an alchemist longed for gold?</p>
         </div>
 
       </div>
@@ -170,61 +150,59 @@
       <div class="container container--narrow">
 
         <p class="page-header__eyebrow animate-on-scroll">Christian Theological Correlates</p>
-        <h2 id="christian-title" class=" section-heading section-heading--smanimate-on-scroll">
+        <p class="register"><a href="../index.html#intro-title">◇ Analogy</a></p>
+        <h2 id="christian-title" class=" section-heading section-heading--sm animate-on-scroll">
           Christ as <span class="latin">Lapis</span>: The Stone the Builders Rejected
         </h2>
 
         <!-- Comparison table -->
-        <p class="animate-on-scroll" style="font-size:var(--text-sm); color:var(--lap-text); margin-bottom:var(--space-4);">
-          The identification of Christ with the Philosopher’s Stone is not a modern imposition.
-          It runs through the Christian alchemical tradition from its earliest sources:
-        </p>
+        <p class="animate-on-scroll" style="font-size:var(--text-sm); color:var(--lap-text); margin-bottom:var(--space-4);">Put these texts side by side. The biblical cornerstone, the philosopher’s medicine and the blood of the pelican come from different worlds. In the last column I ask where their images might meet.</p>
 
         <div class="animate-on-scroll" style="overflow-x:auto;">
           <table class="stone-table" aria-label="The Philosopher's Stone in Christian sources">
             <thead>
               <tr>
                 <th>Source</th>
-                <th>Identification</th>
-                <th>Key Text / Image</th>
+                <th>Theme</th>
+                <th>Text and reflection</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>Psalm 118:22</td>
+                <td>Psalm 118:22–23</td>
                 <td>The rejected stone becomes the cornerstone</td>
-                <td>“The stone the builders rejected has become the cornerstone; the Lord has done this.” Applied to Christ in Matthew 21:42 and 1 Peter 2:7.</td>
+                <td>Jesus cites the psalm in Matthew 21:42. Compare 1 Peter 2:4–7. The builders have held the stone in their hands and thrown it away.</td>
               </tr>
               <tr>
                 <td>Zosimos of Panopolis (c. 300 AD)</td>
-                <td>The Stone as the divine man who descends and ascends</td>
-                <td>In his visions, Zosimos describes a figure — half divine, half suffering — who undergoes dismemberment and resurrection. Early Christians read this as a figure of Christ. He is the oldest surviving alchemical writer.</td>
+                <td>A priest’s ordeal in a vision</td>
+                <td>Dismemberment and transformation give the vision its terrible force. A Christian may think of the Passion. That comparison belongs to this reading.</td>
               </tr>
               <tr>
-                <td><span class="latin">Aurora Consurgens</span> (c. 13th c., attr. Aquinas)</td>
-                <td>Wisdom / Lapis identified with the bride of the Song of Songs and with Christ</td>
-                <td>This extraordinary text weaves alchemical and biblical imagery together with explicit christological intent. Whether Aquinas wrote it remains contested; its theology is unmistakably Christian and high medieval.</td>
+                <td><em>Aurora Consurgens</em> (Zürich, Ms. Rh. 172, fifteenth century)</td>
+                <td>The imagery of Wisdom</td>
+                <td>Biblical and alchemical images meet here. The old attribution to Aquinas is uncertain. The manuscript date belongs to this witness.</td>
               </tr>
               <tr>
                 <td>John of Rupescissa (c. 1350)</td>
-                <td>The Quintessence as the “heavenly” body of Christ</td>
-                <td>In <span class="latin">De Consideratione Quintae Essentiae</span>, Rupescissa identified the alchemical quintessence with the glorified body of Christ and with the Eucharist — the body that feeds and heals.</td>
+                <td>The search for a medicine</td>
+                <td>A Franciscan’s search for a preserving quintessence invites us to ask what sort of healing a mortal body needs. His medical project and Eucharistic faith are distinct subjects.</td>
               </tr>
               <tr>
-                <td>Thomas Aquinas, <span class="latin">Adoro Te Devote</span></td>
-                <td>Christ in the Eucharist as universal tincture</td>
-                <td>“A single drop, for sinners spilled, / Is ransom for a world from guilt and woe.” The <span class="latin">multiplicatio</span> of the Stone in sacramental language: infinite power in the smallest quantity.</td>
+                <td><em>Adoro te devote</em>, traditionally attributed to Aquinas</td>
+                <td>The pelican’s blood</td>
+                <td>A single drop in stanza six prompts our comparison with the Stone. The prayer is addressed to Christ.</td>
               </tr>
               <tr>
-                <td>Martin Luther (1518, <span class="latin">Operationes in Psalmos</span>)</td>
-                <td>The rejected stone as the Word of God</td>
-                <td>Luther’s early lectures on Psalm 118 develop the rejected-cornerstone theme extensively, identifying the Lapis with the Gospel itself: cheap and available to all, yet despised by the wise and powerful.</td>
+                <td>1 Corinthians 10:16–17</td>
+                <td>One bread, one body</td>
+                <td>Paul directs our attention to communion. The many who share the one bread are gathered into one body.</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <div class="divider animate-on-scroll"><span class="divider__glyph">💎</span></div>
+        <div class="divider animate-on-scroll"><span class="divider__glyph">✦</span></div>
 
         <!-- Rejected cornerstone -->
         <div class="content-prose content-prose--full animate-on-scroll">
@@ -245,7 +223,7 @@
             It is found by the poor in spirit, the humble seeker, the person who has been through
             enough Nigredo to stop trusting their own categories.
             Peter pushes the metaphor further: “a living stone — rejected by humans but chosen by God”
-            (1 Peter 2:4); and “the stone the builders rejected has become the cornerstone” (1 Peter 2:7).
+            (1 Peter 2:4 · NIV); and “the stone the builders rejected has become the cornerstone” (1 Peter 2:7 · NIV).
             The rejected stone does not merely survive rejection. Rejection is the condition of its
             becoming the cornerstone.
           </p>
@@ -256,10 +234,10 @@
           and precious to him — you also, like living stones, are being built into
           a spiritual house to be a holy priesthood, offering spiritual sacrifices
           acceptable to God through Jesus Christ.
-          <cite>1 Peter 2:4–5</cite>
+          <cite>1 Peter 2:4–5 · NIV</cite>
         </blockquote>
 
-        <div class="divider animate-on-scroll"><span class="divider__glyph">💎</span></div>
+        <div class="divider animate-on-scroll"><span class="divider__glyph">✦</span></div>
 
         <!-- Hidden treasure & pearl -->
         <div class="content-prose content-prose--full animate-on-scroll">
@@ -291,30 +269,22 @@
           Again, the kingdom of heaven is like a merchant looking for fine pearls.
           When he found one of great value, he went away and sold everything he had
           and bought it.”
-          <cite>Matthew 13:44–46</cite>
+          <cite>Matthew 13:44–46 · NIV</cite>
         </blockquote>
 
-        <div class="divider animate-on-scroll"><span class="divider__glyph">💎</span></div>
+        <div class="divider animate-on-scroll"><span class="divider__glyph">✦</span></div>
 
         <!-- Leaven -->
         <div class="content-prose content-prose--full animate-on-scroll">
           <h3>III. The Kingdom as Leaven: <span class="latin">Fermentatio</span> in the World</h3>
           <p>
             “The kingdom of heaven is like leaven that a woman took and hid in three measures
-            of flour, till it was all leavened” (Matthew 13:33). This is the <span class="latin">fermentatio</span>
+            of flour, till it was all leavened” (Matthew 13:33 · ESV). This is the <span class="latin">fermentatio</span>
             quality of the Stone in Gospel language: a small, hidden, seemingly negligible quantity
             that works through the whole mass by contact, transforming without being transformed,
             spreading without being spread thin.
           </p>
-          <p>
-            The parable of the leaven is a description of how the Kingdom — which is to say, how
-            grace — works. It does not operate by force, by proclamation, by visible imposition.
-            It operates by the hidden contact of a transforming principle with the material it
-            enters. The Church embedded in culture, the Christian embedded in a community,
-            the saint whose quality of presence leavens the whole group — these are the Stone
-            at work, the <span class="latin">fermentatio</span> proceeding as it was designed to:
-            quietly, pervasively, irreversibly.
-          </p>
+          <p>The Church embedded in a neighbourhood, the neighbour who remembers the bereaved long after everyone else has forgotten — here are quiet ways the Kingdom can grow. There is a time to speak the good news aloud and a time to knead it into the dough.</p>
         </div>
 
       </div>
@@ -325,40 +295,16 @@
       <div class="container container--narrow">
 
         <p class="page-header__eyebrow animate-on-scroll">Theological Synthesis</p>
-        <h2 id="grace-title" class=" section-heading section-heading--smanimate-on-scroll">
+        <p class="register"><a href="../index.html#intro-title">◇ Analogy</a></p>
+        <h2 id="grace-title" class=" section-heading section-heading--sm animate-on-scroll">
           Grace as Universal Tincture
         </h2>
 
         <div class="tincture-panel animate-on-scroll">
           <h3 class="tincture-panel__title"><span class="latin">Gratia perficit naturam</span></h3>
-          <p class="tincture-panel__body">
-            Aquinas’s axiom — “grace perfects nature” (<span class="latin">gratia perficit naturam</span>,
-            <span class="latin">Summa Theologiae</span> I, q. 1, a. 8) — is the theological
-            equivalent of the alchemical principle of the Lapis as tincture. The tincture does not
-            destroy the metal it enters; it elevates it, perfects it, brings it to the fullness of
-            what it was always capable of being. The base metal does not cease to be metal when it
-            becomes gold; it becomes the most excellent form of what it always was.
-          </p>
-          <p class="tincture-panel__body">
-            Grace does not destroy human nature but perfects it. The graced human being is not
-            less human — not a ghost or an angel or something post-human — but <em>more</em> human:
-            more genuinely rational, more genuinely free, more genuinely loving than the ungrace
-            state can achieve. The theological tradition from Aquinas through to John Paul II’s
-            theology of the body insists that grace is not the imposition of a foreign principle
-            onto human nature but the activation of what human nature most deeply is.
-            The gold was always latent in the lead; grace makes the latency actual.
-          </p>
-          <p class="tincture-panel__body">
-            This has profound implications for how the Christian reads the Philosopher’s Stone.
-            The Stone is not magic — not the imposition of a miraculous external power on an
-            inert passive recipient. It is the intensification of what was already there, the
-            perfection of the inherent goodness of creation by its Creator’s own life communicated.
-            When the Stone touches base metal, it is not introducing something entirely alien.
-            It is introducing the metal to itself — to the gold it was always capable of being,
-            to the form that was always its own truest form. “I came that they may have life,
-            and have it abundantly” (John 10:10). Not a different life. Abundant life.
-            The same life, raised to its highest power.
-          </p>
+          <p class="tincture-panel__body">Aquinas writes that grace perfects nature (<em>Summa Theologiae</em> I, q. 1, a. 8, reply 2). In that passage he is defending the use of reason in theology. I think of the alchemist holding up a piece of burnished metal. The metal has lost none of its solidity in acquiring a lustre.</p>
+          <p class="tincture-panel__body">But here the image must yield. No amount of polishing could give the metal a share in the life of the sun. Grace is God’s free gift of a share in his own life, beyond the powers and claims of any creature.</p>
+          <p class="tincture-panel__body">The more deeply we receive this gift, the more fully human we become. The hands which once closed over the gold are free at last to give it away. Here, perhaps, is the abundant life of which Jesus speaks (John 10:10).</p>
         </div>
 
       </div>
@@ -369,7 +315,8 @@
       <div class="container container--narrow">
 
         <p class="page-header__eyebrow animate-on-scroll">Jungian Dimension</p>
-        <h2 id="jung-title" class=" section-headinganimate-on-scroll">
+        <p class="register"><a href="../index.html#intro-title">◇ Analogy</a></p>
+        <h2 id="jung-title" class=" section-heading animate-on-scroll">
           The <span class="latin">Lapis</span> as the Self: The Centre That Was Always There
         </h2>
 
@@ -419,12 +366,8 @@
         </div>
 
         <div class="epigraph animate-on-scroll">
-          <p class="epigraph__text">
-            “The self is not only the centre but also the whole circumference
-            which embraces both conscious and unconscious;
-            it is the centre of this totality, just as the ego is the centre of the conscious mind.”
-          </p>
-          <p class="epigraph__source">C.G. Jung, <span class="latin">Psychology and Alchemy</span>, CW 12, §44</p>
+          <p class="epigraph__text">What if the treasure for which I have crossed the world lies at the feet of the neighbour I passed this morning?</p>
+          <p class="epigraph__source">Aurum Cordis · The hidden treasure</p>
         </div>
 
       </div>
@@ -434,11 +377,8 @@
     <section class="section section--sm">
       <div class="container container--narrow">
         <div class="transition-panel animate-on-scroll">
-          <p class="transition-panel__text">
-            The Stone has been named. Now the map of the Great Work — the full Opus Magnum
-            set out in its seven metals and planetary correspondences — awaits.
-          </p>
-          <a href="seven-metals.html" class="transition-panel__arrow" aria-label="Continue to the Seven Metals">→</a>
+          <p class="transition-panel__text">Having seen the Stone, let us look again at the whole Work, from the first matter to the last, and back again.</p>
+          <a href="opus-magnum.html" class="transition-panel__arrow" aria-label="Continue to The Opus Magnum">→</a>
         </div>
       </div>
     </section>
@@ -458,18 +398,11 @@
           </div>
           <div class="footnote" id="fn-2">
             <span class="footnote__number">2</span>
-            <span>On Zosimos of Panopolis, see Michèle Mertens’ critical edition of the Greek fragments
-            in <em>Les alchimistes grecs</em>, vol. 4 (1995). On the Christian resonances in Zosimos,
-            see C.G. Jung, <em>Psychology and Alchemy</em>, CW 12, §§455–553, and
-            Garth Fowden, <em>The Egyptian Hermes</em> (1986), ch. 6.</span>
+            <span>Zosimos, <em>Visions</em>. See the text, translation and commentary held by the Oxford University Research Archive. The reading alongside the Passion is ours.</span>
           </div>
           <div class="footnote" id="fn-3">
             <span class="footnote__number">3</span>
-            <span>The <span class="latin">Aurora Consurgens</span>: critical edition with commentary by
-            Marie-Louise von Franz, <em>Aurora Consurgens: A Document Attributed to Thomas Aquinas</em>
-            (1966). The attribution to Aquinas is rejected by most modern scholars but the text’s
-            theological sophistication is generally acknowledged. On John of Rupescissa,
-            see Leah DeVun, <em>Prophecy, Alchemy, and the End of Time</em> (2009).</span>
+            <span><em>Aurora Consurgens</em>, Zürich, Zentralbibliothek, Ms. Rh. 172. For John of Rupescissa see Lawrence Principe, <em>The Secrets of Alchemy</em>, on his medical hopes in an apocalyptic age.</span>
           </div>
           <div class="footnote" id="fn-4">
             <span class="footnote__number">4</span>
@@ -481,10 +414,7 @@
           </div>
           <div class="footnote" id="fn-5">
             <span class="footnote__number">5</span>
-            <span>Jung on the Lapis and the Self: <em>Psychology and Alchemy</em>, CW 12, §§44, 455–553;
-            <em>Mysterium Coniunctionis</em>, CW 14, §§790–792. The childhood stone memory is in
-            C.G. Jung, <em>Memories, Dreams, Reflections</em>, ed. A. Jaffé (1962), ch. 1.
-            For commentary, see Edward Edinger, <em>Ego and Archetype</em> (1972), ch. 9.</span>
+            <span>For the Stone as a psychological symbol see C.G. Jung, <em>Psychology and Alchemy</em> (Collected Works 12). For autobiographical reflections see <em>Memories, Dreams, Reflections</em>, edited by Aniela Jaffé.</span>
           </div>
         </div>
       </div>
@@ -493,12 +423,10 @@
   </main>
 
   <footer class="site-footer">
-    <img class="site-footer__sigil" src="../assets/diagrams/aurum-cordis.png" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+    <img class="site-footer__sigil" src="../assets/plates/aurum-cordis-small.webp" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async" />
     <p class="site-footer__latin"><em>Ora et Labora et Lege</em></p>
     <ul class="site-footer__links" role="list">
       <li><a href="../index.html" class="site-footer__link">Home</a></li>
-      <li><a href="rubedo.html" class="site-footer__link">← Rubedo</a></li>
-      <li><a href="seven-metals.html" class="site-footer__link">Next: Seven Metals →</a></li>
       <li><a href="bibliography.html" class="site-footer__link">Bibliography</a></li>
         <li><a href="cross-reference.html" class="site-footer__link">Index</a></li>
     </ul>
@@ -507,5 +435,9 @@
 
   <button class="scroll-to-top" aria-label="Scroll to top of page">&#8593;</button>
   <script src="../js/main.js"></script>
+  <script src="../js/diagrams.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/reader.js"></script>
+  <script src="../js/offline.js"></script>
 </body>
 </html>

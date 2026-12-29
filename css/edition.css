@@ -1,0 +1,45 @@
+.register {display:block;text-align:center;color:var(--color-sulphur-light);font: .95rem/1.6 var(--font-label);letter-spacing:.08em;margin:0 auto 1rem}
+.register a,.guide dt {color:inherit}
+.guide {border-block:1px solid #be9f535e;padding-block:1.5rem;margin:2rem 0}
+.guide dt {font-family:var(--font-label);color:var(--color-sulphur-light);font-size:1rem}
+.guide dd {margin:0 0 1em}
+.guide dd:last-child {margin-bottom:0}
+.triangle-svg text {font-family:var(--font-label)}
+.triangle-svg text[font-size="17"] {font-family:NotoSansSymbols,serif}
+.downloads {display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1rem;padding:1rem}
+.downloads button {font:inherit;color:inherit;background:none;border:1px solid currentColor;border-radius:4px;padding:.4em .8em;cursor:pointer}
+.downloads a {text-decoration:underline;text-underline-offset:.25em}
+.downloads small {display:block;flex-basis:100%;text-align:center;font-size:1rem}
+@media (scripting: none) {
+  .results-meta, .filter-bar, .empty-state, .wheel-info__prompt, .wheel-invitation {display:none!important}
+  .wheel-info__panel {display:block!important}
+}
+@media (max-width: 680px) {
+  section.hero { min-height: min(78svh, 46rem); }
+  .nav__title span, .hero__eyebrow, .stage-indicator__name {color:#efd689}
+}
+@media (max-height: 650px) and (max-width:680px) {
+  :root {--nav-height:54px}
+  .nav__title span { display:none }
+  .nav .nav__sigil {width:31px;height:31px}
+  .nav .nav__inner {height:54px}
+}
+html[data-paper="dark"] :is(.content-prose p,.bib-entry__annotation,.footnote,figcaption,.hero__subtitle) {
+  color:#eddfbe;
+}
+@font-face {
+  font-family:'Cormorant Garamond';
+  src:url('../assets/fonts/Cormorant-Medium.woff2') format('woff2');
+  font-weight:500; font-style:normal; font-display:swap;
+}
+body { font-weight:500 }
+body strong,body b {font-weight:700}
+html[data-paper="light"] .triangle-wrapper .triangle-svg {
+  background:radial-gradient(ellipse,#40332a,#211b14 78%);
+  border:3px double #957239;
+  border-radius:1.2rem;
+  box-shadow:0 5px 20px #54350930;
+}
+.triangle-svg text[font-size="10"] {font-size:12px;letter-spacing:1px}
+.triangle-svg text[font-size="9"] {font-size:11px}
+.triangle-svg text[font-style="italic"] {font-size:15px}

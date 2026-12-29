@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +13,13 @@
   <link rel="stylesheet" href="../css/animations.css" />
   <link rel="stylesheet" href="../css/components.css" />
   <link rel="stylesheet" href="../css/pages/rubedo.css" />
-  <link rel="icon" type="image/png" href="../assets/diagrams/aurum-cordis.png" />
+  <link rel="icon" type="image/png" href="../assets/icon-192.png" />
+  <link rel="canonical" href="https://mbaldwinsmith.github.io/aurum-cordis/pages/rubedo.html" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#16100b" />
+  <link rel="apple-touch-icon" href="../assets/icon-192.png" />
+  <link rel="stylesheet" href="../css/edition.css" />
+  <link rel="stylesheet" href="../css/reader.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -23,8 +29,8 @@
   <nav class="nav" aria-label="Site navigation">
     <div class="nav__inner">
       <a href="../index.html" class="nav__brand" aria-label="Aurum Cordis — Home">
-        <img class="nav__sigil" src="../assets/diagrams/aurum-cordis.png" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
-        <div class="nav__title">Aurum Cordis<span>The Golden Heart</span></div>
+        <img class="nav__sigil" src="../assets/plates/aurum-cordis-small.webp" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
+        <div class="nav__title">Aurum Cordis<span>The Gold of the Heart</span></div>
       </a>
       <button class="nav__hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
         <span class="nav__hamburger-line"></span>
@@ -61,11 +67,13 @@
 
         <li class="nav__dropdown">
           <button class="nav__link nav__dropdown-toggle" aria-haspopup="true" aria-expanded="false">
-            Reference <span class="nav__chevron" aria-hidden="true">▾</span>
+            Further reading <span class="nav__chevron" aria-hidden="true">▾</span>
           </button>
           <ul class="nav__dropdown-menu" role="list">
             <li><a href="opus-magnum.html" class="nav__dropdown-link">Opus Magnum</a></li>
             <li><a href="jung.html" class="nav__dropdown-link">Jung &amp; Alchemy</a></li>
+            <li><a href="sophia.html" class="nav__dropdown-link">Sophia</a></li>
+            <li><a href="epilogue.html" class="nav__dropdown-link">Epilogue</a></li>
             <li><a href="bibliography.html" class="nav__dropdown-link">Bibliography</a></li>
             <li><a href="cross-reference.html" class="nav__dropdown-link">Index</a></li>
           </ul>
@@ -77,7 +85,8 @@
   <!-- Hero -->
   <section class="rub-hero" aria-labelledby="rub-title">
     <div class="rub-hero__bg" aria-hidden="true"></div>
-      <img class="phoenix-emblem animate-on-scroll" src="../assets/diagrams/rubedo-phoenix.png" alt="Phoenix rising from fire: alchemical symbol of Rubedo, resurrection, and the completion of the Great Work" fetchpriority="high" decoding="async" />
+      <div class="rub-hero__content">
+      <img class="phoenix-emblem animate-on-scroll" src="../assets/plates/rubedo-phoenix.webp" data-full="../assets/diagrams/rubedo-phoenix.png" alt="Phoenix rising from fire: alchemical symbol of Rubedo, resurrection, and the completion of the Great Work" fetchpriority="high" decoding="async" />
 
       <p class="hero__eyebrow animate-on-scroll delay-1">Stage IV of the Opus Magnum</p>
       <h1 class="hero__title animate-on-scroll delay-2" id="rub-title">Rubedo</h1>
@@ -88,19 +97,19 @@
       <!-- Stage indicator — all four completed -->
       <div class="stage-indicator animate-on-scroll delay-4" role="list" aria-label="Opus Magnum stages">
         <div class="stage-indicator__stage completed" role="listitem">
-          <img class="stage-indicator__img" src="../assets/diagrams/nigredo.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="stage-indicator__img" src="../assets/plates/nigredo-small.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <span class="stage-indicator__name">Nigredo</span>
         </div>
         <div class="stage-indicator__stage completed" role="listitem">
-          <img class="stage-indicator__img" src="../assets/diagrams/albedo.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="stage-indicator__img" src="../assets/plates/albedo-small.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <span class="stage-indicator__name">Albedo</span>
         </div>
         <div class="stage-indicator__stage completed" role="listitem">
-          <img class="stage-indicator__img" src="../assets/diagrams/citrinitas.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="stage-indicator__img" src="../assets/plates/citrinitas-small.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <span class="stage-indicator__name">Citrinitas</span>
         </div>
         <div class="stage-indicator__stage active" role="listitem">
-          <img class="stage-indicator__img" src="../assets/diagrams/rubedo-phoenix.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="stage-indicator__img" src="../assets/plates/rubedo-phoenix-small.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <span class="stage-indicator__name">Rubedo</span>
         </div>
       </div>
@@ -108,12 +117,13 @@
     </div>
   </section>
 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1">
 
     <!-- ── Task 7.1: Alchemical Theory ── -->
     <section class="section" id="alchemical-theory" aria-labelledby="theory-title">
       <div class="container container--narrow">
 
+        <p class="register"><a href="../index.html#intro-title">◇ Analogy</a></p>
         <h2 id="theory-title" class="section-heading section-heading--sm animate-on-scroll">
           The Reddening: Solar Perfection and the Sacred Marriage
         </h2>
@@ -166,14 +176,7 @@
             <span class="latin">1 Clement</span> 25, had already identified the phoenix
             as a figure of the Resurrection, making the alchemical appropriation natural.
           </p>
-          <p>
-            But no Rubedo image is more theologically charged than the <strong>pelican</strong>:
-            the bird of medieval legend that, when food was scarce, pierced its own breast
-            with its beak and fed its young on its own blood. The pelican was the preeminent
-            <span class="latin">figura Christi</span> in the bestiary tradition — the self-giving
-            parent whose blood is the life of its children. The alchemists took up the image
-            with full awareness of its eucharistic weight.
-          </p>
+          <p>The <strong>pelican</strong> brings us closer still. A parent bends over a nest of helpless young. The blood from its own breast becomes their life. In Christian hands that extraordinary tale can become a prayer before the altar.</p>
         </div>
 
         <!-- Process cards -->
@@ -187,7 +190,7 @@
             <p class="process-card__english">Fixation — the Volatile Made Stable</p>
             <p class="process-card__alch">The volatile spirit, which through Albedo and Citrinitas has been ascending and ascending, is at last fixed — made permanent, stable, no longer in flux. The stone is no longer becoming; it is. This is the first and most essential operation of Rubedo: the achievement of a permanent state that will not revert. What was transformation-in-process becomes transformation-complete.</p>
             <p class="process-card__section-label">Christian Parallel</p>
-            <p class="process-card__christian">The Resurrection body as cosmic Coagulatio: “It is sown a natural body; it is raised a spiritual body” (1 Corinthians 15:44). The resurrection is not the return of the old form but its fixation in a new and permanent mode — the volatile mortal life made permanently incorruptible, the transient made eternal.</p>
+            <p class="process-card__christian">In 1 Corinthians 15:42–44 the body sown in corruption is raised incorruptible. Thomas is invited to touch the wounds (John 20:27). Here is the wonder of a Christian <em>coagulatio</em> — this very body, glorified.</p>
           </article>
 
           <article class="process-card animate-on-scroll delay-1" aria-labelledby="fermentatio-title">
@@ -195,7 +198,7 @@
             <p class="process-card__english">The New Quality Spreads</p>
             <p class="process-card__alch">Once the stone is fixed, its new quality begins to spread through the surrounding matter — not by force but by contact, by the natural communication of a higher quality to what surrounds it. As leaven works through dough, as salt seasons a whole meal, so the fermented stone transforms what it touches. The new life cannot be contained; it propagates.</p>
             <p class="process-card__section-label">Christian Parallel</p>
-            <p class="process-card__christian">“The kingdom of heaven is like leaven that a woman took and hid in three measures of flour, till it was all leavened” (Matthew 13:33). The Church as the ferment in the world — not the whole world yet, but the leaven that is already at work in it; the grace that is spreading through history toward its consummation.</p>
+            <p class="process-card__christian">“The kingdom of heaven is like leaven that a woman took and hid in three measures of flour, till it was all leavened” (Matthew 13:33 · ESV). The Church as the ferment in the world — not the whole world yet, but the leaven that is already at work in it; the grace that is spreading through history toward its consummation.</p>
           </article>
 
           <article class="process-card animate-on-scroll delay-2" aria-labelledby="multiplicatio-title">
@@ -203,7 +206,7 @@
             <p class="process-card__english">The Stone’s Power Multiplies</p>
             <p class="process-card__alch">The stone, once achieved, does not diminish in potency by being used. It multiplies: a grain of the stone, added to a thousand times its weight in base metal, transforms the whole, and the stone itself is not lessened. This is the most paradoxical and wonderful property of the completed Opus — the perfected thing communicates its perfection without exhausting it.</p>
             <p class="process-card__section-label">Christian Parallel</p>
-            <p class="process-card__christian">The feeding of the five thousand (John 6) and the Eucharist: Christ’s self-giving is not diminished by being given to millions across centuries. The loaves multiply; the Eucharistic presence is not divided but multiplied in every celebration. The grace of God is not a finite resource that diminishes with distribution.</p>
+            <p class="process-card__christian">The loaves feed a multitude (John 6:1–13). At the altar Christ gives himself whole and undivided. If we speak of <em>multiplicatio</em>, let it be of the many whom he feeds and gathers into one body (1 Corinthians 10:16–17).</p>
           </article>
 
           <article class="process-card animate-on-scroll delay-3" aria-labelledby="projectio-title">
@@ -211,7 +214,7 @@
             <p class="process-card__english">The Stone Transmutes on Contact</p>
             <p class="process-card__alch">The final and most spectacular operation: the stone, cast (projected) onto base metal, transmutes it into gold on contact. This is the vindication and the purpose of the entire Opus — not that the alchemist themselves should be perfected in isolation, but that through them, through the stone they have achieved, the world around them should be transformed. The individual Opus issues in a social and cosmic transformation.</p>
             <p class="process-card__section-label">Christian Parallel</p>
-            <p class="process-card__christian">Theosis as Projectio: the deified soul “transmutes” those around it simply by its presence — this is the tradition of the saint as transforming presence, the elder whose nearness changes the atmosphere of a room. “By beholding the glory of the Lord, [we] are being transformed into the same image” (2 Corinthians 3:18).</p>
+            <p class="process-card__christian">What is it about a saint that makes it easier to be kind in their company? Here <em>projectio</em> is an image for the fruit of grace in a neighbour’s life (2 Corinthians 3:18). The neighbour remains free.</p>
           </article>
 
         </div>
@@ -224,7 +227,7 @@
       <div class="container container--narrow">
 
         <p class="page-header__eyebrow animate-on-scroll">The Central Mystery</p>
-        <h2 id="coniunctio-title" class=" section-heading section-heading--smanimate-on-scroll">
+        <h2 id="coniunctio-title" class=" section-heading section-heading--sm animate-on-scroll">
           <span class="latin">Coniunctio Oppositorum</span>: The Union of Opposites
         </h2>
 
@@ -252,21 +255,21 @@
         <div class="coniunctio-diagram animate-on-scroll" role="img" aria-label="Coniunctio diagram: Sol the golden sun and Luna the silver moon united into one crowned circle — the Philosopher's Stone">
 
           <div class="coniunctio-diagram__col">
-            <img src="../assets/diagrams/sun-king.png" width="150" height="150" alt="Sol — the golden sun, the king" loading="lazy" decoding="async" />
+            <img src="../assets/plates/sun-king.webp" data-full="../assets/diagrams/sun-king.png" width="150" height="150" alt="Sol — the golden sun, the king" loading="lazy" decoding="async" />
             <span class="coniunctio-diagram__label">Sol<br/>The Sun / King</span>
           </div>
 
           <span class="coniunctio-diagram__arrow" aria-hidden="true">+</span>
 
           <div class="coniunctio-diagram__col">
-            <img src="../assets/diagrams/moon-queen.png" width="150" height="150" alt="Luna — the silver moon, the queen" loading="lazy" decoding="async" />
+            <img src="../assets/plates/moon-queen.webp" data-full="../assets/diagrams/moon-queen.png" width="150" height="150" alt="Luna — the silver moon, the queen" loading="lazy" decoding="async" />
             <span class="coniunctio-diagram__label">Luna<br/>The Moon / Queen</span>
           </div>
 
           <span class="coniunctio-diagram__arrow" style="font-size:2rem;" aria-hidden="true">↓</span>
 
           <div class="coniunctio-diagram__col">
-            <img src="../assets/diagrams/rebis.png" width="150" height="150" alt="The Rebis — the unified stone, coniunctio complete" loading="lazy" decoding="async" />
+            <img src="../assets/plates/rebis.webp" data-full="../assets/diagrams/rebis.png" width="150" height="150" alt="The Rebis — the unified stone, coniunctio complete" loading="lazy" decoding="async" />
             <span class="coniunctio-diagram__label">The Stone<br/>Coniunctio Complete</span>
           </div>
 
@@ -280,56 +283,25 @@
       <div class="container container--narrow">
 
         <p class="page-header__eyebrow animate-on-scroll">Christian Theological Correlates</p>
-        <h2 id="christian-title" class=" section-headinganimate-on-scroll">
+        <p class="register"><a href="../index.html#intro-title">◇ Analogy</a></p>
+        <h2 id="christian-title" class=" section-heading animate-on-scroll">
           Pentecost, the Blood of Christ, and the Wedding of the Lamb
         </h2>
 
         <!-- Pentecost -->
         <div class="content-prose content-prose--full animate-on-scroll">
           <h3>I. Pentecost: The Fire Descends</h3>
-          <p>
-            If Nigredo is Good Friday, Albedo is Easter, and Citrinitas is the ascended and ascending
-            Christ in the forty days — then Pentecost is Rubedo. The descent of the Holy Spirit as
-            tongues of fire (Acts 2:1–4) is the supreme Rubedo event in salvation history: the
-            matter of the Church, purified through the years of discipleship, washed in the waters
-            of baptism, oriented in the ascended Christ’s golden presence, at last receives the fire
-            that completes its transformation. The disciples leave the Upper Room speaking every language.
-            The stone begins its <span class="latin">projectio</span>.
-          </p>
-          <p>
-            The red of Pentecost is the same red as Rubedo: the red of blood, of fire, of wine,
-            of love consummated. It is not the red of violence but the red of gift — the passionate,
-            irreversible giving of the divine life into creaturely form. The Spirit poured out
-            at Pentecost is not a consolation prize for the departed Christ; it is the very
-            life of Christ communicated without remainder to his Body. The Rubedo of the
-            Church is the Spirit-indwelt community that can now transmute the world.
-          </p>
+          <p>If the quiet days after Easter belong to Citrinitas in our meditation, the noise of Pentecost is pure Rubedo. A sound like a wind fills the house. Tongues like fire rest upon the disciples. Visitors from many lands hear the wonders of God in the language of home (Acts 2:1–11).</p>
+          <p>What colour shall we give this feast? The red of blood, of fire, of wine, of love poured out. The Holy Spirit, Lord and giver of life, sends the Church out through the door. Take a moment to imagine the astonishment of a stranger in Jerusalem hearing the accent of his own village.</p>
         </div>
 
         <div class="divider animate-on-scroll"><span class="divider__glyph">✠</span></div>
 
         <!-- Eucharist / Blood -->
         <div class="content-prose content-prose--full animate-on-scroll">
-          <h3>II. The Blood of Christ and the Eucharist as Repeated Rubedo</h3>
-          <p>
-            The red of Rubedo is, above all, the colour of blood: and the blood of Christ is
-            the central alchemical reality of the Christian faith. “This is my blood of the covenant,
-            which is poured out for many for the forgiveness of sins” (Matthew 26:28).
-            The Passion, in Nigredo, was the darkening — the divine light extinguished.
-            But the blood poured out at Golgotha is not merely the evidence of death;
-            in Christian theology, it is the instrument of life, the tincture that transforms
-            everything it touches.
-          </p>
-          <p>
-            The <strong>Eucharist</strong> is Rubedo enacted repeatedly, ritually, at every altar:
-            the <span class="latin">projectio</span> of the stone’s transforming power into bread
-            and wine, and through bread and wine into the communicant. The host does not cease
-            to be the stone by being consumed; it communicates its own nature to the one who
-            receives it. This is the <span class="latin">multiplicatio</span> and
-            <span class="latin">projectio</span> made sacrament: the mystery that the limitless
-            self-giving of Christ does not diminish Christ but multiplies his presence across
-            every celebration in every century.
-          </p>
+          <h3>II. The Blood of Christ and the Eucharist</h3>
+          <p>The red of Rubedo is, above all, the colour of blood. At Calvary the divine light is hidden from our sight, as in the eclipse of Nigredo. The Son gives his life for us. At the Supper he has already told us what this outpouring means — the blood of the covenant, poured out for many for the forgiveness of sins (Matthew 26:28).</p>
+          <p>At every Eucharist Christ makes present his one self-offering on Calvary. By the power of the Holy Spirit the bread and wine become his Body and Blood. The gift is the Giver himself, whole and undivided. It is we who are many, kneeling at the altar, and we who are made one body in him (1 Corinthians 10:16–17). Here I find the deepest red of the Work. The alchemist asks how one small stone can transmute so much. The communicant opens empty hands.</p>
         </div>
 
         <div class="divider animate-on-scroll"><span class="divider__glyph">✠</span></div>
@@ -342,35 +314,16 @@
         <div class="pelican-panel animate-on-scroll">
           <!-- Pelican image -->
           <div style="flex-shrink:0;">
-            <img src="../assets/diagrams/rubedo-pelican.png" width="220" height="220"
+            <img src="../assets/plates/rubedo-pelican.webp" data-full="../assets/diagrams/rubedo-pelican.png" width="220" height="220"
                  style="object-fit:cover; display:block;"
                  alt="Pelican in its piety — feeding young from its own blood, the medieval figura Christi" loading="lazy" decoding="async" />
           </div>
 
           <div>
-            <p style="font-size:var(--text-sm); color:var(--rub-text); line-height:1.8; margin-bottom:var(--space-3);">
-              The medieval pelican — the bird that feeds its young from its own pierced breast —
-              was the most beloved <span class="latin">figura Christi</span> in the natural world.
-              Drawn from the ancient <span class="latin">Physiologus</span> and standard in the
-              bestiary tradition, the “pelican in its piety” became a fixture of church heraldry,
-              altar art, and eucharistic theology. Its appearance on the alchemical Rubedo emblem
-              is not incidental; it is the emblem’s theological heart.
-            </p>
-            <p class="pelican-panel__verse">
-              “O loving Pelican! O Jesus, Lord!<br>
-              Unclean I am, but cleanse me in Thy blood;<br>
-              Of which a single drop, for sinners spilled,<br>
-              Is ransom for a world from guilt and woe.”
-            </p>
-            <p class="pelican-panel__source">
-              Thomas Aquinas, <span class="latin">Adoro Te Devote</span> (c. 1264), stanza 6
-            </p>
-            <p style="font-size:var(--text-sm); color:var(--rub-text); line-height:1.8; margin-top:var(--space-3);">
-              Aquinas’s eucharistic hymn — one of the greatest in the tradition — makes explicit what
-              the pelican image implies: “a single drop” possesses the quality of Rubedo’s
-              <span class="latin">multiplicatio</span> and <span class="latin">projectio</span>.
-              The smallest quantity of the divine tincture suffices for the transformation of the world.
-            </p>
+            <p style="font-size:var(--text-sm); color:var(--rub-text); line-height:1.8; margin-bottom:var(--space-3);">In the old bestiaries the pelican opens its breast and its blood restores its young to life. In later art we see the hungry chicks gathered under the parent’s wings. Look for this <em>pelican in her piety</em> on a lectern or an altar frontal. The story belongs to sacred imagination, and the wound at its heart recalls John 19:34.</p>
+            <p class="pelican-panel__verse">Lord Jesus, bend over your hungry brood.<br>From your wounded side let mercy fall,<br>one drop for the whole beloved world.</p>
+            <p class="pelican-panel__source">A meditation on <span class="latin">Adoro te devote</span>, stanza 6, traditionally attributed to Thomas Aquinas</p>
+            <p style="font-size:var(--text-sm); color:var(--rub-text); line-height:1.8; margin-top:var(--space-3);">The force of the image lies in the extravagance of love. Can a mother measure out her life for her young? Can the mercy that flows from the side of Christ be weighed?</p>
           </div>
         </div>
 
@@ -383,18 +336,10 @@
             The alchemical <span class="latin">hieros gamos</span> — the sacred marriage of king and queen,
             Sol and Luna — finds its supreme theological expression in the vision of Revelation 19:
             the Wedding of the Lamb. “Blessed are those who are invited to the wedding supper of the Lamb”
-            (Revelation 19:9). The Bride — the Church, purified humanity, the soul that has passed through
+            (Revelation 19:9 · NIV). The Bride — the Church, purified humanity, the soul that has passed through
             the whole Opus — is at last united with the Bridegroom who is Christ.
           </p>
-          <p>
-            This is the <span class="latin">coniunctio</span> at the scale of salvation history:
-            not two individuals joined but two natures, two principles, two histories —
-            divine and human, eternal and temporal, Creator and creation — brought into a
-            union that does not abolish their difference but transcends it.
-            The Bride is still human; the Lamb is still divine. But they are one in
-            a marriage that is, as Paul says of earthly marriage, a “profound mystery”
-            whose ultimate referent is “Christ and the Church” (Ephesians 5:32).
-          </p>
+          <p>Here the <span class="latin">coniunctio</span> is communion. The Bridegroom is the one Lord Jesus Christ, fully divine and fully human. The Bride is the Church, joined to him by grace (Ephesians 5:25–32). In the Incarnation two natures are united in the one person of the Son. At the wedding feast the distinction between the Lover and the beloved endures. What joy could there be in a wedding if it did not?</p>
         </div>
 
         <blockquote class="scripture animate-on-scroll">
@@ -404,7 +349,7 @@
           Let us rejoice and be glad and give him glory!<br>
           For the wedding of the Lamb has come,<br>
           and his bride has made herself ready.”</em>
-          <cite>Revelation 19:6–7</cite>
+          <cite>Revelation 19:6–7 · NIV</cite>
         </blockquote>
 
         <div class="divider animate-on-scroll"><span class="divider__glyph">✠</span></div>
@@ -421,23 +366,14 @@
             are illuminated (Citrinitas), but that they become, by grace, participants in the very
             life of God.
           </p>
-          <p>
-            The tradition is careful here: theosis is the <em>communicated</em> divine life,
-            not the <em>essential</em> divine being. The base metal does not become the sun;
-            it becomes gold. The human person does not become God; they become, by participation
-            and adoption, truly and permanently godlike. Athanasius’s formulation — “God became man
-            so that man might become God” — is the archetype of which alchemical transmutation
-            is the symbol. The Philosopher’s Stone is grace in action: a power that elevates
-            and perfects without destroying the nature it enters (<span class="latin">gratia perficit naturam</span>,
-            as Aquinas says). The gold is still gold; it is simply gold.
-          </p>
+          <p>Athanasius dares to speak of the Word becoming human that we might be deified (<em>On the Incarnation</em> 54.3). What the Son possesses by nature we receive by grace and adoption. The creature remains a creature, yet really participates in the divine life. Even our gold is too poor an image. Gold cannot look back at the sun and love it.</p>
         </div>
 
         <blockquote class="scripture animate-on-scroll">
           Through these he has given us his very great and precious promises,
           so that through them you may participate in the divine nature
           and escape the corruption in the world caused by evil desires.
-          <cite>2 Peter 1:4</cite>
+          <cite>2 Peter 1:4 · NIV</cite>
         </blockquote>
 
         <div class="divider animate-on-scroll"><span class="divider__glyph">✠</span></div>
@@ -474,7 +410,8 @@
       <div class="container container--narrow">
 
         <p class="page-header__eyebrow animate-on-scroll">Jungian Dimension</p>
-        <h2 id="jung-title" class=" section-headinganimate-on-scroll">
+        <p class="register"><a href="../index.html#intro-title">◇ Analogy</a></p>
+        <h2 id="jung-title" class=" section-heading animate-on-scroll">
           The Achievement of the Self and the Social Dimension of Individuation
         </h2>
 
@@ -543,12 +480,8 @@
         </div>
 
         <div class="epigraph animate-on-scroll">
-          <p class="epigraph__text">
-            “The self, like the unconscious, is an a priori existent out of which the ego evolves.
-            It is, so to speak, an unconscious prefiguration of the ego. It is not I who create myself,
-            rather I happen to myself.”
-          </p>
-          <p class="epigraph__source">C.G. Jung, <span class="latin">Mysterium Coniunctionis</span>, CW 14, §129</p>
+          <p class="epigraph__text">When the gold is ready, whom shall we invite to the feast?</p>
+          <p class="epigraph__source">Aurum Cordis · On the fruit of the Work</p>
         </div>
 
       </div>
@@ -583,35 +516,19 @@
           </div>
           <div class="footnote" id="fn-2">
             <span class="footnote__number">2</span>
-            <span>Thomas Aquinas, <span class="latin">Adoro Te Devote</span> (c. 1264).
-            The standard critical edition is in <em>Opera Omnia</em> (Leonine, vol. 29, 2000).
-            For commentary, see Aidan Nichols OP, <em>Discovering Aquinas</em> (2002), ch. 9.
-            The pelican stanza is stanza 6 of the original seven-stanza hymn.</span>
+            <span><em>Adoro te devote</em>, stanza 6, traditionally attributed to Thomas Aquinas. For the unique sacrifice and the presence of the whole Christ, see Hebrews 9:24–28 and the <em>Catechism of the Catholic Church</em> §§1366–1367, 1374–1377.</span>
           </div>
           <div class="footnote" id="fn-3">
             <span class="footnote__number">3</span>
-            <span>On theosis in Eastern Christian theology, see Vladimir Lossky,
-            <em>The Mystical Theology of the Eastern Church</em> (1957), ch. 9; and
-            Norman Russell, <em>The Doctrine of Deification in the Greek Patristic Tradition</em> (2004).
-            For the Thomistic reading of <span class="latin">gratia perficit naturam</span>
-            in relation to theosis, see Matthew Levering,
-            <em>Scripture and Metaphysics: Aquinas and the Renewal of Trinitarian Theology</em> (2004).</span>
+            <span>Athanasius, <em>On the Incarnation</em> 54.3, read with 2 Peter 1:4 and Romans 8:14–17. For a historical study see Norman Russell, <em>The Doctrine of Deification in the Greek Patristic Tradition</em>.</span>
           </div>
           <div class="footnote" id="fn-4">
             <span class="footnote__number">4</span>
-            <span>Clement of Rome on the phoenix as a figure of resurrection:
-            <span class="latin">1 Clement</span> 25–26 (c. AD 96), in <em>The Apostolic Fathers</em>,
-            trans. Lightfoot and Harmer (1891). For the phoenix in Christian iconography more broadly,
-            see Frederick van der Meer, <em>Early Christian Art</em> (1967), ch. 7.</span>
+            <span><em>1 Clement</em> 25–26 uses the phoenix to speak of resurrection. Its account of decay and new life differs from the familiar image of the bird rising from ashes.</span>
           </div>
           <div class="footnote" id="fn-5">
             <span class="footnote__number">5</span>
-            <span>Jung, <em>Mysterium Coniunctionis</em> (CW 14, 1956): the culmination of his
-            alchemical studies, written 1941–54 and published in his eightieth year.
-            For a guide to the work, see Edward Edinger,
-            <em>The Mysterium Lectures: A Journey through Jung’s Mysterium Coniunctionis</em> (1995).
-            On the social dimension of individuation, see Marie-Louise von Franz,
-            <em>Individuation in Fairy Tales</em> (1977).</span>
+            <span>For a psychological reading of the union of opposites see C.G. Jung, <em>Mysterium Coniunctionis</em> (Collected Works 14). The closing question is the author’s.</span>
           </div>
         </div>
       </div>
@@ -620,12 +537,10 @@
   </main>
 
   <footer class="site-footer">
-    <img class="site-footer__sigil" src="../assets/diagrams/aurum-cordis.png" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+    <img class="site-footer__sigil" src="../assets/plates/aurum-cordis-small.webp" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async" />
     <p class="site-footer__latin"><em>Ora et Labora et Lege</em></p>
     <ul class="site-footer__links" role="list">
       <li><a href="../index.html" class="site-footer__link">Home</a></li>
-      <li><a href="citrinitas.html" class="site-footer__link">← Citrinitas</a></li>
-      <li><a href="philosophers-stone.html" class="site-footer__link">Next: The Stone →</a></li>
       <li><a href="bibliography.html" class="site-footer__link">Bibliography</a></li>
         <li><a href="cross-reference.html" class="site-footer__link">Index</a></li>
     </ul>
@@ -634,5 +549,9 @@
 
   <button class="scroll-to-top" aria-label="Scroll to top of page">&#8593;</button>
   <script src="../js/main.js"></script>
+  <script src="../js/diagrams.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/reader.js"></script>
+  <script src="../js/offline.js"></script>
 </body>
 </html>

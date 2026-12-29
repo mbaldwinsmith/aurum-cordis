@@ -3,8 +3,8 @@
   --jung-bg:      #090a10;
   --jung-surface: #0e1018;
   --jung-card:    #141620;
-  --jung-blue:    #4a6880;
-  --jung-blue-lt: #6888a0;
+  --jung-blue:    #8db0ce;
+  --jung-blue-lt: #9dbed8;
   --jung-gold:    #c9a227;
   --jung-gold-lt: #dbb84a;
   --jung-text:    #b8c0cc;
@@ -118,7 +118,7 @@ body { background-color: var(--jung-bg); }
 }
 .writing-entry__vol {
   font-family: var(--font-label);
-  font-size: 10px;
+  font-size: var(--text-xs);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--jung-blue-lt);
@@ -179,7 +179,7 @@ body { background-color: var(--jung-bg); }
   position: absolute;
   left: 0;
   color: var(--jung-blue-lt);
-  font-size: 9px;
+  font-size: var(--text-xs);
   top: 4px;
 }
 .div-col .conv-div-list li::before {
@@ -187,7 +187,7 @@ body { background-color: var(--jung-bg); }
   position: absolute;
   left: 0;
   color: rgba(180,80,80,0.80);
-  font-size: 9px;
+  font-size: var(--text-xs);
   top: 4px;
 }
 .conv-div-list li strong {
@@ -274,7 +274,7 @@ body { background-color: var(--jung-bg); }
 .corr-entry:last-child { margin-bottom: 0; }
 .corr-entry__year {
   font-family: var(--font-label);
-  font-size: 10px;
+  font-size: var(--text-xs);
   letter-spacing: 0.12em;
   color: var(--jung-gold);
   display: block;

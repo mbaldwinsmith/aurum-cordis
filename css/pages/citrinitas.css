@@ -5,7 +5,7 @@
   --cit-card:     #1c1a10;
   --cit-gold:     #c9a227;
   --cit-gold-lt:  #dbb84a;
-  --cit-amber:    #a07820;
+  --cit-amber:    #d9b05c;
   --cit-dawn:     #e8c860;
   --cit-text:     #d0c89a;
   --cit-white:    #f0e8c8;
@@ -78,7 +78,7 @@ body { background-color: var(--cit-bg); }
   background: var(--cit-bg);
   padding: 2px var(--space-2);
   font-family: var(--font-label);
-  font-size: 10px;
+  font-size: var(--text-xs);
   letter-spacing: 0.18em;
   color: var(--cit-gold);
 }
@@ -156,7 +156,7 @@ body { background-color: var(--cit-bg); }
   position: absolute;
   bottom: var(--space-2);
   font-family: var(--font-label);
-  font-size: 9px;
+  font-size: var(--text-xs);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: rgba(240,232,200,0.70);

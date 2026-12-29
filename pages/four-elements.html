@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +13,13 @@
   <link rel="stylesheet" href="../css/animations.css" />
   <link rel="stylesheet" href="../css/components.css" />
   <link rel="stylesheet" href="../css/pages/four-elements.css" />
-  <link rel="icon" type="image/png" href="../assets/diagrams/aurum-cordis.png" />
+  <link rel="icon" type="image/png" href="../assets/icon-192.png" />
+  <link rel="canonical" href="https://mbaldwinsmith.github.io/aurum-cordis/pages/four-elements.html" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#16100b" />
+  <link rel="apple-touch-icon" href="../assets/icon-192.png" />
+  <link rel="stylesheet" href="../css/edition.css" />
+  <link rel="stylesheet" href="../css/reader.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -23,8 +29,8 @@
   <nav class="nav" aria-label="Site navigation">
     <div class="nav__inner">
       <a href="../index.html" class="nav__brand" aria-label="Aurum Cordis — Home">
-        <img class="nav__sigil" src="../assets/diagrams/aurum-cordis.png" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
-        <div class="nav__title">Aurum Cordis<span>The Golden Heart</span></div>
+        <img class="nav__sigil" src="../assets/plates/aurum-cordis-small.webp" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
+        <div class="nav__title">Aurum Cordis<span>The Gold of the Heart</span></div>
       </a>
       <button class="nav__hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
         <span class="nav__hamburger-line"></span>
@@ -61,11 +67,13 @@
 
         <li class="nav__dropdown">
           <button class="nav__link nav__dropdown-toggle" aria-haspopup="true" aria-expanded="false">
-            Reference <span class="nav__chevron" aria-hidden="true">▾</span>
+            Further reading <span class="nav__chevron" aria-hidden="true">▾</span>
           </button>
           <ul class="nav__dropdown-menu" role="list">
             <li><a href="opus-magnum.html" class="nav__dropdown-link">Opus Magnum</a></li>
             <li><a href="jung.html" class="nav__dropdown-link">Jung &amp; Alchemy</a></li>
+            <li><a href="sophia.html" class="nav__dropdown-link">Sophia</a></li>
+            <li><a href="epilogue.html" class="nav__dropdown-link">Epilogue</a></li>
             <li><a href="bibliography.html" class="nav__dropdown-link">Bibliography</a></li>
             <li><a href="cross-reference.html" class="nav__dropdown-link">Index</a></li>
           </ul>
@@ -78,7 +86,7 @@
   <section class="fe-hero" aria-labelledby="fe-title">
     <div class="fe-hero__bg" aria-hidden="true"></div>
     <div class="fe-hero__content">
-      <img class="fe-hero__emblem animate-on-scroll" src="../assets/diagrams/four-elements.png" alt="The Four Elements — alchemical diagram of Earth, Water, Air, Fire and the Quinta Essentia" fetchpriority="high" decoding="async" />
+      <img class="fe-hero__emblem animate-on-scroll" src="../assets/plates/four-elements.webp" data-full="../assets/diagrams/four-elements.png" alt="The Four Elements — alchemical diagram of Earth, Water, Air, Fire and the Quinta Essentia" fetchpriority="high" decoding="async" />
       <p class="hero__eyebrow animate-on-scroll">The Classical Quaternary</p>
       <h1 class="hero__title animate-on-scroll delay-1" id="fe-title">The Four Elements</h1>
       <p class="hero__subtitle animate-on-scroll delay-2">
@@ -92,21 +100,22 @@
       </div>
       <blockquote class="animate-on-scroll delay-4" style="max-width:580px; margin:var(--space-4) auto 0; font-style:italic; font-family:var(--font-body); font-size:var(--text-md); color:var(--color-text-muted); line-height:1.65; border-left:2px solid var(--color-border-strong); padding-left:var(--space-3);">
         “He is before all things, and in him all things hold together.”
-        <cite style="display:block; margin-top:var(--space-2); font-style:normal; font-family:var(--font-label); font-size:var(--text-xs); letter-spacing:0.1em; text-transform:uppercase; color:var(--color-sulphur-gold);">Colossians 1:17</cite>
+        <cite style="display:block; margin-top:var(--space-2); font-style:normal; font-family:var(--font-label); font-size:var(--text-xs); letter-spacing:0.1em; text-transform:uppercase; color:var(--color-sulphur-gold);">Colossians 1:17 · NIV</cite>
       </blockquote>
     </div>
   </section>
 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1">
 
     <!-- ── Task 2.1: Alchemical Theory + Interactive Wheel ── -->
     <section class="section" id="elemental-theory" aria-labelledby="theory-title">
       <div class="container">
         <p class="page-header__eyebrow animate-on-scroll text-center">Alchemical Theory</p>
+        <p class="register"><a href="../index.html#intro-title">❧ History</a></p>
         <h2 id="theory-title" class="text-center section-heading section-heading--xs animate-on-scroll">
           The Aristotelian Quaternary
         </h2>
-        <p class="text-center animate-on-scroll" style="font-style:italic; color:var(--color-text-muted); margin-bottom:var(--space-8); max-width:640px; margin-inline:auto;">
+        <p class="text-center animate-on-scroll wheel-invitation" style="font-style:italic; color:var(--color-text-muted); margin-bottom:var(--space-8); max-width:640px; margin-inline:auto;">
           Select an element to explore its qualities, theological resonance, and Jungian function
         </p>
 
@@ -172,7 +181,7 @@
           <!-- Info panel -->
           <div class="wheel-info" id="wheel-info" aria-live="polite">
             <div class="wheel-info__prompt" id="wheel-prompt">
-              <span class="wheel-info__prompt-glyph">☿</span>
+              <span class="wheel-info__prompt-glyph">✦</span>
               <span>Select an element to explore its alchemical qualities, Christian theological correlate, and Jungian function.</span>
             </div>
 
@@ -309,7 +318,7 @@
             </div>
             <blockquote class="scripture" style="font-size:var(--text-sm); margin-top:var(--space-3);">
               “They saw what seemed to be tongues of fire that separated and came to rest on each of them.”
-              <cite>Acts 2:3</cite>
+              <cite>Acts 2:3 · NIV</cite>
             </blockquote>
           </article>
 
@@ -329,7 +338,7 @@
             </div>
             <blockquote class="scripture" style="font-size:var(--text-sm); margin-top:var(--space-3);">
               “The water I give them will become in them a spring of water welling up to eternal life.”
-              <cite>John 4:14</cite>
+              <cite>John 4:14 · NIV</cite>
             </blockquote>
           </article>
 
@@ -341,15 +350,15 @@
             <div class="element-card__qualities"><span class="element-card__quality">Cold</span><span class="element-card__quality">Dry</span></div>
             <div class="element-card__section">
               <p class="element-card__section-label">Scripture</p>
-              <p class="element-card__text">“The Lord God formed a man from the dust of the ground and breathed into his nostrils the breath of life” (Genesis 2:7). Humanity is earth animated by divine breath — the lowest element given the highest gift. The Incarnation redoubles this: the eternal Word takes on our earthen nature (John 1:14), is buried in the earth and rises from it. The Eucharist is earthen theology: bread and wine from ground and vine. The new creation (Revelation 21:1) is a new earth — not the abolition of the earthly but its transformation.</p>
+              <p class="element-card__text">“The Lord God formed a man from the dust of the ground and breathed into his nostrils the breath of life” (Genesis 2:7 · NIV). Humanity is earth animated by divine breath — the lowest element given the highest gift. The Incarnation redoubles this: the eternal Word takes on our earthen nature (John 1:14), is buried in the earth and rises from it. The Eucharist is earthen theology: bread and wine from ground and vine. The new creation (Revelation 21:1) is a new earth — not the abolition of the earthly but its transformation.</p>
             </div>
             <div class="element-card__section">
               <p class="element-card__section-label">Alchemical Significance</p>
               <p class="element-card__text">Earth as <span class="latin">coagulatio</span>: the fixing of the volatile into stable, permanent form. What has been dissolved must at last be given body. The Incarnation is <span class="latin">coagulatio</span> at its most radical — the eternal Word taking on the full weight and density of flesh, becoming what can be buried, and therefore what can rise.</p>
             </div>
-            <blockquote class="scripture” style="font-size:var(--text-sm); margin-top:var(--space-3);”>
+            <blockquote class="scripture" style="font-size:var(--text-sm); margin-top:var(--space-3);">
               “The Word became flesh and made his dwelling among us.”
-              <cite>John 1:14</cite>
+              <cite>John 1:14 · NIV</cite>
             </blockquote>
           </article>
 
@@ -369,7 +378,7 @@
             </div>
             <blockquote class="scripture" style="font-size:var(--text-sm); margin-top:var(--space-3);">
               “The wind blows wherever it pleases… So it is with everyone born of the Spirit.”
-              <cite>John 3:8</cite>
+              <cite>John 3:8 · NIV</cite>
             </blockquote>
           </article>
 
@@ -385,23 +394,8 @@
           <h2 class="quinta-card__title" id="quinta-title">Quinta Essentia</h2>
           <p class="quinta-card__latin"><span class="latin">The Fifth Element — The Hidden Unifier</span></p>
           <div class="quinta-card__body">
-            <p>
-              Medieval natural philosophers inherited from Aristotle a fifth element beyond the earthly four:
-              <span class="alchemical-term">aether</span>, the incorruptible substance of the celestial spheres,
-              neither hot nor cold, wet nor dry. Alchemists translated this into the
-              <span class="alchemical-term">quinta essentia</span>: the hidden fifth nature that could be distilled,
-              through repeated purification, from any of the four elements — the healing tincture,
-              incorruptible, penetrating, vivifying, and the goal of the entire work.
-            </p>
-            <p style="margin-top:var(--space-3);">
-              The Christological reading is irresistible and was made explicitly by medieval writers.
-              If the four elements map to the created order in its diversity, then Christ — “in whom all things
-              hold together” (Colossians 1:17), the Logos “through whom all things were made” (John 1:3) —
-              is the quinta essentia of creation. He is not one of the elements but the principle by which
-              they cohere. The Sophianic tradition, from Proverbs 8 through Bulgakov, elaborates this further:
-              Divine Wisdom is the hidden intelligibility of creation — the fifth nature that is not outside
-              it but hidden within, waiting to be distilled by the patient work of love and attention.
-            </p>
+            <p>Aristotle distinguished the heavens from the realm of the four elements. Centuries later John of Rupescissa sought a preserving <em>quinta essentia</em> in the workshop. The hope of finding something of heaven’s incorruptibility in an earthly medicine makes a poignant starting point for prayer.</p>
+            <p style="margin-top:var(--space-3);">The old name <em>quinta essentia</em> gives me a question to bring to Colossians 1:15–17. What holds all this variety together? Paul answers with a person. Through the eternal Son all things came to be. He is the Creator of every element. No amount of distillation could yield the Word who spoke the world into being.</p>
           </div>
         </div>
 
@@ -410,7 +404,7 @@
             The Son is the image of the invisible God, the firstborn over all creation. For in him all things
             were created: things in heaven and on earth, visible and invisible… He is before all things,
             and in him all things hold together.
-            <cite>Colossians 1:15–17</cite>
+            <cite>Colossians 1:15–17 · NIV</cite>
           </blockquote>
         </div>
       </div>
@@ -421,18 +415,13 @@
 >
       <div class="container container--narrow">
         <p class="page-header__eyebrow animate-on-scroll">Jungian Dimension</p>
-        <h2 id="jung-title" class=" section-headinganimate-on-scroll">
+        <p class="register"><a href="../index.html#intro-title">◇ Analogy</a></p>
+        <h2 id="jung-title" class=" section-heading animate-on-scroll">
           The Fourfold Typology
         </h2>
 
         <div class="content-prose content-prose--full animate-on-scroll">
-          <p>
-            Jung’s four psychological functions — Thinking, Feeling, Sensation, Intuition —
-            are not an arbitrary taxonomy. They are a rediscovery of a quaternary structure as old as the
-            Hippocratic temperaments, the four humours, and the four elements. The parallels are structural:
-            the elements and the functions are different vocabularies for the same fourfold organisation
-            of human experience.
-          </p>
+          <p>Jung distinguished four psychological functions — thinking, feeling, sensation and intuition. Here I have set each beside an element. These are invitations to notice a resemblance, and another reader may quite reasonably rearrange the table.</p>
           <p>
             Each person has a dominant function (most developed, most reliable) and an inferior function
             (least developed, most unconscious, most compensatory). The inferior function behaves like a
@@ -486,23 +475,12 @@
         </table>
 
         <div class="content-prose content-prose--full animate-on-scroll" style="margin-top:var(--space-4);">
-          <p>
-            The quinta essentia as the Self is Jung’s most theologically resonant idea.
-            The Self is not the ego enlarged; it is a centre that <em>transcends</em> the ego while including it.
-            It holds the four functions in a living relationship, not by subordinating three to one,
-            but by being the ground in which all four participate. For the Christian,
-            this is the <span class="latin">imago Dei</span> in the soul: not a faculty alongside the others,
-            but the divine presence that makes the whole person coherent.
-          </p>
+          <p>The Self in this Jungian reading embraces conscious and unconscious life. The Christian <em>imago Dei</em> belongs to every human being, however fragmented they may feel. No one needs to achieve psychological integration to bear the image of God.</p>
         </div>
 
         <div class="epigraph animate-on-scroll">
-          <p class="epigraph__text">
-            “The quaternity is one of the most widespread archetypes and has proved to be one of the most
-            fruitful symbols in psychological typology… It is the formula for the Self,
-            the totality of the personality.”
-          </p>
-          <p class="epigraph__source">C.G. Jung, <span class="latin">Psychology and Alchemy</span>, CW 12, §327</p>
+          <p class="epigraph__text">When one voice in the quartet falls silent, what happens to the music?</p>
+          <p class="epigraph__source">Aurum Cordis · On the four functions</p>
         </div>
       </div>
     </section>
@@ -512,8 +490,7 @@
       <div class="container container--narrow">
         <div class="transition-panel animate-on-scroll">
           <p class="transition-panel__text">
-            Within the quaternary, Paracelsus discovered a deeper trinity: Sulphur, Mercury, and Salt —
-            the three principles of body, soul, and spirit that structure all things.
+            Paracelsus proposed three further principles. What might Sulphur, Mercury and Salt suggest to a reader considering soul, spirit and body?
           </p>
           <a href="sulphur-mercury-salt.html" class="transition-panel__arrow" aria-label="Continue to Tria Prima">→</a>
         </div>
@@ -533,15 +510,11 @@
           </div>
           <div class="footnote" id="fn-2">
             <span class="footnote__number">2</span>
-            <span>The Christological reading of the quinta essentia appears in Roger Bacon,
-            <span class="latin">Opus Maius</span> (c. 1267) and the broader tradition of Christian natural
-            philosophy. See Lyndy Abraham, <em>A Dictionary of Alchemical Imagery</em> (1998),
-            s.v. “quinta essentia.”</span>
+            <span>Aristotle, <em>On the Heavens</em> I.2–3, on a celestial body distinct from the four. The comparison with Colossians 1:15–17 is proposed here.</span>
           </div>
           <div class="footnote" id="fn-3">
             <span class="footnote__number">3</span>
-            <span>On Bulgakov’s Sophiology, see Sergius Bulgakov, <em>Sophia: The Wisdom of God</em> (1937);
-            Rowan Williams, <em>Sergii Bulgakov: Towards a Russian Political Theology</em> (1999).</span>
+            <span>For biblical Wisdom compare Proverbs 8, Wisdom 7 and 1 Corinthians 1:24. For a later, disputed proposal see Sergei Bulgakov, <em>Sophia: The Wisdom of God</em>.</span>
           </div>
           <div class="footnote" id="fn-4">
             <span class="footnote__number">4</span>
@@ -556,12 +529,10 @@
   </main>
 
   <footer class="site-footer">
-    <img class="site-footer__sigil" src="../assets/diagrams/aurum-cordis.png" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+    <img class="site-footer__sigil" src="../assets/plates/aurum-cordis-small.webp" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async" />
     <p class="site-footer__latin"><em>Ora et Labora et Lege</em></p>
     <ul class="site-footer__links" role="list">
       <li><a href="../index.html" class="site-footer__link">Home</a></li>
-      <li><a href="prima-materia.html" class="site-footer__link">← Prima Materia</a></li>
-      <li><a href="sulphur-mercury-salt.html" class="site-footer__link">Next: Tria Prima →</a></li>
       <li><a href="bibliography.html" class="site-footer__link">Bibliography</a></li>
         <li><a href="cross-reference.html" class="site-footer__link">Index</a></li>
     </ul>
@@ -595,5 +566,9 @@
       });
     })();
   </script>
+  <script src="../js/diagrams.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/reader.js"></script>
+  <script src="../js/offline.js"></script>
 </body>
 </html>

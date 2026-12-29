@@ -5,7 +5,7 @@
   --opus-card:       #131220;
   --opus-gold:       #c9a227;
   --opus-gold-lt:    #dbb84a;
-  --opus-gold-dim:   #7a6014;
+  --opus-gold-dim:   #cbaa52;
   --opus-text:       #c0bcd0;
   --opus-white:      #e8e4f4;
   --opus-nigredo:    #5a5470;
@@ -104,7 +104,7 @@ body { background-color: var(--opus-bg); }
 }
 .wheel-outer-ring-label {
   font-family: 'Cinzel', serif;
-  font-size: 7px;
+  font-size: var(--text-xs);
   letter-spacing: 0.16em;
   fill: rgba(201,162,39,0.45);
   pointer-events: none;
@@ -294,7 +294,7 @@ body { background-color: var(--opus-bg); }
 }
 .hub-card__coming {
   font-family: var(--font-label);
-  font-size: 10px;
+  font-size: var(--text-xs);
   letter-spacing: 0.10em;
   text-transform: uppercase;
   color: rgba(201,162,39,0.48);
@@ -310,7 +310,7 @@ body { background-color: var(--opus-bg); }
 .hub--citrinitas { --hub-color: rgba(201,162,39,0.62);  --hub-color-lt: var(--opus-gold-lt); }
 .hub--rubedo     { --hub-color: rgba(139,32,32,0.68);   --hub-color-lt: #c83030; }
 .hub--lapis      { --hub-color: rgba(201,162,39,0.78);  --hub-color-lt: var(--opus-gold-lt); }
-.hub--metals     { --hub-color: rgba(58,88,128,0.62);   --hub-color-lt: #6080a8; }
+.hub--metals     { --hub-color: rgba(58,88,128,0.62);   --hub-color-lt: #98bcdf; }
 .hub--jung       { --hub-color: rgba(70,90,110,0.45);   --hub-color-lt: #607080; }
 .hub--biblio     { --hub-color: rgba(100,78,52,0.45);   --hub-color-lt: #906848; }
 

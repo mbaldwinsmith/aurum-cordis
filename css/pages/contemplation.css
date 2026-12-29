@@ -1,0 +1,15 @@
+.folio {
+  text-align:center;
+  padding:calc(var(--nav-height) + 6rem) 1rem clamp(3rem,8vw,7rem);
+  background:radial-gradient(ellipse at 50% 38%,#302545 0%,#161326 41%,transparent 75%);
+}
+.epilogue .folio { background:radial-gradient(ellipse at 50% 38%,#502016 0%,#23120d 45%,transparent 78%) }
+.folio-seal {width:clamp(8rem,19vw,13rem);height:auto;filter:drop-shadow(0 0 26px #dfad3530)}
+.folio-label { font:1rem var(--font-label);color:var(--color-sulphur-light);letter-spacing:.18em;margin:2rem 0 1rem }
+.folio .hero__title {font-size:clamp(2.35rem,6vw,5.5rem);line-height:1.1;text-wrap:balance;margin:auto}
+.folio .hero__subtitle {margin:1rem auto 0;font-style:italic;font-size:clamp(1.35rem,3vw,1.8rem)}
+.folio-section.section {padding-block:clamp(1.8rem,5vw,4rem)}
+.folio-section .container {max-width:47rem}
+.folio-section h2 {text-wrap:balance;margin:0 auto 1.5rem}
+.folio-section .content-prose {margin:auto}
+.folio-section:last-child .content-prose::after {content:'✧';display:block;text-align:center;font:2rem NotoSansSymbols2;color:var(--color-sulphur-light);margin:2rem auto}

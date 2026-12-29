@@ -4,7 +4,7 @@
   --sev-surface: #0c1018;
   --sev-card:    #121820;
   --sev-blue:    #3a5880;
-  --sev-blue-lt: #6080a8;
+  --sev-blue-lt: #98bcdf;
   --sev-gold:    #c9a227;
   --sev-gold-lt: #dbb84a;
   --sev-silver:  #b8bfc8;
@@ -102,7 +102,7 @@ body { background-color: var(--sev-bg); }
 }
 .planet-rung__glyph {
   font-family: var(--font-label);
-  font-size: 10px;
+  font-size: var(--text-xs);
   letter-spacing: 0.10em;
   text-transform: uppercase;
   text-align: center;
@@ -139,7 +139,7 @@ body { background-color: var(--sev-bg); }
 }
 .planet-rung__quality {
   font-family: var(--font-label);
-  font-size: 10px;
+  font-size: var(--text-xs);
   letter-spacing: 0.10em;
   text-transform: uppercase;
   color: var(--color-sulphur-gold);
@@ -168,11 +168,11 @@ body { background-color: var(--sev-bg); }
 }
 
 /* Per-planet colour accents */
-.rung--saturn  { --rung-color: #706878; }
-.rung--jupiter { --rung-color: #6080a8; }
-.rung--mars    { --rung-color: #904030; }
+.rung--saturn  { --rung-color: #b0a8bc; }
+.rung--jupiter { --rung-color: #98bcdf; }
+.rung--mars    { --rung-color: #df9588; }
 .rung--sol     { --rung-color: #c9a227; }
-.rung--venus   { --rung-color: #3a7060; }
+.rung--venus   { --rung-color: #82bfaa; }
 .rung--mercury { --rung-color: #7098b0; }
 .rung--luna    { --rung-color: #b0b8c4; }
 
@@ -277,4 +277,13 @@ body { background-color: var(--sev-bg); }
 .site-footer {
   background: var(--sev-surface);
   border-top-color: rgba(58,88,128,0.25);
+}
+
+.planet-rung__glyph, .planet-rung__planet { opacity: 1; }
+@media (max-width: 40em) {
+  .planet-rung { grid-template-columns: 1fr; gap: 10px; }
+  .planet-rung__icon { flex-direction: row; gap: 12px; padding-top: 0; }
+  .planet-rung__header { gap: 8px; }
+  .planet-rung__card { padding: var(--space-2); }
+  .planet-ladder::before { display: none; }
 }

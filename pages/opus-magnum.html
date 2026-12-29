@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +13,13 @@
   <link rel="stylesheet" href="../css/animations.css" />
   <link rel="stylesheet" href="../css/components.css" />
   <link rel="stylesheet" href="../css/pages/opus-magnum.css" />
-  <link rel="icon" type="image/png" href="../assets/diagrams/aurum-cordis.png" />
+  <link rel="icon" type="image/png" href="../assets/icon-192.png" />
+  <link rel="canonical" href="https://mbaldwinsmith.github.io/aurum-cordis/pages/opus-magnum.html" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#16100b" />
+  <link rel="apple-touch-icon" href="../assets/icon-192.png" />
+  <link rel="stylesheet" href="../css/edition.css" />
+  <link rel="stylesheet" href="../css/reader.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -22,8 +28,8 @@
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <div class="nav__inner">
       <a href="../index.html" class="nav__brand" aria-label="Aurum Cordis — Home">
-        <img class="nav__sigil" src="../assets/diagrams/aurum-cordis.png" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
-        <div class="nav__title">Aurum Cordis<span>The Golden Heart</span></div>
+        <img class="nav__sigil" src="../assets/plates/aurum-cordis-small.webp" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
+        <div class="nav__title">Aurum Cordis<span>The Gold of the Heart</span></div>
       </a>
       <button class="nav__hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
         <span class="nav__hamburger-line"></span>
@@ -60,11 +66,13 @@
 
         <li class="nav__dropdown">
           <button class="nav__link nav__dropdown-toggle" aria-haspopup="true" aria-expanded="false">
-            Reference <span class="nav__chevron" aria-hidden="true">▾</span>
+            Further reading <span class="nav__chevron" aria-hidden="true">▾</span>
           </button>
           <ul class="nav__dropdown-menu" role="list">
             <li><a href="opus-magnum.html" class="nav__dropdown-link">Opus Magnum</a></li>
             <li><a href="jung.html" class="nav__dropdown-link">Jung &amp; Alchemy</a></li>
+            <li><a href="sophia.html" class="nav__dropdown-link">Sophia</a></li>
+            <li><a href="epilogue.html" class="nav__dropdown-link">Epilogue</a></li>
             <li><a href="bibliography.html" class="nav__dropdown-link">Bibliography</a></li>
             <li><a href="cross-reference.html" class="nav__dropdown-link">Index</a></li>
           </ul>
@@ -74,18 +82,15 @@
   </nav>
 
   <!-- Hero -->
-  <section id="main-content" class="opus-hero" aria-labelledby="opus-title">
+  <main id="main-content" tabindex="-1">
+  <section class="opus-hero" aria-labelledby="opus-title">
     <div class="opus-hero__bg" aria-hidden="true"></div>
     <div class="opus-hero__content">
-      <img class="opus-wheel animate-on-scroll" src="../assets/diagrams/opus-magnum.png" alt="The Opus Magnum wheel: four stage segments — Nigredo, Albedo, Citrinitas, Rubedo — surrounding the Philosopher's Stone at the centre" fetchpriority="high" decoding="async" />
+      <img class="opus-wheel animate-on-scroll" src="../assets/plates/opus-magnum.webp" data-full="../assets/diagrams/opus-magnum.png" alt="The Opus Magnum wheel: four stage segments — Nigredo, Albedo, Citrinitas, Rubedo — surrounding the Philosopher's Stone at the centre" fetchpriority="high" decoding="async" />
 
       <h1 class="hero__title" id="opus-title">The Opus Magnum</h1>
       <p class="hero__subtitle">The Great Work — a unified map of Christian alchemical transformation</p>
-      <p class="opus-hero__lead">
-        Prima Materia to Philosopher’s Stone: three interlocking languages — alchemical process,
-        Christian salvation history, Jungian individuation — each a distinct vocabulary for one
-        mystery of transformation.
-      </p>
+      <p class="opus-hero__lead">From Prima Materia to Philosopher’s Stone, a conversation between the alchemist, the Christian and the reader of dreams.</p>
     </div>
   </section>
 
@@ -95,13 +100,13 @@
       <header class="section__header animate-on-scroll">
         <p class="section__label">Introduction</p>
         <h2 class="section__title" id="intro-title">What Is the Opus Magnum?</h2>
-        <p class="section__subtitle">The alchemists called their transformative practice the <em>Opus Magnum</em> — the Great Work. It was not a laboratory procedure for manufacturing gold but a sacred discipline of integrated transformation: matter and soul together.</p>
+        <p class="section__subtitle">The <em>Opus Magnum</em> is the Great Work. For some the hope of making gold was quite literal. What happens if we bring the colours of the workshop to our reading of the Christian life?</p>
       </header>
 
       <div class="opus-prose animate-on-scroll">
-        <p>The <em>Opus Magnum</em> proceeds through four great stages, each with its own colour, symbol, set of chemical operations, and theological resonance. <em>Nigredo</em> — the blackening — is the necessary dissolution of the unpurified, the death that precedes new life. <em>Albedo</em> — the whitening — is purification and the emergence of reflective, lunar consciousness. <em>Citrinitas</em> — the dawning — marks the first light of the solar, a stage often neglected in the later tradition but vital to the full arc. <em>Rubedo</em> — the reddening — is the solar perfection: the sacred marriage of opposites, the coniunctio, the completion of the Work.</p>
-        <p>At the centre of the wheel stands the <em>Lapis Philosophorum</em> — the Philosopher’s Stone. It is both the end of the Work and, paradoxically, its hidden beginning. The Stone is discovered to have been present all along as the Prima Materia, unrecognised: <em>lapis noster ex omnibus metallis est, et nusquam invenitur</em> — “our stone is made of all metals and is found nowhere.” The wheel turns; the Stone endures.</p>
-        <p>The Christian reading of this process is neither fanciful nor forced. Medieval and Renaissance alchemists — many of them monks, priests, and devout laypeople — explicitly understood the Opus as a participation in the redemptive work of Christ. The blackening images the Passion and Holy Saturday. The whitening images Resurrection. The reddening images Pentecost and the glorification of the creature in God. Christ himself is the Lapis: the stone the builders rejected, the cornerstone of the New Creation (Psalm 118:22; Matthew 21:42).</p>
+        <p>In this reading the <em>Opus Magnum</em> proceeds through four great stages, each with its own colour, symbol, set of chemical operations, and theological resonance. <em>Nigredo</em> — the blackening — is the necessary dissolution of the unpurified, the death that precedes new life. <em>Albedo</em> — the whitening — is purification and the emergence of reflective, lunar consciousness. <em>Citrinitas</em> — the dawning — marks the first light of the solar, a stage often neglected in the later tradition but vital to the full arc. <em>Rubedo</em> — the reddening — is the solar perfection: the sacred marriage of opposites, the coniunctio, the completion of the Work.</p>
+        <p>At the centre stands the <em>Lapis Philosophorum</em>. Here I imagine the Stone as both the end of the Work and its hidden beginning. The wheel turns. The Stone endures.</p>
+        <p>Read the darkness beside Good Friday and Holy Saturday, the white beside the linen cloths at Easter, the red beside the fire of Pentecost. These are comparisons I bring to the texts. The cornerstone of the Gospel is Christ himself (Psalm 118:22, Matthew 21:42). The test of every image is whether it helps us to recognise him.</p>
       </div>
     </div>
   </section>
@@ -112,7 +117,7 @@
       <header class="section__header animate-on-scroll">
         <p class="section__label">The Threefold Map</p>
         <h2 class="section__title" id="table-title">Three Languages, One Mystery</h2>
-        <p class="section__subtitle">Alchemical process, Christian salvation history, and Jungian individuation run in parallel — three distinct vocabularies that converge on a single arc of transformation.</p>
+        <p class="section__subtitle">Read across for resemblances and down for the particular story each column tells. The life given in Christ exceeds any account of our inner development.</p>
       </header>
 
       <div class="animate-on-scroll" style="overflow-x: auto;">
@@ -151,7 +156,7 @@
                 <em>Fall, Exile, and Passion</em> — the corruption of the good; death entering creation; the long exile from Eden; Christ descending into the darkness of Golgotha and Sheol; Holy Saturday
               </td>
               <td>
-                <em>Shadow encounter</em> — the ego’s collision with its own darkness, the repressed, the unlived life; the painful dissolution of the persona; the dark night of the soul as psychic event
+                <em>Shadow encounter</em> — the ego discovers what it has disowned. A psychological crisis and a spiritual dark night call for distinct kinds of discernment.
               </td>
             </tr>
 
@@ -176,7 +181,7 @@
                 The lost or neglected stage; the golden dawn between white and red; <em>sapientia</em> beginning to orient the soul before the full solar culmination
               </td>
               <td>
-                <em>Resurrection Morning</em> — the first barely-visible light of Easter; the disciples on the road to Emmaus, not yet recognising; the dawning knowledge of the Risen Christ before the full Pentecostal fire
+                <em>Forty days and Ascension</em> — the risen Christ accompanies the disciples. After his Ascension they watch and pray together (Acts 1:3–14).
               </td>
               <td>
                 <em>First emergence of the Self</em> — wisdom begins to displace ego-reactivity; the ego starts to be oriented by the deeper centre rather than by persona or shadow; still partial, still only dawn
@@ -207,7 +212,7 @@
                 <em>The New Creation</em> — the Eschaton; the Wedding of the Lamb; the New Jerusalem of pure gold and crystal (Revelation 21–22); the rejected stone become cornerstone; grace as universal medicine perfecting all it enters
               </td>
               <td>
-                <em>Individuation as ongoing gift</em> — not a state achieved once but a dynamic, deepening orientation; the individuated person who transmutes others by their very presence; the Stone’s <em>multiplicatio</em> made personal
+                <em>Individuation as lifelong work</em> — the fruits of self-knowledge become visible in the way we live with other people.
               </td>
             </tr>
 
@@ -247,9 +252,9 @@
           <p class="soror-panel__kicker">Soror Mystica — Mystical Sister</p>
           <h3 class="soror-panel__title">The Contemplative Companion</h3>
           <div class="soror-panel__body">
-            <p>In the alchemical tradition, the <em>Soror Mystica</em> — the mystical sister — is the indispensable feminine counterpart to the male alchemist. She is not his assistant but his complement: the receptive, contemplative, intercessory dimension without which the Work cannot be completed. In the iconography of the <em>Rosarium Philosophorum</em> and related texts, the <em>coniunctio</em> of King and Queen, Sol and Luna, is the central image of the Opus — and neither principle can achieve the Work alone.</p>
-            <p>For the Christian reader, the <em>Soror Mystica</em> resonates on several levels simultaneously. She images the <em>Ecclesia</em> — the Church as Bride of Christ, whose receptive fidelity is integral to salvation history. She images the Blessed Virgin, whose <em>fiat</em> is the hinge-point of the Incarnation: the supreme moment when divinity took on the lead of human flesh, transforming the base into the gold. She images, in Jungian terms, the <em>Anima</em> — the soul-image, the inner feminine — whose integration is necessary for the wholeness of the Opus.</p>
-            <p>The tradition of <em>Sophia</em> — divine Wisdom — runs from Proverbs 8 through the Greek Fathers, through Bulgakov’s sophiology, and through the alchemists’ veneration of their prima materia as feminine. She is not a goddess competing with the Trinity but a dimension of God’s own self-communication: the gentle, beautiful, relational face of the Word through which the world was made and in which it is redeemed.</p>
+            <p>In our reading the <em>Soror Mystica</em>, the mystical sister, is a companion in the Work. Think of the king and queen in the <em>Rosarium Philosophorum</em>. What can either of them accomplish alone? The gifts of contemplation and action belong to women and men alike.</p>
+            <p>The image brings to mind the Church as Bride and Mary’s free <em>fiat</em>. In a different register, it may recall the Jungian anima. The woman who goes to visit Elizabeth has a life and a voice of her own, which no psychological symbol can contain.</p>
+            <p>Wisdom sets a table in Proverbs 9. Paul preaches Christ as the wisdom of God (1 Corinthians 1:24). Centuries later Bulgakov offers a disputed account of Sophia and creation. And here, in my own meditation, the sight of a companion laying a place for a stranger brings me back to Wisdom’s table.</p>
           </div>
         </div>
       </div>
@@ -269,7 +274,7 @@
         <!-- Circulatio diagram -->
         <img
           class="circulatio-diagram"
-          src="../assets/diagrams/circulatio.png"
+          src="../assets/plates/circulatio.webp" data-full="../assets/diagrams/circulatio.png"
           alt="Circulatio: cyclical transformation diagram showing the recursive movement of the Opus Magnum around the central Stone"
           loading="lazy"
           decoding="async"
@@ -277,9 +282,9 @@
 
         <div class="circulatio-text">
           <h3>Spiral, Not Line</h3>
-          <p>Medieval alchemists were clear: the Opus Magnum is not a one-time linear sequence but a <em>circulatio</em> — a circulation, a spiralling return. The matter is calcined, dissolved, distilled, and coagulated not once but many times, with each pass deepening and purifying what the previous cycle only began. The wheel keeps turning; the centre keeps drawing.</p>
-          <p>Spiritually, this means that the dark nights are not left behind but revisited at greater depth. The Albedo purity achieved at one stage of life will yield to a new Nigredo at the next. The Rubedo completion is always also a new beginning — the stone becoming Prima Materia once more for a higher, subtler Work. Each revolution of the wheel is not regression but ascent.</p>
-          <p>The Christian doctrines of ongoing conversion (<em>metanoia</em>), purgation, and sanctification follow the same logic. Theosis is a movement, not a destination; the saints grow from glory to glory (2 Corinthians 3:18), not from baseline to finish line. The alchemical <em>circulatio</em> images nothing less than a doctrine of grace operating through time.</p>
+          <p>A distillation may have to be repeated. The matter rises and returns, rises and returns. This is my favourite image of <em>circulatio</em>. The wheel keeps turning. The centre keeps drawing.</p>
+          <p>A familiar grief visits us again, and this time we have a name for it. Or perhaps it seems exactly as raw as it did the first time. There is no examination to pass, no colour we ought to have reached by now.</p>
+          <p>Christ died and rose once for all (Romans 6:9–10). It is we who keep coming back, Sunday by Sunday, year by year, to receive the gift. Here the <em>circulatio</em> gives me a picture of conversion, of our being changed from glory to glory (2 Corinthians 3:18).</p>
         </div>
       </div>
     </div>
@@ -296,91 +301,91 @@
 
       <div class="grid grid-3 gap-4 animate-on-scroll">
 
-        <a href="prima-materia.html" class="module-card animate-on-scroll" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/diagrams/prima-materia.png') center center / cover no-repeat">
+        <a href="prima-materia.html" class="module-card animate-on-scroll" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/plates/prima-materia.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">Prima Materia</h3>
           <p class="module-card__sub">The Unformed Substrate</p>
-          <p class="module-card__desc">The undifferentiated first substance — chaos before creation, shadow before light, the soul before grace.</p>
+          <p class="module-card__desc">The unformed earth in Genesis, the first matter in the vessel and the soul that wakes to grace.</p>
         </a>
 
-        <a href="four-elements.html" class="module-card animate-on-scroll delay-1" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/diagrams/four-elements.png') center center / cover no-repeat">
+        <a href="four-elements.html" class="module-card animate-on-scroll delay-1" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/plates/four-elements.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">The Four Elements</h3>
           <p class="module-card__sub">Earth · Water · Fire · Air</p>
           <p class="module-card__desc">The elemental grammar of the cosmos — from Aristotle to liturgy, from matter to sacrament.</p>
         </a>
 
-        <a href="sulphur-mercury-salt.html" class="module-card animate-on-scroll delay-2" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/diagrams/sulphur-mercury-salt.png') center center / cover no-repeat">
+        <a href="sulphur-mercury-salt.html" class="module-card animate-on-scroll delay-2" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/plates/sulphur-mercury-salt.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">Tria Prima</h3>
           <p class="module-card__sub">Sulphur · Mercury · Salt</p>
           <p class="module-card__desc">Paracelsus’ triad of essence — soul, spirit, and body in symbolic chemistry.</p>
         </a>
 
-        <a href="nigredo.html" class="module-card module-card--nigredo animate-on-scroll delay-3" data-bg="linear-gradient(rgba(8,8,12,0.60), rgba(8,8,12,0.84)), url('../assets/diagrams/nigredo.png') center center / cover no-repeat">
+        <a href="nigredo.html" class="module-card module-card--nigredo animate-on-scroll delay-3" data-bg="linear-gradient(rgba(8,8,12,0.60), rgba(8,8,12,0.84)), url('../assets/plates/nigredo.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">Nigredo</h3>
           <p class="module-card__sub">Stage I — The Black Phase</p>
           <p class="module-card__desc">Dissolution, putrefaction, dark night. The collapse of false form before transformation.</p>
         </a>
 
-        <a href="albedo.html" class="module-card module-card--albedo animate-on-scroll delay-4" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/diagrams/albedo.png') center center / cover no-repeat">
+        <a href="albedo.html" class="module-card module-card--albedo animate-on-scroll delay-4" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/plates/albedo.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">Albedo</h3>
           <p class="module-card__sub">Stage II — The White Phase</p>
           <p class="module-card__desc">Purification, lunar reflection, and renewal. The whitening after the blackness.</p>
         </a>
 
-        <a href="citrinitas.html" class="module-card module-card--citrinitas animate-on-scroll delay-5" data-bg="linear-gradient(rgba(13,12,6,0.60), rgba(13,12,6,0.84)), url('../assets/diagrams/citrinitas.png') center center / cover no-repeat">
+        <a href="citrinitas.html" class="module-card module-card--citrinitas animate-on-scroll delay-5" data-bg="linear-gradient(rgba(13,12,6,0.60), rgba(13,12,6,0.84)), url('../assets/plates/citrinitas.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">Citrinitas</h3>
           <p class="module-card__sub">Stage III — The Yellow Phase</p>
-          <p class="module-card__desc">The lost stage. Solar wisdom dawning. Sophia. The threshold before fullness.</p>
+          <p class="module-card__desc">Solar wisdom dawning. Sophia. The threshold before fullness.</p>
         </a>
 
-        <a href="rubedo.html" class="module-card module-card--rubedo animate-on-scroll" data-bg="linear-gradient(rgba(14,6,8,0.60), rgba(14,6,8,0.84)), url('../assets/diagrams/rubedo-phoenix.png') center center / cover no-repeat">
+        <a href="rubedo.html" class="module-card module-card--rubedo animate-on-scroll" data-bg="linear-gradient(rgba(14,6,8,0.60), rgba(14,6,8,0.84)), url('../assets/plates/rubedo-phoenix.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">Rubedo</h3>
           <p class="module-card__sub">Stage IV — The Red Phase</p>
           <p class="module-card__desc">Solar perfection, the <span class="latin">coniunctio</span>. Pentecost. Theosis. The Wedding of the Lamb.</p>
         </a>
 
-        <a href="philosophers-stone.html" class="module-card animate-on-scroll delay-1" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/diagrams/philosophers-stone.png') center center / cover no-repeat">
+        <a href="philosophers-stone.html" class="module-card animate-on-scroll delay-1" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/plates/philosophers-stone.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">The Philosopher’s Stone</h3>
           <p class="module-card__sub">Lapis Philosophorum</p>
           <p class="module-card__desc">The Stone that is not a stone. Christ as Lapis. Grace as universal tincture.</p>
         </a>
 
-        <a href="seven-metals.html" class="module-card animate-on-scroll delay-2" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/diagrams/seven-metals.png') center center / cover no-repeat">
+        <a href="seven-metals.html" class="module-card animate-on-scroll delay-2" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/plates/seven-metals.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">The Seven Metals</h3>
           <p class="module-card__sub">Planetary Rulers</p>
           <p class="module-card__desc">Lead to Gold: the planetary ladder of transformation and Dante’s <span class="latin">Paradiso</span>.</p>
         </a>
 
-        <a href="opus-magnum.html" class="module-card animate-on-scroll delay-3" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/diagrams/opus-magnum.png') center center / cover no-repeat">
+        <a href="opus-magnum.html" class="module-card animate-on-scroll delay-3" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/plates/opus-magnum.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">The Opus Magnum</h3>
           <p class="module-card__sub">The Great Work — Full Map</p>
           <p class="module-card__desc">Unified overview: alchemy, salvation history, and Jungian individuation in parallel.</p>
         </a>
 
-        <a href="jung.html" class="module-card animate-on-scroll delay-4" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/diagrams/jung.png') center center / cover no-repeat">
+        <a href="jung.html" class="module-card animate-on-scroll delay-4" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/plates/jung.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">Jung <em>&amp;</em> Alchemy</h3>
           <p class="module-card__sub">Depth Psychology &amp; Faith</p>
           <p class="module-card__desc">Where Jung converges with Christian theology — and where they part ways.</p>
         </a>
 
-        <a href="bibliography.html" class="module-card animate-on-scroll delay-5" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/diagrams/bibliography.png') center center / cover no-repeat">
+        <a href="bibliography.html" class="module-card animate-on-scroll delay-5" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/plates/bibliography.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">Bibliography</h3>
           <p class="module-card__sub">Sources &amp; Further Reading</p>
           <p class="module-card__desc">Primary alchemical sources, Christian theology, Jung, and integrative scholarship.</p>
         </a>
 
-        <a href="cross-reference.html" class="module-card module-card--index animate-on-scroll" style="grid-column: 1 / -1;" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/diagrams/rebis.png') center center / cover no-repeat">
+        <a href="cross-reference.html" class="module-card module-card--index animate-on-scroll" style="grid-column: 1 / -1;" data-bg="linear-gradient(rgba(14,11,8,0.60), rgba(14,11,8,0.84)), url('../assets/plates/rebis.webp') center center / cover no-repeat">
           <div class="module-card__phase"></div>
           <h3 class="module-card__title">Theological Cross-Reference Index</h3>
           <p class="module-card__sub">Searchable Index</p>
@@ -397,8 +402,8 @@
       <div class="opus-closing animate-on-scroll">
         <p class="opus-closing__label">Ora et Labora</p>
         <blockquote class="opus-closing__quote">
-          “We are always beginners in the spiritual life — and the Opus<br>
-          never ends; it only deepens, turn by turn.”
+          We are always beginners in the spiritual life — and the Opus<br>
+          never ends; it only deepens, turn by turn.
         </blockquote>
         <p class="opus-closing__note">
           From every completed cycle, the matter returns — purified, made more subtle,
@@ -409,6 +414,7 @@
     </div>
   </section>
 
+  </main>
   <footer class="footer" role="contentinfo">
     <div class="container">
       <p class="footer__text">
@@ -419,5 +425,9 @@
   </footer>
 
   <script src="../js/main.js"></script>
+  <script src="../js/diagrams.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/reader.js"></script>
+  <script src="../js/offline.js"></script>
 </body>
 </html>

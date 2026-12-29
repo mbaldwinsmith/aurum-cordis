@@ -4,7 +4,7 @@
   --rub-surface: #160a0c;
   --rub-card:    #1e0e10;
   --rub-red:     #8b1a1a;
-  --rub-red-lt:  #c42828;
+  --rub-red-lt:  #f68e87;
   --rub-crimson: #a01818;
   --rub-gold:    #c9a227;
   --rub-gold-lt: #dbb84a;
@@ -132,7 +132,7 @@ body { background-color: var(--rub-bg); }
 }
 .coniunctio-diagram__label {
   font-family: var(--font-label);
-  font-size: 10px;
+  font-size: var(--text-xs);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--color-text-muted);
@@ -211,4 +211,12 @@ body { background-color: var(--rub-bg); }
 .site-footer {
   background: var(--rub-surface);
   border-top-color: rgba(139,26,26,0.25);
+}
+
+.coniunctio-diagram { row-gap: 24px; }
+@media (max-width: 52em) {
+  .coniunctio-diagram { flex-direction: column; }
+}
+@media (min-width: 52.01em) {
+  .coniunctio-diagram__arrow:nth-child(4) { transform: rotate(-90deg); }
 }

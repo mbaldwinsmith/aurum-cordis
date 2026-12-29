@@ -57,6 +57,16 @@
 
   let allEntries = [];
 
+  // Explicit section IDs take precedence over inferred operation titles.
+  const anchors = {
+    'prima-materia':'alch-title', fire:'fire-card-title', air:'air-card-title',
+    earth:'earth-card-title', water:'water-card-title', 'quinta-essentia':'quinta-title',
+    'mercury-tria':'mercury-title', nigredo:'theory-title', albedo:'theory-title',
+    citrinitas:'theory-title', rubedo:'theory-title', lapis:'theory-title',
+    'seven-metals':'ladder-title', 'lead-saturn':'section-lead', 'gold-sun':'section-gold',
+    'silver-moon':'section-silver', 'opus-magnum':'intro-title', 'soror-mystica':'soror-title'
+  };
+
   function buildCard(e, query) {
     const catClass = CAT_CLASS[e.category] || '';
     const hName = highlight(e.alchemical_term, query);
@@ -65,10 +75,10 @@
     const theoryCells = e.theological_correlates.map((t) => `<li>${highlight(t, query)}</li>`).join('');
     const scriptureCells = e.scripture.map((s) => `<li class="scripture-ref">${highlight(s, query)}</li>`).join('');
     const jungianCells = e.jungian.map((j) => `<li>${highlight(j, query)}</li>`).join('');
-    const pageBase = e.page;
+    const pageBase = e.page.includes('#') ? e.page : e.page + '#' + (anchors[e.id] || e.id + '-title');
 
     return `
-      <article class="xref-entry ${catClass}" data-id="${e.id}">
+      <article id="entry-${e.id}" tabindex="-1" class="xref-entry ${catClass}" data-id="${e.id}">
         <div class="entry-term">
           <div class="entry-term__name">${hName}</div>
           <div class="entry-term__latin">${hLatin}</div>
@@ -176,6 +186,18 @@
     });
 
     applyFilters();
+    function goToEntry() {
+      if (!location.hash.startsWith('#entry-')) return;
+      const id = location.hash.slice(1);
+      if (!document.getElementById(id)) document.getElementById('filter-reset').click();
+      const target = document.getElementById(id);
+      if (target) {
+        target.focus({ preventScroll:true });
+        target.scrollIntoView({ behavior:'instant' });
+      }
+    }
+    goToEntry();
+    window.addEventListener('hashchange', goToEntry);
   }
 
   fetch('../data/cross-reference.json')

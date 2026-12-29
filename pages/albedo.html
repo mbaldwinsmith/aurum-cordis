@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +13,13 @@
   <link rel="stylesheet" href="../css/animations.css" />
   <link rel="stylesheet" href="../css/components.css" />
   <link rel="stylesheet" href="../css/pages/albedo.css" />
-  <link rel="icon" type="image/png" href="../assets/diagrams/aurum-cordis.png" />
+  <link rel="icon" type="image/png" href="../assets/icon-192.png" />
+  <link rel="canonical" href="https://mbaldwinsmith.github.io/aurum-cordis/pages/albedo.html" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#16100b" />
+  <link rel="apple-touch-icon" href="../assets/icon-192.png" />
+  <link rel="stylesheet" href="../css/edition.css" />
+  <link rel="stylesheet" href="../css/reader.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -23,8 +29,8 @@
   <nav class="nav" aria-label="Site navigation">
     <div class="nav__inner">
       <a href="../index.html" class="nav__brand" aria-label="Aurum Cordis — Home">
-        <img class="nav__sigil" src="../assets/diagrams/aurum-cordis.png" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
-        <div class="nav__title">Aurum Cordis<span>The Golden Heart</span></div>
+        <img class="nav__sigil" src="../assets/plates/aurum-cordis-small.webp" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
+        <div class="nav__title">Aurum Cordis<span>The Gold of the Heart</span></div>
       </a>
       <button class="nav__hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
         <span class="nav__hamburger-line"></span>
@@ -61,11 +67,13 @@
 
         <li class="nav__dropdown">
           <button class="nav__link nav__dropdown-toggle" aria-haspopup="true" aria-expanded="false">
-            Reference <span class="nav__chevron" aria-hidden="true">▾</span>
+            Further reading <span class="nav__chevron" aria-hidden="true">▾</span>
           </button>
           <ul class="nav__dropdown-menu" role="list">
             <li><a href="opus-magnum.html" class="nav__dropdown-link">Opus Magnum</a></li>
             <li><a href="jung.html" class="nav__dropdown-link">Jung &amp; Alchemy</a></li>
+            <li><a href="sophia.html" class="nav__dropdown-link">Sophia</a></li>
+            <li><a href="epilogue.html" class="nav__dropdown-link">Epilogue</a></li>
             <li><a href="bibliography.html" class="nav__dropdown-link">Bibliography</a></li>
             <li><a href="cross-reference.html" class="nav__dropdown-link">Index</a></li>
           </ul>
@@ -79,7 +87,7 @@
     <div class="ab-hero__bg" aria-hidden="true"></div>
     <div class="ab-hero__content">
 
-      <img class="luna-emblem animate-on-scroll" src="../assets/diagrams/albedo.png" alt="Luna — the Moon: alchemical symbol of Albedo, the purified and reflective silver disc" fetchpriority="high" decoding="async" />
+      <img class="luna-emblem animate-on-scroll" src="../assets/plates/albedo.webp" data-full="../assets/diagrams/albedo.png" alt="Luna — the Moon: alchemical symbol of Albedo, the purified and reflective silver disc" fetchpriority="high" decoding="async" />
 
       <p class="hero__eyebrow animate-on-scroll delay-1">Stage II of the Opus Magnum</p>
       <h1 class="hero__title animate-on-scroll delay-2" id="ab-title">Albedo</h1>
@@ -90,19 +98,19 @@
       <!-- Stage indicator -->
       <div class="stage-indicator animate-on-scroll delay-4" role="list" aria-label="Opus Magnum stages">
         <div class="stage-indicator__stage" role="listitem">
-          <img class="stage-indicator__img" src="../assets/diagrams/nigredo.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="stage-indicator__img" src="../assets/plates/nigredo-small.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <span class="stage-indicator__name">Nigredo</span>
         </div>
         <div class="stage-indicator__stage active" role="listitem">
-          <img class="stage-indicator__img" src="../assets/diagrams/albedo.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="stage-indicator__img" src="../assets/plates/albedo-small.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <span class="stage-indicator__name">Albedo</span>
         </div>
         <div class="stage-indicator__stage" role="listitem">
-          <img class="stage-indicator__img" src="../assets/diagrams/citrinitas.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="stage-indicator__img" src="../assets/plates/citrinitas-small.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <span class="stage-indicator__name">Citrinitas</span>
         </div>
         <div class="stage-indicator__stage" role="listitem">
-          <img class="stage-indicator__img" src="../assets/diagrams/rubedo-phoenix.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="stage-indicator__img" src="../assets/plates/rubedo-phoenix-small.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <span class="stage-indicator__name">Rubedo</span>
         </div>
       </div>
@@ -110,12 +118,13 @@
     </div>
   </section>
 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1">
 
     <!-- ── Task 5.1: Alchemical Theory ── -->
     <section class="section" id="alchemical-theory" aria-labelledby="theory-title">
       <div class="container container--narrow">
 
+        <p class="register"><a href="../index.html#intro-title">◇ Analogy</a></p>
         <h2 id="theory-title" class="section-heading section-heading--sm animate-on-scroll">
           The Whitening: After Darkness, Light
         </h2>
@@ -254,7 +263,7 @@
             <p class="process-card__english">The Washing</p>
             <p class="process-card__alch">The blackened matter is washed repeatedly — water passed over it again and again until the impurities are carried away. What the fire consumed but could not remove, the water now cleanses. Ablutio is patient and repeated: it is not a single washing but a discipline of return, each cycle revealing a little more of the purified substance beneath.</p>
             <p class="process-card__section-label">Christian Parallel</p>
-            <p class="process-card__christian">Confession and absolution as repeated Ablutio — the sacramental washing that is returned to not because it is ineffective but because purification is a process, not an event. “If we confess our sins, he is faithful and just and will forgive us our sins and purify us from all unrighteousness” (1 John 1:9).</p>
+            <p class="process-card__christian">Confession and absolution as repeated Ablutio — the sacramental washing that is returned to not because it is ineffective but because purification is a process, not an event. “If we confess our sins, he is faithful and just and will forgive us our sins and purify us from all unrighteousness” (1 John 1:9 · NIV).</p>
           </article>
 
           <article class="process-card animate-on-scroll delay-1" aria-labelledby="sublimatio-title">
@@ -262,7 +271,7 @@
             <p class="process-card__english">The Sublimation</p>
             <p class="process-card__alch">The volatile spirit within the matter rises — ascending from the base substance, leaving the impure earthy residue behind. The matter separates into above and below: the spiritual principle rises, the gross material falls. Sublimatio is the operation in which the heavenly and earthly dimensions of the substance are distinguished and the spiritual takes its proper precedence.</p>
             <p class="process-card__section-label">Christian Parallel</p>
-            <p class="process-card__christian">The Transfiguration as Sublimatio: the divine nature of Christ, always present but hidden, rises through the veil of ordinary appearance and blazes forth. “His face shone like the sun, and his clothes became white as the light” (Matthew 17:2). The spiritual reality within the human form ascends into visibility.</p>
+            <p class="process-card__christian">The Transfiguration as <em>Sublimatio</em>. On the mountain the disciples see the face they know shining like the sun (Matthew 17:2). Christ’s humanity itself shines with his glory.</p>
           </article>
 
           <article class="process-card animate-on-scroll delay-2" aria-labelledby="distillatio-title">
@@ -283,7 +292,8 @@
       <div class="container container--narrow">
 
         <p class="page-header__eyebrow animate-on-scroll">Christian Theological Correlates</p>
-        <h2 id="christian-title" class=" section-headinganimate-on-scroll">
+        <p class="register"><a href="../index.html#intro-title">◇ Analogy</a></p>
+        <h2 id="christian-title" class=" section-heading animate-on-scroll">
           Transfiguration, Baptismal White, and the Purified Soul
         </h2>
 
@@ -297,15 +307,7 @@
             sun, his garments become white as light itself, and the voice of the Father speaks from the
             cloud. Moses and Elijah appear beside him, linking the moment to the whole arc of sacred history.
           </p>
-          <p>
-            For the Christian alchemist, the Transfiguration is not a different event from the Passion
-            but its necessary complement. Between these two poles — the darkened sun of Golgotha and the
-            blazing face of Tabor — the whole dynamic of the Christian spiritual life is set.
-            The Transfiguration reveals what the Incarnate Christ <em>always is</em>: the divine glory
-            hidden within the human form, the Luna that is secretly filled with solar light.
-            At Transfiguration, the Sublimatio is performed: the volatile spirit of divinity rises
-            through the veil of flesh and becomes visible.
-          </p>
+          <p>Between the darkened sun of Golgotha and the blazing face of Tabor stands one and the same Lord. The face which shines on the mountain will be spat upon. The hands which touch the terrified disciples will be pierced. If anything rises here, it is the gaze of the disciple, lifted for an instant to behold the glory of the incarnate Son.</p>
           <p>
             Crucially, the Transfiguration precedes the Passion in the Gospel narrative —
             it is not simply a reward that follows suffering but a revelation that precedes it.
@@ -319,7 +321,7 @@
           After six days Jesus took with him Peter, James and John the brother of James,
           and led them up a high mountain by themselves. There he was transfigured before them.
           His face shone like the sun, and his clothes became white as the light.
-          <cite>Matthew 17:1–2</cite>
+          <cite>Matthew 17:1–2 · NIV</cite>
         </blockquote>
 
         <div class="divider animate-on-scroll"><span class="divider__glyph">☽</span></div>
@@ -334,14 +336,7 @@
             into white: purified, reborn, clothed not in their own merit but in the righteousness
             of the one into whom they have been baptised.
           </p>
-          <p>
-            The Book of Revelation reaches for the same image at the cosmic scale: “These are they
-            who have come out of the great tribulation; they have washed their robes and made them
-            white in the blood of the Lamb” (Revelation 7:14). The paradox is alchemically precise:
-            the whiteness comes <em>through</em> the blood, not despite it. The darkness of Nigredo
-            — the tribulation, the suffering, the dissolution — is what produces the white, not what
-            prevents it. The robe is washed in what stains ordinary cloth and comes out clean.
-          </p>
+          <p>In Revelation 7:14 the robes are washed white in the blood of the Lamb. The paradox is alchemically precise. What should stain the cloth makes it clean. The saving power belongs to the Lamb, and no amount of suffering can purchase it.</p>
           <p>
             This baptismal white is also eschatological: the robes of the martyrs in Revelation,
             the wedding garment of the parable (Matthew 22:11–12), the armies of heaven in white
@@ -356,14 +351,7 @@
         <!-- Purgation / C.S. Lewis -->
         <div class="content-prose content-prose--full animate-on-scroll">
           <h3>III. Purgation and <em>The Great Divorce</em></h3>
-          <p>
-            In Catholic and Anglo-Catholic theology, <strong>Purgatory</strong> is the doctrine
-            that purification — Albedo — may be a process that continues beyond death, that the
-            mercy of God does not simply overlook what is unformed and impure in the soul but
-            works to complete its purification. The tradition is divided and contested, but its
-            intuition is alchemically sound: Albedo takes time, and time may be more than one
-            life can always provide.
-          </p>
+          <p>In Roman Catholic teaching, <strong>Purgatory</strong> is the final purification of those who die in God’s friendship and are assured of salvation. Christians differ about how to speak of this mystery. Some Anglo-Catholics, too, pray for the departed in the hope of a healing completed beyond death. Here Albedo is a way of imagining the tenderness with which God finishes what he has begun.</p>
           <p>
             C.S. Lewis, in <em>The Great Divorce</em> (1945), gave the most vivid imaginative
             account of purgatorial Albedo in twentieth-century English. The grey town,
@@ -387,24 +375,9 @@
           <div>
             <p class="songs-panel__label">Song of Songs</p>
             <h4 class="songs-panel__title">From <em>Nigra sum</em> to <em>Tota pulchra es</em></h4>
-            <p class="songs-panel__body">
-              The Song of Songs contains within itself the movement from Nigredo to Albedo.
-              The Bride’s first word is an act of confession and hope simultaneously:
-            </p>
-            <p class="songs-panel__verse">
-              “I am dark but lovely, daughters of Jerusalem,<br>
-              like the tents of Kedar,<br>
-              like the curtains of Solomon.<br>
-              Do not stare at me because I am dark,<br>
-              for the sun has gazed upon me.”
-            </p>
-            <p class="songs-panel__body">
-              <span class="latin">Nigra sum sed formosa</span> — “I am black but beautiful” (Song 1:5, Vulgate).
-              The darkness is not denied but neither is it the final word. By the end of the Song,
-              the Beloved is addressed in the voice of full Albedo: <span class="latin">Tota pulchra es, amica mea</span>
-              — “You are altogether beautiful, my love; there is no flaw in you” (Song 4:7).
-              The journey of the Song is the journey of the Opus.
-            </p>
+            <p class="songs-panel__body">Before we bring our colours to the Song, listen to the woman speaking. She has worked in the vineyards under the heat of the sun.</p>
+            <p class="songs-panel__verse">“I am black and beautiful”<br>Song of Songs 1:5, NABRE</p>
+            <p class="songs-panel__body">The woman is already beautiful. Her beloved’s <em>Tota pulchra es</em> (Song 4:7) answers what she knows about herself. If there is an Albedo here, perhaps it is our own eyes that need washing, until we can see her as she is. The colours in the crucible tell us nothing about the worth or purity of human skin.</p>
           </div>
 
           <div class="songs-panel__divider" aria-hidden="true"></div>
@@ -461,24 +434,8 @@
         <!-- Soul purified / Marian -->
         <div class="content-prose content-prose--full animate-on-scroll">
           <h3>V. The Anima Purified: Mary as <span class="latin">Luna Plena</span></h3>
-          <p>
-            The Christian theological tradition has always associated Mary with the moon —
-            not merely as poetic imagery but as a precise theological statement about receptivity,
-            reflection, and mediation. The moon does not generate light; it receives it and
-            reflects it. Mary does not generate the divine life; she receives the Word and
-            presents him to the world. She is, in this sense, the supreme embodiment of Albedo:
-            the purified soul-substance that has become a perfect mirror of the divine radiance.
-          </p>
-          <p>
-            The Immaculate Conception, interpreted not as a claim about biological process but
-            as a theological description of the soul’s capacity to receive grace without
-            the resistance of a darkened will, is an Albedo statement: a human soul so purified,
-            so transparent to the divine, that the Word can find in her a fitting vessel.
-            The <span class="latin">fiat</span> — “Let it be done to me according to your word”
-            (Luke 1:38) — is the perfect act of Albedo: the receptive, reflective, entirely
-            transparent response that neither adds to nor subtracts from what God is doing,
-            but simply allows it, perfectly.
-          </p>
+          <p>There is a lovely way of thinking of Mary as <em>Luna</em>. The moon receives the light of the sun and gives it to us in the very hours when we cannot see the sun. At Cana, with the wine running out, Mary notices the need and turns the servants’ attention to her Son (John 2:1–5).</p>
+          <p>The Catholic dogma of the Immaculate Conception concerns Mary’s own conception. From its first instant, by a singular grace in view of Christ’s merits, she was preserved from original sin. Here the analogy of washing gives way to that of a gift already received. At the Annunciation her <em>fiat</em> is a free and courageous answer (Luke 1:38). She rises and goes in haste to Elizabeth. See how quickly the moonlight becomes hospitality.</p>
         </div>
 
       </div>
@@ -489,7 +446,8 @@
       <div class="container container--narrow">
 
         <p class="page-header__eyebrow animate-on-scroll">Jungian Dimension</p>
-        <h2 id="jung-title" class=" section-headinganimate-on-scroll">
+        <p class="register"><a href="../index.html#intro-title">◇ Analogy</a></p>
+        <h2 id="jung-title" class=" section-heading animate-on-scroll">
           The Anima Purified and the Moon of the Deep Self
         </h2>
 
@@ -556,12 +514,8 @@
         </div>
 
         <div class="epigraph animate-on-scroll">
-          <p class="epigraph__text">
-            “The Anima acts like a soul guide to the regions of a purer light… she is ultimately
-            connected with the figure of the Sophia, the divine wisdom who is ‘more mobile than
-            any motion’ and who ‘reaches mightily from one end to the other.’”
-          </p>
-          <p class="epigraph__source">C.G. Jung, <span class="latin">Mysterium Coniunctionis</span>, CW 14, §226</p>
+          <p class="epigraph__text">At Cana, to see that the wine has run out is already a beginning of wisdom.</p>
+          <p class="epigraph__source">Aurum Cordis · A meditation on John 2</p>
         </div>
 
       </div>
@@ -601,24 +555,15 @@
           </div>
           <div class="footnote" id="fn-3">
             <span class="footnote__number">3</span>
-            <span>C.S. Lewis, <em>The Great Divorce</em> (1945). For theological analysis of Lewis’s
-            purgatorial imagination, see Jerry Root and Mark Neal, <em>The Surprising Imagination of
-            C.S. Lewis</em> (2015). On purgatory in Protestant-Catholic dialogue, see
-            Jerry Walls, <em>Purgatory: The Logic of Total Transformation</em> (2012).</span>
+            <span><em>Catechism of the Catholic Church</em> §§1030–1032. C.S. Lewis, <em>The Great Divorce</em>, offers an imaginative comparison. The story is no timetable of the afterlife.</span>
           </div>
           <div class="footnote" id="fn-4">
             <span class="footnote__number">4</span>
-            <span>On Mary as <span class="latin">Luna</span> in theological and symbolic tradition, see
-            Marina Warner, <em>Alone of All Her Sex</em> (1976), ch. 16;
-            and Pope John Paul II, <em>Redemptoris Mater</em> (1987), §26–27 on Mary’s
-            receptive <span class="latin">fiat</span>.</span>
+            <span>On Mary’s conception see the <em>Catechism of the Catholic Church</em> §§490–493. For her active faith see <em>Redemptoris Mater</em> §13 and <em>Lumen Gentium</em> §§56, 60–63. The moon is a devotional image.</span>
           </div>
           <div class="footnote" id="fn-5">
             <span class="footnote__number">5</span>
-            <span>Jung on the Anima and Albedo: <em>Psychology and Alchemy</em>, CW 12, §§221–239;
-            <em>Mysterium Coniunctionis</em>, CW 14, §§226–247. On the Anima as guide toward Sophia,
-            see Emma Jung and Marie-Louise von Franz, <em>The Grail Legend</em> (1970);
-            and von Franz, <em>Alchemy: An Introduction to the Symbolism and the Psychology</em> (1980).</span>
+            <span>For the psychological vocabulary see C.G. Jung, <em>Aion</em>, chapter III. Mary’s life cannot be exhausted by an archetype.</span>
           </div>
         </div>
       </div>
@@ -627,12 +572,10 @@
   </main>
 
   <footer class="site-footer">
-    <img class="site-footer__sigil" src="../assets/diagrams/aurum-cordis.png" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+    <img class="site-footer__sigil" src="../assets/plates/aurum-cordis-small.webp" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async" />
     <p class="site-footer__latin"><em>Ora et Labora et Lege</em></p>
     <ul class="site-footer__links" role="list">
       <li><a href="../index.html" class="site-footer__link">Home</a></li>
-      <li><a href="nigredo.html" class="site-footer__link">← Nigredo</a></li>
-      <li><a href="citrinitas.html" class="site-footer__link">Next: Citrinitas →</a></li>
       <li><a href="bibliography.html" class="site-footer__link">Bibliography</a></li>
         <li><a href="cross-reference.html" class="site-footer__link">Index</a></li>
     </ul>
@@ -641,5 +584,9 @@
 
   <button class="scroll-to-top" aria-label="Scroll to top of page">&#8593;</button>
   <script src="../js/main.js"></script>
+  <script src="../js/diagrams.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/reader.js"></script>
+  <script src="../js/offline.js"></script>
 </body>
 </html>

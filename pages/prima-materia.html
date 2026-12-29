@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +13,13 @@
   <link rel="stylesheet" href="../css/animations.css" />
   <link rel="stylesheet" href="../css/components.css" />
   <link rel="stylesheet" href="../css/pages/prima-materia.css" />
-  <link rel="icon" type="image/png" href="../assets/diagrams/aurum-cordis.png" />
+  <link rel="icon" type="image/png" href="../assets/icon-192.png" />
+  <link rel="canonical" href="https://mbaldwinsmith.github.io/aurum-cordis/pages/prima-materia.html" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#16100b" />
+  <link rel="apple-touch-icon" href="../assets/icon-192.png" />
+  <link rel="stylesheet" href="../css/edition.css" />
+  <link rel="stylesheet" href="../css/reader.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -24,10 +30,10 @@
   <nav class="nav" aria-label="Site navigation">
     <div class="nav__inner">
       <a href="../index.html" class="nav__brand" aria-label="Aurum Cordis — Home">
-        <img class="nav__sigil" src="../assets/diagrams/aurum-cordis.png" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
+        <img class="nav__sigil" src="../assets/plates/aurum-cordis-small.webp" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
         <div class="nav__title">
           Aurum Cordis
-          <span>The Golden Heart</span>
+          <span>The Gold of the Heart</span>
         </div>
       </a>
       <button class="nav__hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
@@ -65,11 +71,13 @@
 
         <li class="nav__dropdown">
           <button class="nav__link nav__dropdown-toggle" aria-haspopup="true" aria-expanded="false">
-            Reference <span class="nav__chevron" aria-hidden="true">▾</span>
+            Further reading <span class="nav__chevron" aria-hidden="true">▾</span>
           </button>
           <ul class="nav__dropdown-menu" role="list">
             <li><a href="opus-magnum.html" class="nav__dropdown-link">Opus Magnum</a></li>
             <li><a href="jung.html" class="nav__dropdown-link">Jung &amp; Alchemy</a></li>
+            <li><a href="sophia.html" class="nav__dropdown-link">Sophia</a></li>
+            <li><a href="epilogue.html" class="nav__dropdown-link">Epilogue</a></li>
             <li><a href="bibliography.html" class="nav__dropdown-link">Bibliography</a></li>
             <li><a href="cross-reference.html" class="nav__dropdown-link">Index</a></li>
           </ul>
@@ -85,7 +93,7 @@
     <div class="pm-hero__content">
 
       <!-- Prima Materia SVG: chaotic overlapping circles with central point -->
-      <img class="pm-hero__emblem animate-on-scroll" src="../assets/diagrams/prima-materia.png" alt="Alchemical symbol of Prima Materia: overlapping circles surrounding a central point, representing the undifferentiated source of all things" fetchpriority="high" decoding="async" />
+      <img class="pm-hero__emblem animate-on-scroll" src="../assets/plates/prima-materia.webp" data-full="../assets/diagrams/prima-materia.png" alt="Alchemical symbol of Prima Materia: overlapping circles surrounding a central point, representing the undifferentiated source of all things" fetchpriority="high" decoding="async" />
 
       <p class="hero__eyebrow animate-on-scroll delay-1">The Foundation of the Work</p>
 
@@ -99,18 +107,16 @@
       </p>
 
       <blockquote class="animate-on-scroll delay-4" style="max-width: 600px; margin: 0 auto; font-style: italic; font-family: var(--font-body); font-size: var(--text-md); color: var(--color-text-muted); line-height: 1.65; border-left: 2px solid var(--color-border-strong); padding-left: var(--space-3);">
-        “That which is below is like that which is above, and that which is above is like that which is below,
-        to accomplish the miracles of the one thing. And as all things have proceeded from the one,
-        through the mediation of the one, so all things are born of this one thing by adaptation.”
+        What is below resembles what is above. The many have their beginning in one, and from the one a multitude of forms is born.
         <cite style="display: block; margin-top: var(--space-2); font-style: normal; font-family: var(--font-label); font-size: var(--text-xs); letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-sulphur-gold);">
-          The Emerald Tablet (<span class="latin">Tabula Smaragdina</span>), attr. Hermes Trismegistus
+          Free rendering after the <em>Emerald Tablet</em>, traditionally attributed to Hermes Trismegistus
         </cite>
       </blockquote>
 
     </div>
   </section>
 
-  <main id="main-content">
+  <main id="main-content" tabindex="-1">
 
     <!-- Three-lens summary cards -->
     <section class="section section--sm" aria-labelledby="lenses-title">
@@ -131,11 +137,7 @@
           <article class="card card--cinnabar animate-on-scroll delay-1" aria-labelledby="card-christian-title">
             <p class="card__label">Christian</p>
             <h3 class="card__title" id="card-christian-title">Tohu wa-Bohu &amp; Kenosis</h3>
-            <p class="card__body">
-              The formless void of Genesis 1:2 over which the Spirit hovers; the unregenerate soul awaiting divine
-              fire; and the self-emptying of Christ who voluntarily entered the chaos of creaturely existence —
-              the Word made Prima Materia.
-            </p>
+            <p class="card__body">The waters of Genesis 1:2, the soul awakening to grace and the self-emptying of Christ, the Word made flesh.</p>
           </article>
 
           <article class="card card--vitriol animate-on-scroll delay-2" aria-labelledby="card-jungian-title">
@@ -159,42 +161,15 @@
 
           <div class="two-col__left">
             <h2 class="two-col__label">I. Alchemical Foundation</h2>
-            <h3 id="alch-title" class=" section-heading section-heading--smanimate-on-scroll">
+            <h3 id="alch-title" class=" section-heading section-heading--sm animate-on-scroll">
               The First Substance
             </h3>
 
             <div class="content-prose animate-on-scroll">
-              <p>
-                At the origin of every alchemical treatise stands a single, bewildering postulate: before you can
-                make anything, you must return to the thing from which everything is made.
-                The <span class="alchemical-term">Prima Materia</span> — First Matter — is that thing.
-                It is the undifferentiated substrate that underlies all metals, all substances, all beings.
-                In the Aristotelian framework that medieval alchemy inherited, it is pure <span class="latin">hyle</span>:
-                pure potentiality, matter without form, the vessel that can receive any quality but currently holds none.
-              </p>
-              <p>
-                <strong>Jabir ibn Hayyan</strong> (fl. 8th century, known in Latin as Geber), the foundational
-                figure of Arabic alchemy, described Prima Materia as the single principle underlying the
-                mineral kingdom: a substance composed of elemental qualities in different proportions, from which
-                all specific metals deviate and to which they can theoretically be returned.
-                For Jabir, the alchemical work was a precise, almost surgical rebalancing of these proportions.
-                The Prima Materia was not mystical vagueness but a rigorous theoretical posit.
-              </p>
-              <p>
-                Yet the tradition refused to leave it at that. The <span class="alchemical-term">Rosarium Philosophorum</span>
-                (c. 1550), one of the most influential late-medieval compilations, speaks of Prima Materia in language
-                that oscillates constantly between the chemical and the mystical:
-                it is “the root of all metals,” yet also “our chaos,” “the sea,” “the black earth.”
-                <strong>Paracelsus</strong> (1493–1541), who transformed alchemy’s theoretical foundations,
-                treated the Prima Materia as the universal substrate of nature from which the three principles —
-                Sulphur, Mercury, and Salt — are distilled by the divine art.
-              </p>
-              <p>
-                The <span class="alchemical-term">Emerald Tablet</span>, perhaps the most quoted text in all of
-                Western alchemy, situates the Prima Materia within a cosmic frame: “All things have proceeded
-                from the one.” That primordial one — the source from which everything comes and to which the
-                alchemist’s work returns — is the Prima Materia under its most exalted name.
-              </p>
+              <p>Where do we start? The philosopher may ask about matter as pure potentiality. The alchemist standing before a furnace has a more immediate problem. What shall I put into the vessel? Both questions can hide under the name <em>Prima Materia</em>.</p>
+              <p>The Arabic writings attributed to Jābir ibn Ḥayyān explore the balance of qualities in things. The identity and date of the writers behind this large corpus remain debated. A name on the title page is an uncertain guide, especially when the Latin name Geber also appears on later works.</p>
+              <p>The <em>Rosarium Philosophorum</em>, printed at Frankfurt in 1550, gathers many voices into a single garden. Its woodcuts invite us to imagine what happens in the vessel as a human drama. The familiar world of metals and liquids opens into the stranger world of lovers, death and renewal.</p>
+              <p>The <em>Emerald Tablet</em> speaks of the many proceeding from one. Here I read that little word <em>one</em> beside the alchemists’ search for a common beginning. The text leaves its reader plenty of room to wonder.</p>
             </div>
           </div>
 
@@ -222,12 +197,7 @@
                 practising a negative theology of matter: describing the indescribable by piling up inadequate
                 descriptions and trusting the reader to glimpse what lies behind them all.
               </p>
-              <p>
-                This should sound familiar to Christian ears. The Cappadocian Fathers applied the same logic
-                to the divine essence: God cannot be named, and therefore all names are true and none is
-                sufficient. The Prima Materia’s resistance to definition is not a flaw in the theory.
-                It is the theory’s most important claim.
-              </p>
+              <p>There is a distant echo here of the Christian practice of speaking of God and then falling silent. We can truly call God good. We cannot contain his goodness in our word. The mystery of the Creator exceeds every created analogy, even the elusive first matter.</p>
             </div>
 
             <div class="names-cloud animate-on-scroll" aria-label="Names given to Prima Materia by alchemical tradition">
@@ -269,7 +239,7 @@
       <div class="container container--narrow">
 
         <h2 class="page-header__eyebrow animate-on-scroll">Christian Theological Correlates</h2>
-        <h3 id="christian-title" class=" section-headinganimate-on-scroll">
+        <h3 id="christian-title" class=" section-heading animate-on-scroll">
           Chaos, Creation, and the Descending Word
         </h3>
 
@@ -284,14 +254,7 @@
             existence without differentiation, being without structure, the raw material of creation in its
             most naked state.
           </p>
-          <p>
-            This is the closest the Hebrew Bible comes to Prima Materia, and the parallel is not accidental.
-            The alchemical tradition absorbed it consciously. The spirit (<span class="latin">ruach</span>) of God
-            hovering over these waters is the <span class="latin">Spiritus</span> of alchemical theory —
-            the animating divine breath that begins to work upon the formless to draw out of it the order
-            latent within. Creation, on this reading, is the original Opus: God as the first alchemist,
-            drawing the world out of its chaos-state into differentiated, formed existence.
-          </p>
+          <p>In Genesis 1:2 the breath of God moves over the waters. What a picture for a reader who has watched the surface of a vessel tremble at the first touch of air. The resemblance is ours to ponder. The Spirit who gives life to creation is himself uncreated.</p>
         </div>
 
         <div class="divider animate-on-scroll"><span class="divider__glyph">✠</span></div>
@@ -306,42 +269,16 @@
             This guards crucial theological ground — divine freedom, divine sovereignty, the goodness of matter
             (which owes nothing to a malevolent anti-principle).
           </p>
-          <p>
-            Alchemical hylomorphism, with its Prima Materia as eternal substrate, seems to contradict this.
-            But the contradiction dissolves when we attend to the different levels of inquiry.
-            <span class="latin">Creatio ex nihilo</span> is an ontological claim about the absolute origin
-            of being. The Prima Materia is a <em>cosmological</em> and <em>symbolic</em> claim about how
-            transformation works within the already-created order. Once God has spoken the world into existence,
-            the processes of that world — including the processes of sanctification and soul-making —
-            operate upon something: a given, unchosen, disordered raw material. The Prima Materia names
-            that something. The two doctrines operate at different levels and need not conflict.
-          </p>
+          <p>A crucible already exists. So do the hands that hold it and the earth from which it was fashioned. <em>Prima Materia</em> is a way of asking where a transformation begins within creation. The question of why anything exists at all takes us beyond the vessel.</p>
         </div>
 
         <div class="divider animate-on-scroll"><span class="divider__glyph">✠</span></div>
 
         <!-- The unregenerate soul -->
         <div class="content-prose content-prose--full animate-on-scroll">
-          <h4>III. The Soul Before Grace</h4>
-          <p>
-            <strong>Origen of Alexandria</strong> (c. 184–253), in his daring cosmological speculations,
-            envisaged the pre-existent souls as originally formless rational beings (<span class="latin">noes</span>)
-            who “cooled” through neglect of the Good and fell into embodied existence. The material world is,
-            on his reading, itself a kind of remedial Prima Materia — a theatre of purification for disordered
-            souls. While the Church rejected the pre-existence of souls, Origen’s instinct survives:
-            the unregenerate self is formless in the theologically significant sense, a soul that has not yet
-            received the form of Christ.
-          </p>
-          <p>
-            <strong>Gregory of Nyssa</strong> (c. 335–395) is more careful and more useful.
-            In <span class="latin">De Anima et Resurrectione</span> and the <span class="latin">Life of Moses</span>,
-            Gregory describes the soul’s journey to God as a progressive receiving of divine form — an
-            endless <span class="latin">epektasis</span>, a stretching forward into the inexhaustible beauty of God.
-            The starting point is always a kind of darkness, a cloud of unknowing in which the soul recognises
-            its own formlessness before the divine light. Gregory’s soul begins in chaos and moves, through grace,
-            toward an ever-deeper participation in the divine nature. This is Prima Materia → Opus → Lapis
-            in patristic dress.
-          </p>
+          <h4>III. The Soul Awakening to Grace</h4>
+          <p>At what moment did grace first reach me? Before the first prayer I remember, before even the desire to pray, God was already at work. Origen’s speculations about souls before birth need not detain us here. We begin with the human being as we meet them, embodied, beloved, already bearing the image of God.</p>
+          <p>In Gregory of Nyssa’s <em>Life of Moses</em>, Moses sees light at the bush and later enters the darkness on Sinai. Darkness may come to the experienced contemplative. Here the colour sequence runs the other way. The closer Moses draws, the more he discovers how far the living God exceeds his grasp.</p>
         </div>
 
         <div class="divider animate-on-scroll"><span class="divider__glyph">✠</span></div>
@@ -356,21 +293,8 @@
             In the patristic tradition, this <span class="latin">kenosis</span> — self-emptying — was read as
             the divine Son’s voluntary assumption of creaturely limitation, vulnerability, and ultimately death.
           </p>
-          <p>
-            Read through the alchemical lens, <span class="latin">kenosis</span> is the Word’s descent into
-            the Prima Materia. The eternal, perfectly formed Logos takes on the formlessness of flesh —
-            enters the chaos not to be destroyed by it but to begin transforming it from within.
-            The Incarnation is the Opus beginning at its most radical point: not the alchemist working upon
-            the prima materia from outside, but the principle of form itself becoming matter,
-            the first alchemist becoming the first metal.
-          </p>
-          <p>
-            This is not merely poetic. It is a serious theological claim with deep patristic support.
-            Athanasius’s <span class="latin">On the Incarnation</span> insists that the Word took on a
-            human nature in order to recapitulate it, reform it from within, and restore to it the
-            <span class="latin">imago Dei</span> that sin had disordered. The Word, in becoming flesh,
-            did not simply enter matter — he began the Great Work upon it.
-          </p>
+          <p>Read through the alchemical lens, <em>kenosis</em> is a descent into the very stuff of our lives. The eternal Word takes a human body and a human soul, a voice with a local accent, hands that can blister, feet that grow weary on the road. He remains fully God.</p>
+          <p>Athanasius writes of the Word becoming human that we might share in divine life (<em>On the Incarnation</em> 54.3). The mystery is greater than anything the furnace can show us. It is the alchemist himself who comes to stand among us.</p>
         </div>
 
         <blockquote class="scripture animate-on-scroll">
@@ -385,28 +309,9 @@
         <!-- Mary as vas hermeticum -->
         <div class="content-prose content-prose--full animate-on-scroll">
           <h4>V. Mary as <span class="latin">Vas Hermeticum</span></h4>
-          <p>
-            If the Incarnation is the Opus beginning, the Virgin Mary is its first vessel.
-            Medieval iconography of the Annunciation frequently depicts the womb of Mary as a sealed chamber
-            — the <span class="latin">hortus conclusus</span> (enclosed garden) of the Song of Songs,
-            the <span class="latin">porta clausa</span> (closed gate) of Ezekiel. These are images of
-            enclosure, purity, and sealed containment: a space prepared for a transformation that cannot be
-            contaminated from outside.
-          </p>
-          <p>
-            The alchemists called their sealed crucible the <span class="alchemical-term">vas hermeticum</span>:
-            the hermetically sealed vessel in which the Opus was performed. C.G. Jung noted, with characteristic
-            boldness, that the imagery of Mary’s womb in medieval Mariology maps precisely onto this alchemical
-            concept. The sealed vessel is the condition of transformation; what goes in must not be able to
-            escape, and nothing from outside must enter to corrupt the work.
-          </p>
-          <p>
-            In Mary’s womb, the divine and human natures are first united — not yet in the full Rubedo of the
-            Resurrection, but in the initial, hidden conjoining that makes the Opus possible at all.
-            Mary, on this reading, is not peripheral to the alchemical theology of the Incarnation.
-            She is its necessary first instrument: the Prima Materia’s vessel, the chaos’s container,
-            the place where formlessness begins, silently, to receive its form.
-          </p>
+          <p>The enclosed garden of the Song (4:12) and the closed gate of Ezekiel (44:2) have both furnished Christians with images for the Virgin Mary. A reader of the alchemists may think of another kind of enclosure.</p>
+          <p>The alchemists’ <em>vas hermeticum</em> suggests to me the hiddenness of those nine months. The comparison falters the moment Mary speaks. A vessel cannot ask a question, give its consent or sing the Magnificat.</p>
+          <p>From the moment of his conception the Son is fully God and fully human. The union of his two natures in one person needs no further stage to complete it. And Mary, the Mother of God, goes out into the hill country to visit a kinswoman who is herself expecting a child. The first thing our sealed vessel does is to leave the house.</p>
         </div>
 
       </div>
@@ -418,7 +323,7 @@
       <div class="container container--narrow">
 
         <h2 class="page-header__eyebrow animate-on-scroll">Jungian Dimension</h2>
-        <h3 id="jung-title" class=" section-headinganimate-on-scroll">
+        <h3 id="jung-title" class=" section-heading animate-on-scroll">
           The Dark Substrate of the Psyche
         </h3>
 
@@ -471,11 +376,8 @@
         </div>
 
         <div class="epigraph animate-on-scroll">
-          <p class="epigraph__text">
-            “The prima materia has the quality of ubiquity: it can be found always and everywhere,
-            which is to say that projection can take place always and everywhere.”
-          </p>
-          <p class="epigraph__source">C.G. Jung, <span class="latin">Psychology and Alchemy</span>, CW 12, §433</p>
+          <p class="epigraph__text">Where shall I begin? Here, where I would least have thought to look.</p>
+          <p class="epigraph__source">Aurum Cordis · At the vessel</p>
         </div>
 
       </div>
@@ -486,7 +388,7 @@
       <div class="container container--narrow">
 
         <h2 class="page-header__eyebrow animate-on-scroll">Alchemical Motto</h2>
-        <h3 id="vitriol-title" class=" section-heading section-heading--smanimate-on-scroll">
+        <h3 id="vitriol-title" class=" section-heading section-heading--sm animate-on-scroll">
           The Way Down Is the Way In
         </h3>
 
@@ -579,9 +481,7 @@
 
           <div class="footnote" id="fn-1">
             <span class="footnote__number">1</span>
-            <span>The Emerald Tablet survives in Arabic (c. 8th–9th c.) and Latin (c. 12th c.) translations.
-            The locus classicus for alchemical commentary is the collection in J.J. Manget,
-            <span class="latin">Bibliotheca Chemica Curiosa</span> (1702).</span>
+            <span>Compare Isaac Newton’s English rendering of the <em>Emerald Tablet</em>, King’s College, Cambridge, Keynes MS 28, in <em>The Chymistry of Isaac Newton</em>. The opening English meditation is freely rendered.</span>
           </div>
           <div class="footnote" id="fn-2">
             <span class="footnote__number">2</span>
@@ -597,16 +497,11 @@
           </div>
           <div class="footnote" id="fn-4">
             <span class="footnote__number">4</span>
-            <span>On the <span class="latin">vas hermeticum</span> and its Marian correlate, see Jung,
-            <span class="latin">Psychology and Alchemy</span>, CW 12, §§ 303–304, 338–339;
-            and Barbara Obrist, <em>Les débuts de l’imagerie alchimique</em> (1982).</span>
+            <span>For the Annunciation and Visitation see Luke 1:26–56. The vessel is the author’s analogy. For the unity of Christ see the Definition of Chalcedon (451).</span>
           </div>
           <div class="footnote" id="fn-5">
             <span class="footnote__number">5</span>
-            <span>The V.I.T.R.I.O.L. acronym appears in
-            <span class="latin">L’Azoth des Philosophes</span> by Basil Valentine (attr., c. 1624) and was
-            widely disseminated through Rosicrucian literature. See Lyndy Abraham,
-            <em>A Dictionary of Alchemical Imagery</em> (1998), s.v. “vitriol.”</span>
+            <span>The initials in <em>Visita Interiora Terrae Rectificando Invenies Occultum Lapidem</em> spell VITRIOL. The rendering and application to prayer here are interpretive.</span>
           </div>
         </div>
       </div>
@@ -616,11 +511,10 @@
 
   <!-- Footer -->
   <footer class="site-footer">
-    <img class="site-footer__sigil" src="../assets/diagrams/aurum-cordis.png" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+    <img class="site-footer__sigil" src="../assets/plates/aurum-cordis-small.webp" width="48" height="48" alt="" aria-hidden="true" loading="lazy" decoding="async" />
     <p class="site-footer__latin"><em>Ora et Labora et Lege</em></p>
     <ul class="site-footer__links" role="list">
       <li><a href="../index.html" class="site-footer__link">Home</a></li>
-      <li><a href="four-elements.html" class="site-footer__link">Next: Four Elements →</a></li>
       <li><a href="bibliography.html" class="site-footer__link">Bibliography</a></li>
         <li><a href="cross-reference.html" class="site-footer__link">Index</a></li>
     </ul>
@@ -630,5 +524,9 @@
   <button class="scroll-to-top" aria-label="Scroll to top of page">&#8593;</button>
 
   <script src="../js/main.js"></script>
+  <script src="../js/diagrams.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/reader.js"></script>
+  <script src="../js/offline.js"></script>
 </body>
 </html>

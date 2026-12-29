@@ -1,4 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cinzel:wght@400;500;600&display=swap');
+@font-face{font-family:NotoSansSymbols;src:url('../assets/fonts/NotoSansSymbols.woff2') format('woff2');font-display:swap}
+@font-face{font-family:NotoSansSymbols2;src:url('../assets/fonts/NotoSansSymbols2.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'IM Fell English';src:url('../epub-build/OEBPS/fonts/IMFellEnglish-Italic.ttf') format('truetype');font-display:swap;font-weight:400;font-style:italic}
+@font-face{font-family:'Cinzel';src:url('../epub-build/OEBPS/fonts/Cinzel-Regular.ttf') format('truetype');font-display:swap;font-weight:400;font-style:normal}
+@font-face{font-family:'IM Fell English';src:url('../epub-build/OEBPS/fonts/IMFellEnglish-Regular.ttf') format('truetype');font-display:swap;font-weight:400;font-style:normal}
+@font-face{font-family:'Cormorant Garamond';src:url('../epub-build/OEBPS/fonts/CormorantGaramond-Italic.ttf') format('truetype');font-display:swap;font-weight:400;font-style:italic}
+@font-face{font-family:'Cormorant Garamond';src:url('../epub-build/OEBPS/fonts/CormorantGaramond-SemiBold.ttf') format('truetype');font-display:swap;font-weight:600;font-style:normal}
+@font-face{font-family:'Cormorant Garamond';src:url('../epub-build/OEBPS/fonts/CormorantGaramond-Regular.ttf') format('truetype');font-display:swap;font-weight:400;font-style:normal}
+
 
 /* ============================================================
    DESIGN TOKENS
@@ -8,9 +16,9 @@
   /* Colour palette */
   --color-furnace-black:  #0e0b08;
   --color-vellum-cream:   #f0e6c8;
-  --color-vellum-dark:    #d9c99a;
+  --color-vellum-dark:    #e4d5b2;
   --color-cinnabar-red:   #8b1a1a;
-  --color-cinnabar-light: #b32020;
+  --color-cinnabar-light: #ee9585;
   --color-vitriol-green:  #3a5a40;
   --color-sulphur-gold:   #c9a227;
   --color-sulphur-light:  #e8c15a;
@@ -24,22 +32,27 @@
   --color-bg-card:        #221c14;
   --color-text-primary:   var(--color-vellum-cream);
   --color-text-secondary: var(--color-vellum-dark);
-  --color-text-muted:     #8a7a60;
+  --color-text-muted:     #c1b397;
   --color-accent:         var(--color-sulphur-gold);
   --color-accent-hover:   var(--color-sulphur-light);
   --color-danger:         var(--color-cinnabar-red);
   --color-border:         rgba(201, 162, 39, 0.25);
   --color-border-strong:  rgba(201, 162, 39, 0.55);
 
+  --color-gold:           var(--color-accent);
+  --color-text:           var(--color-text-secondary);
+  --color-text-light:     var(--color-text-primary);
+  --color-surface:        var(--color-bg-surface);
+
   /* Typography */
-  --font-heading:   'IM Fell English', 'Palatino Linotype', Georgia, serif;
-  --font-body:      'Cormorant Garamond', 'Palatino Linotype', Georgia, serif;
-  --font-label:     'Cinzel', 'Trajan Pro', 'Times New Roman', serif;
+  --font-heading:   'IM Fell English', 'Palatino Linotype', Georgia, NotoSansSymbols, NotoSansSymbols2, serif;
+  --font-body:      'Cormorant Garamond', 'Palatino Linotype', Georgia, NotoSansSymbols, NotoSansSymbols2, serif;
+  --font-label:     'Cinzel', 'Trajan Pro', 'Times New Roman', NotoSansSymbols, NotoSansSymbols2, serif;
 
   /* Type scale (fluid, clamped) */
-  --text-xs:   clamp(0.70rem, 0.65rem + 0.25vw, 0.80rem);
-  --text-sm:   clamp(0.85rem, 0.80rem + 0.25vw, 0.95rem);
-  --text-base: clamp(1.05rem, 1.00rem + 0.25vw, 1.20rem);
+  --text-xs:   clamp(0.8125rem, 0.76rem + 0.22vw, 0.90rem);
+  --text-sm:   clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
+  --text-base: clamp(1.1875rem, 1.125rem + 0.25vw, 1.3125rem);
   --text-md:   clamp(1.20rem, 1.10rem + 0.50vw, 1.40rem);
   --text-lg:   clamp(1.40rem, 1.20rem + 1.00vw, 1.80rem);
   --text-xl:   clamp(1.80rem, 1.50rem + 1.50vw, 2.50rem);
@@ -54,6 +67,7 @@
   --space-5:  40px;
   --space-6:  48px;
   --space-8:  64px;
+  --space-10: 80px;
   --space-12: 96px;
   --space-16: 128px;
 
@@ -102,7 +116,8 @@
 }
 
 html {
-  font-size: 16px;
+  font-size: 100%;
+  scroll-padding-top: calc(var(--nav-height) + var(--reader-height, 0px) + 16px);
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
@@ -117,7 +132,7 @@ body {
   background-color: var(--color-bg);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overflow-wrap: anywhere;
 }
 
 img, svg {
@@ -270,7 +285,7 @@ hr {
 
 .latin {
   font-style: italic;
-  opacity: 0.80;
+  opacity: 1;
   font-family: var(--font-body);
 }
 
@@ -320,7 +335,7 @@ blockquote.scripture cite {
 .section-heading--sm { margin-bottom: var(--space-4); }
 .section-heading--xs { margin-bottom: var(--space-2); }
 
-.visually-hidden {
+.sr-only, .visually-hidden {
   position: absolute;
   width: 1px; height: 1px;
   margin: -1px; padding: 0; border: 0;
@@ -347,7 +362,7 @@ blockquote.scripture cite {
 .w-full      { width: 100%; }
 .h-full      { height: 100%; }
 
-.sr-only     { @extend .visually-hidden; }
+
 
 .divider {
   display: flex;
@@ -388,7 +403,7 @@ blockquote.scripture cite {
   }
 }
 
-@media (max-width: 1024px) {
+@media (min-width: 769px) and (max-width: 1024px) {
   .grid-4 {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -399,8 +414,9 @@ blockquote.scripture cite {
 
 /* ── Skip navigation link (keyboard accessibility) ── */
 .skip-link {
-  position: absolute;
-  top: -56px;
+  position: fixed;
+  top: 0;
+  transform: translateY(-110%);
   left: var(--space-4);
   background: var(--color-gold);
   color: #000;
@@ -411,11 +427,53 @@ blockquote.scripture cite {
   border-radius: 0 0 var(--radius-sm) var(--radius-sm);
   z-index: 9999;
   text-decoration: none;
-  transition: top 0.15s ease;
-  white-space: nowrap;
+  max-width: calc(100% - var(--space-8));
 }
 .skip-link:focus {
-  top: 0;
+  transform: none;
   outline: 2px solid #000;
   outline-offset: 0;
+}
+
+/* Reading measures and keyboard navigation */
+:focus-visible {
+  outline: 3px solid var(--color-sulphur-light);
+  outline-offset: 4px;
+}
+:where(h1,h2,h3,h4,.hero__subtitle) { text-wrap: balance; }
+:where(p,li) { text-wrap: pretty; }
+:where(main,section) :where(p,li,td,blockquote,.footnote) a:not([class]),
+.fn-back {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+:where(main,section)[tabindex="-1"]:focus { outline: none; }
+:where(.content-prose,.footnote):target,
+.footnote:target { background: rgba(201,162,39,.13); }
+.section__header { max-width: 46rem; margin: 0 auto var(--space-5); }
+.section__label {
+  font: 500 var(--text-xs)/1.6 var(--font-label);
+  color: var(--color-accent);
+  letter-spacing: .12em;
+}
+.section__title { font-size: var(--text-xl); margin-bottom: var(--space-2); }
+.section__subtitle { color: var(--color-text-secondary); font-style: italic; }
+.grid > *, .two-col > *, .section .container > * { min-width: 0; }
+input, select, textarea { font: inherit; }
+@media (max-width: 40em) {
+  :root {
+    --space-3: 18px;
+    --space-4: 20px;
+    --space-5: 24px;
+    --space-6: 28px;
+    --space-8: 40px;
+    --space-12: 64px;
+    --space-16: 80px;
+    --text-xl: clamp(1.6rem, 7.5vw, 1.9rem);
+    --text-2xl: clamp(1.85rem, 8.5vw, 2.25rem);
+    --text-3xl: clamp(2.15rem, 10.2vw, 3.2rem);
+  }
+  blockquote.scripture { padding: 16px; }
+  .section { padding-block: var(--space-6); }
 }

@@ -1,6 +1,6 @@
 /* ── Four Elements colour overrides ── */
 :root {
-  --el-fire:   #a02020;
+  --el-fire:   #f08a80;
   --el-water:  #1a4a7a;
   --el-earth:  #3a5a40;
   --el-air:    #8a7620;
@@ -225,3 +225,15 @@
 }
 .typology-table tr:last-child td { border-bottom: none; }
 .typology-table td:first-child { font-family: var(--font-heading); font-size: var(--text-md); color: var(--color-vellum-cream); white-space: nowrap; }
+
+.wheel-svg > text { fill: #ebcd79; letter-spacing: 1px; font-size: 12px; }
+.wheel-svg g text[font-size="9"] { fill: #fff7dc; font-size: 11px; letter-spacing: 1px; }
+.wheel-svg g:focus-visible { outline: none; }
+.wheel-svg g:is(:focus-visible,.active) :is(path,circle) { stroke: #fff1b8; stroke-width: 3; }
+.wheel-svg g:is(:hover,.active) .wheel-segment__fill { filter: brightness(1.12); }
+@media (scripting: none) {
+  .wheel-info__prompt { display: none; }
+  .wheel-info__panel { display: flex; }
+}
+.fe-hero .flex-center { gap: clamp(8px, 3vw, 26px); }
+.wheel-info__quality { opacity: 1; }

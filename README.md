@@ -21,7 +21,8 @@ The result is a long-form, chaptered reading experience designed for careful stu
 - **Foundations:** Prima Materia, Four Elements, Tria Prima, Seven Metals
 - **Stages:** Nigredo, Albedo, Citrinitas, Rubedo
 - **Synthesis:** Philosopher’s Stone, Opus Magnum
-- **Context:** Jung & Alchemy, Bibliography
+- **Context:** Jung & Alchemy, Sophia · Wisdom at the Table
+- **Epilogue:** The Multiplication of Gold · From Theosis to Hospitality
 
 ### Reference appendices
 
@@ -49,6 +50,28 @@ The JavaScript layer provides:
 - dropdown and mobile nav behavior,
 - lazy background and image loading,
 - optional page-specific interactions.
+
+## The reading edition
+
+Use **Contents** for chapters and local headings, **Search** for the complete text including notes, **Saved** for bookmarks and **Aa** to adjust the reading surface. Bookmarks, progress and preferences stay in browser storage. The [editorial register](sources.md) records what has been checked, what has been recast as meditation and which print references remain open.
+
+Serve over HTTPS or localhost to enable installation. After the first successful offline preparation, chapters, fonts, search, the cross-reference index and the smaller plates work without a connection. The EPUB, external sources and original-resolution illustrations are fetched on demand. Previously installed editions update after the old tabs close. Use the browser’s installation menu if no install button is available.
+
+### Maintaining the edition
+
+Edit the HTML chapters and index JSON first. The browser and the book share the same prose. The EPUB uses reflowable entries for wide tables, the written explanations of interactive diagrams, static chapter links, and compressed plates. The original engraving files remain in the project.
+
+From the repository root, with Python 3, beautifulsoup4, lxml, playwright, Chromium and ImageMagick available, run the following commands. Regenerate web plates only when artwork changes. Set CHROMIUM to override the Playwright executable and EPUBCHECK_JAR to the path of EPUBCheck.
+
+```sh
+sh scripts/illustrations.sh
+python scripts/book.py
+java -jar "$EPUBCHECK_JAR" aurum-cordis.epub
+python scripts/offline.py
+python scripts/check.py
+```
+
+Keep the regenerated worker in the same release as changed pages. Its cache version includes the contents of each offline file. The existing front matter carries the book’s original author name, Mark Oriel. The web edition retains the existing website credit.
 
 ## Project structure
 

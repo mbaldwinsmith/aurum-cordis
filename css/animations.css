@@ -89,38 +89,18 @@
 }
 
 /* ============================================================
-   SCROLL-TRIGGERED ANIMATION BASE
-   Elements start invisible; JS adds .is-visible to trigger
+   Visible by default, including when scripts fail or anchors are followed
    ============================================================ */
 
-.animate-on-scroll {
-  opacity: 0;
-  transform: translateY(24px);
-  transition:
-    opacity  var(--transition-slow),
-    transform var(--transition-slow);
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes settle {
+    from { opacity: .78; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-on-scroll.is-visible:not(:target):not(:focus-within) {
+    animation: settle 320ms ease-out;
+  }
 }
-
-.animate-on-scroll.from-left {
-  transform: translateX(-24px);
-}
-
-.animate-on-scroll.from-right {
-  transform: translateX(24px);
-}
-
-.animate-on-scroll.is-visible {
-  opacity: 1;
-  transform: translate(0);
-}
-
-/* Staggered children */
-.animate-on-scroll.delay-1 { transition-delay: 100ms; }
-.animate-on-scroll.delay-2 { transition-delay: 200ms; }
-.animate-on-scroll.delay-3 { transition-delay: 300ms; }
-.animate-on-scroll.delay-4 { transition-delay: 400ms; }
-.animate-on-scroll.delay-5 { transition-delay: 500ms; }
-.animate-on-scroll.delay-6 { transition-delay: 600ms; }
 
 /* ============================================================
    UTILITY ANIMATION CLASSES
@@ -165,16 +145,14 @@
   pointer-events: none;
   z-index: var(--z-overlay);
   opacity: 0.035;
-  filter: url(#grain);
+
 }
 
-/* The SVG filter for grain is injected by JS into a hidden <svg> in the DOM.
-   Fallback: CSS-only noise via repeating-conic-gradient approximation. */
+
 .grain-overlay::after {
   content: '';
   position: absolute;
-  inset: -50%;
-  width: 200%; height: 200%;
+  inset: 0;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
   background-repeat: repeat;
   background-size: 128px 128px;
@@ -223,6 +201,8 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+    animation-delay: 0s !important;
   }
 
   .animate-on-scroll {

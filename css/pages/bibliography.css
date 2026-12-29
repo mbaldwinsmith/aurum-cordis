@@ -7,15 +7,15 @@
   --bib-gold-lt: #dbb84a;
   --bib-cream:   #d4c8a8;
   --bib-text:    #bcb49a;
-  --bib-muted:   #7a7060;
+  --bib-muted:   #b7aa95;
   --bib-white:   #e8e0cc;
 
   /* Category accent colours */
   --cat-alch:    #c9a227;
   --cat-theo:    #9ab0c0;
-  --cat-jung:    #4a6880;
-  --cat-sec:     #9a7840;
-  --cat-lit:     #507860;
+  --cat-jung:    #8db0ce;
+  --cat-sec:     #d2a86d;
+  --cat-lit:     #8ac49f;
 }
 
 body { background-color: var(--bib-bg); }
@@ -196,7 +196,7 @@ body { background-color: var(--bib-bg); }
 }
 .bib-entry__date {
   font-family: var(--font-label);
-  font-size: 10px;
+  font-size: var(--text-xs);
   letter-spacing: 0.10em;
   color: var(--bib-muted);
 }
@@ -208,7 +208,7 @@ body { background-color: var(--bib-bg); }
 }
 .bib-entry__key-label {
   font-family: var(--font-label);
-  font-size: 9px;
+  font-size: var(--text-xs);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--cat-color, var(--bib-gold));

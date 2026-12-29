@@ -6,7 +6,8 @@
 
 function initScrollAnimations() {
   const targets = document.querySelectorAll('.animate-on-scroll');
-  if (!targets.length) return;
+  if (!targets.length || !('IntersectionObserver' in window) ||
+      matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const observer = new IntersectionObserver(
     (entries) => {
@@ -17,34 +18,22 @@ function initScrollAnimations() {
         }
       });
     },
-    { threshold: 0.12, rootMargin: '0px 0px -48px 0px' }
+    { threshold: 0, rootMargin: '48px 0px' }
   );
 
   targets.forEach((el) => observer.observe(el));
 }
 
 /* ============================================================
-   SMOOTH ANCHOR SCROLL
+   FRAGMENTS — let the browser handle history, scrolling and focus
    ============================================================ */
 
-function initSmoothScroll() {
-  document.addEventListener('click', (e) => {
-    const link = e.target.closest('a[href^="#"]');
-    if (!link) return;
-
-    const id = link.getAttribute('href').slice(1);
-    if (!id) return;
-
-    const target = document.getElementById(id);
-    if (!target) return;
-
-    e.preventDefault();
-    const navHeight = parseInt(
-      getComputedStyle(document.documentElement).getPropertyValue('--nav-height') || '72',
-      10
-    );
-    const top = target.getBoundingClientRect().top + window.scrollY - navHeight - 16;
-    window.scrollTo({ top, behavior: 'smooth' });
+function initAnchors() {
+  document.querySelectorAll('a[href^="#"]').forEach((link) => {
+    const target = document.getElementById(link.hash.slice(1));
+    if (target && !target.matches('a, button, input, select, textarea, [tabindex]')) {
+      target.tabIndex = -1;
+    }
   });
 }
 
@@ -76,74 +65,73 @@ function initActiveNav() {
    DROPDOWN MENUS
    ============================================================ */
 
-function initDropdowns() {
-  const dropdowns = document.querySelectorAll('.nav__dropdown');
-  if (!dropdowns.length) return;
+function initNavigation() {
+  const nav = document.querySelector('.nav');
+  const menu = nav?.querySelector('.nav__links');
+  const button = nav?.querySelector('.nav__hamburger');
+  if (!menu || !button) return;
 
-  const closeAll = () => {
-    dropdowns.forEach((d) => {
-      d.classList.remove('is-open');
-      const t = d.querySelector('.nav__dropdown-toggle');
-      if (t) t.setAttribute('aria-expanded', 'false');
+  const toggles = menu.querySelectorAll('.nav__dropdown-toggle');
+  const closeSubmenus = () => {
+    toggles.forEach((toggle) => {
+      toggle.closest('.nav__dropdown').classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
     });
   };
+  const closeNav = () => {
+    closeSubmenus();
+    menu.classList.remove('open');
+    button.setAttribute('aria-expanded', 'false');
+  };
 
-  dropdowns.forEach((dropdown) => {
-    const toggle = dropdown.querySelector('.nav__dropdown-toggle');
-    if (!toggle) return;
+  button.addEventListener('click', () => {
+    if (menu.classList.contains('open')) return closeNav();
+    menu.classList.add('open');
+    button.setAttribute('aria-expanded', 'true');
+    menu.scrollTop = 0;
+  });
 
-    toggle.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const isOpen = dropdown.classList.contains('is-open');
-      closeAll();
-      if (!isOpen) {
-        dropdown.classList.add('is-open');
+  toggles.forEach((toggle, index) => {
+    const group = toggle.closest('.nav__dropdown');
+    const list = group.querySelector('.nav__dropdown-menu');
+    list.id ||= 'nav-group-' + index;
+    toggle.setAttribute('aria-controls', list.id);
+    toggle.removeAttribute('aria-haspopup'); // ordinary list of links, not an ARIA menu
+    toggle.addEventListener('click', () => {
+      const wasOpen = group.classList.contains('is-open');
+      closeSubmenus();
+      if (!wasOpen) {
+        group.classList.add('is-open');
         toggle.setAttribute('aria-expanded', 'true');
       }
     });
-
-    toggle.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') {
-        closeAll();
-        toggle.focus();
+    group.addEventListener('focusout', (event) => {
+      if (event.relatedTarget && !group.contains(event.relatedTarget)) {
+        group.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
       }
     });
   });
 
-  document.addEventListener('click', closeAll);
-}
-
-/* ============================================================
-   MOBILE HAMBURGER MENU
-   ============================================================ */
-
-function initHamburger() {
-  const btn = document.querySelector('.nav__hamburger');
-  const links = document.querySelector('.nav__links');
-  if (!btn || !links) return;
-
-  btn.addEventListener('click', () => {
-    const expanded = btn.getAttribute('aria-expanded') === 'true';
-    btn.setAttribute('aria-expanded', String(!expanded));
-    links.classList.toggle('open', !expanded);
-  });
-
-  // Close on nav link click (mobile), but not on dropdown toggles
-  links.addEventListener('click', (e) => {
-    if (e.target.closest('.nav__dropdown-toggle')) return;
-    if (e.target.closest('.nav__link') || e.target.closest('.nav__dropdown-link')) {
-      btn.setAttribute('aria-expanded', 'false');
-      links.classList.remove('open');
+  nav.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const expanded = menu.querySelector('.is-open .nav__dropdown-toggle');
+    if (expanded) {
+      closeSubmenus();
+      expanded.focus();
+    } else if (menu.classList.contains('open')) {
+      closeNav();
+      button.focus();
     }
   });
-
-  // Close when clicking outside
-  document.addEventListener('click', (e) => {
-    if (!btn.contains(e.target) && !links.contains(e.target)) {
-      btn.setAttribute('aria-expanded', 'false');
-      links.classList.remove('open');
-    }
+  document.addEventListener('click', (event) => {
+    if (!nav.contains(event.target) || event.target.closest('a')) closeNav();
   });
+  document.addEventListener('focusin', (event) => {
+    if (!nav.contains(event.target)) closeNav();
+  });
+  matchMedia('(max-width: 64em)').addEventListener('change', closeNav);
+  nav.classList.add('interactive');
 }
 
 /* ============================================================
@@ -170,36 +158,64 @@ function initScrollToTop() {
   const btn = document.querySelector('.scroll-to-top');
   if (!btn) return;
 
-  const THRESHOLD = 400;
-
-  window.addEventListener(
-    'scroll',
-    () => btn.classList.toggle('visible', window.scrollY > THRESHOLD),
-    { passive: true }
-  );
-
+  const update = () => btn.classList.toggle('visible', window.scrollY > 400);
+  window.addEventListener('scroll', update, { passive: true });
+  update();
   btn.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    document.querySelector('.nav__brand')?.focus({ preventScroll: true });
+    window.scrollTo({ top: 0 });
   });
 }
 
-/* ============================================================
-   GRAIN OVERLAY SVG FILTER
-   ============================================================ */
+/* The stage strip mirrors the primary stage links. */
+function initStages() {
+  document.querySelectorAll('.stage-indicator__stage').forEach((stage) => {
+    const label = stage.querySelector('.stage-indicator__name');
+    if (!label || stage.querySelector('a')) return;
+    const source = Array.from(document.querySelectorAll('.nav__dropdown-link'))
+      .find((link) => link.textContent.trim() === label.textContent.trim());
+    if (!source) return;
+    const link = document.createElement('a');
+    link.href = source.href;
+    link.className = label.className;
+    link.textContent = label.textContent;
+    if (stage.classList.contains('active')) link.setAttribute('aria-current', 'step');
+    label.replaceWith(link);
+  });
+}
 
-function injectGrainFilter() {
-  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  svg.setAttribute('aria-hidden', 'true');
-  svg.style.cssText = 'position:absolute;width:0;height:0;overflow:hidden;';
-  svg.innerHTML = `
-    <defs>
-      <filter id="grain" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
-        <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
-        <feColorMatrix type="saturate" values="0" in="noise" result="grey"/>
-        <feBlend in="SourceGraphic" in2="grey" mode="multiply" result="blend"/>
-      </filter>
-    </defs>`;
-  document.body.prepend(svg);
+/* Keep wide data in its own keyboard-scrollable region, not the whole page. */
+function initTables() {
+  document.querySelectorAll('table').forEach((table) => {
+    let box = table.parentElement;
+    if (box.style.overflowX !== 'auto' && !box.classList.contains('table-scroll')) {
+      box = document.createElement('div');
+      table.before(box);
+      box.append(table);
+    }
+    box.classList.add('table-scroll');
+    const hint = document.createElement('p');
+    hint.className = 'table-hint';
+    hint.textContent = 'Scroll sideways to compare columns ↔';
+    box.before(hint);
+    const refresh = () => {
+      const wide = box.scrollWidth > box.clientWidth + 1;
+      hint.hidden = !wide;
+      if (wide) {
+        box.tabIndex = 0;
+        box.setAttribute('role', 'region');
+        box.setAttribute('aria-label', (table.getAttribute('aria-label') || 'Comparison') + ' — scroll horizontally');
+      } else {
+        ['tabindex', 'role', 'aria-label'].forEach((name) => box.removeAttribute(name));
+      }
+    };
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(refresh);
+      observer.observe(box);
+      observer.observe(table);
+    } else window.addEventListener('resize', refresh);
+    refresh();
+  });
 }
 
 /* ============================================================
@@ -211,6 +227,13 @@ function injectGrainFilter() {
 function initLazyBackgrounds() {
   const cards = document.querySelectorAll('[data-bg]');
   if (!cards.length) return;
+  if (!('IntersectionObserver' in window)) {
+    cards.forEach((el) => {
+      el.style.background = el.dataset.bg;
+      el.classList.add('is-bg-loaded');
+    });
+    return;
+  }
 
   const observer = new IntersectionObserver(
     (entries) => {
@@ -286,14 +309,14 @@ function initFootnotes() {
    ============================================================ */
 
 function init() {
-  injectGrainFilter();
+  initNavigation();
+  initTables();
+  initStages();
   initScrollAnimations();
   initLazyBackgrounds();
   initImageFade();
-  initSmoothScroll();
+  initAnchors();
   initActiveNav();
-  initDropdowns();
-  initHamburger();
   initNavScroll();
   initScrollToTop();
   initFootnotes();

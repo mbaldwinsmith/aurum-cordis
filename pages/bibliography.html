@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +13,13 @@
   <link rel="stylesheet" href="../css/animations.css" />
   <link rel="stylesheet" href="../css/components.css" />
   <link rel="stylesheet" href="../css/pages/bibliography.css" />
-  <link rel="icon" type="image/png" href="../assets/diagrams/aurum-cordis.png" />
+  <link rel="icon" type="image/png" href="../assets/icon-192.png" />
+  <link rel="canonical" href="https://mbaldwinsmith.github.io/aurum-cordis/pages/bibliography.html" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <meta name="theme-color" content="#16100b" />
+  <link rel="apple-touch-icon" href="../assets/icon-192.png" />
+  <link rel="stylesheet" href="../css/edition.css" />
+  <link rel="stylesheet" href="../css/reader.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -22,8 +28,8 @@
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <div class="nav__inner">
       <a href="../index.html" class="nav__brand" aria-label="Aurum Cordis — Home">
-        <img class="nav__sigil" src="../assets/diagrams/aurum-cordis.png" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
-        <div class="nav__title">Aurum Cordis<span>The Golden Heart</span></div>
+        <img class="nav__sigil" src="../assets/plates/aurum-cordis-small.webp" width="36" height="36" alt="" aria-hidden="true" decoding="async" />
+        <div class="nav__title">Aurum Cordis<span>The Gold of the Heart</span></div>
       </a>
       <button class="nav__hamburger" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
         <span class="nav__hamburger-line"></span>
@@ -60,11 +66,13 @@
 
         <li class="nav__dropdown">
           <button class="nav__link nav__dropdown-toggle" aria-haspopup="true" aria-expanded="false">
-            Reference <span class="nav__chevron" aria-hidden="true">▾</span>
+            Further reading <span class="nav__chevron" aria-hidden="true">▾</span>
           </button>
           <ul class="nav__dropdown-menu" role="list">
             <li><a href="opus-magnum.html" class="nav__dropdown-link">Opus Magnum</a></li>
             <li><a href="jung.html" class="nav__dropdown-link">Jung &amp; Alchemy</a></li>
+            <li><a href="sophia.html" class="nav__dropdown-link">Sophia</a></li>
+            <li><a href="epilogue.html" class="nav__dropdown-link">Epilogue</a></li>
             <li><a href="bibliography.html" class="nav__dropdown-link">Bibliography</a></li>
             <li><a href="cross-reference.html" class="nav__dropdown-link">Index</a></li>
           </ul>
@@ -74,11 +82,12 @@
   </nav>
 
   <!-- Hero -->
-  <section id="main-content" class="bib-hero" aria-labelledby="bib-title">
+  <main id="main-content" tabindex="-1">
+  <section class="bib-hero" aria-labelledby="bib-title">
     <div class="bib-hero__bg" aria-hidden="true"></div>
     <div class="bib-hero__content">
 
-      <img class="book-emblem animate-on-scroll" src="../assets/diagrams/bibliography.png" alt="An open book, symbol of the bibliographic tradition" fetchpriority="high" decoding="async" />
+      <img class="book-emblem animate-on-scroll" src="../assets/plates/bibliography.webp" data-full="../assets/diagrams/bibliography.png" alt="An open book, symbol of the bibliographic tradition" fetchpriority="high" decoding="async" />
 
       <h1 class="hero__title" id="bib-title">Bibliography</h1>
       <p class="hero__subtitle">Primary sources, theological texts, depth psychology, and creative literature</p>
@@ -86,12 +95,20 @@
   </section>
 
   <!-- Start Here Panel -->
+  <section class="section" aria-labelledby="scripture-fathers"><div class="container container--narrow">
+    <h2 class="section-heading section-heading--sm" id="scripture-fathers">Scripture and the Fathers</h2>
+    <div class="content-prose">
+      <p>Three paths into the book, each beginning in Scripture. The patristic readings supply a Christian point of departure for the comparisons made here.</p>
+      <h3>Wisdom and creation</h3><p><a href="https://bible.usccb.org/bible/proverbs/8">Proverbs 8</a> · <a href="https://bible.usccb.org/bible/1corinthians/1">1 Corinthians 1:18–25</a> · Athanasius, <a href="https://www.newadvent.org/fathers/28162.htm">Discourse II Against the Arians</a>, §§78–81. Read alongside <a href="sophia.html#fathers">Sophia</a>.</p>
+      <h3>The Word made flesh</h3><p><a href="https://bible.usccb.org/bible/john/1">John 1:1–18</a> · <a href="https://bible.usccb.org/bible/2peter/1">2 Peter 1:3–4</a> · Athanasius, <a href="https://www.newadvent.org/fathers/2802.htm">On the Incarnation</a>, §54. Read alongside <a href="rubedo.html#christian-title">Rubedo</a>.</p>
+      <h3>The table and the towel</h3><p><a href="https://bible.usccb.org/bible/john/13">John 13:1–17</a> · Augustine, <a href="https://www.newadvent.org/fathers/1701055.htm">Tractate 55 on John</a>. Read alongside <a href="epilogue.html#grace">The Multiplication of Gold</a>.</p>
+    </div></div></section>
   <section class="section section--bib" aria-labelledby="start-here-title">
     <div class="container">
       <div class="start-here animate-on-scroll">
         <p class="start-here__heading">For the New Reader</p>
         <h2 class="start-here__title" id="start-here-title">Where to Begin</h2>
-        <p class="start-here__intro">The literature of Christian alchemy is vast and can be disorienting. This suggested sequence moves from the accessible to the demanding — from narrative and poetry toward scholarly theology and depth psychology. Follow your curiosity; resist the urge to systematise too early.</p>
+        <p class="start-here__intro">This is a reading list. The associations with the colours of the Work are my own. Follow the links for selected texts, manuscript records and scholarly introductions. Chapter notes point to further reading. Dates may refer to an original work or to the particular witness named.</p>
         <ol class="start-here__list" aria-label="Recommended reading sequence">
           <li class="start-here__item">
             <span class="start-here__num">01</span>
@@ -134,7 +151,7 @@
         <h2 class="section__title" id="biblio-heading">The Full Bibliography</h2>
         <p class="section__subtitle">Key texts are marked and annotated. Entries without annotation are recommended for further reading by the advanced student.</p>
       </header>
-
+<p class="content-prose">For the biblical and theological readings begin with <a href="https://bible.usccb.org/bible/proverbs/8?amp=">Proverbs 8</a>, <a href="https://bible.usccb.org/bible/1corinthians/1">1 Corinthians 1</a>, <a href="https://www.newadvent.org/fathers/110101.htm">Augustine’s <em>Confessions</em> I</a> and <a href="https://www.newadvent.org/fathers/2802.htm">Athanasius, <em>On the Incarnation</em> 54</a>. Compare the Catholic teaching on <a href="https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_5/paragraph_2_on_the_third_day_he_rose_from_the_dead.html">Christ in death</a>, <a href="https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/v_the_sacramental_sacrifice_thanksgiving_memorial_presence.index.html">the Eucharist</a> and <a href="https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_2/ii_grace.html">grace</a>. For the metals see <a href="https://chaucer.fas.harvard.edu/pages/canons-yeomans-prologue-and-tale">Chaucer, <em>The Canon’s Yeoman’s Tale</em>, lines 826–829</a>.</p>
       <!-- ── I. Primary Alchemical Sources ── -->
       <div class="bib-category cat--alch animate-on-scroll">
         <div class="bib-category__header">
@@ -149,9 +166,9 @@
             <p class="bib-entry__author">Anonymous (attrib. Hermes Trismegistus)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">The Emerald Tablet</span>
-              <span class="bib-entry__date">c. 6th–8th century CE · Various translations</span>
+              <span class="bib-entry__date"><a href="https://newton.dlib.indiana.edu/text/ALCH00017/normalized">Newton’s English version · Keynes MS 28</a></span>
             </div>
-            <p class="bib-entry__annotation">The foundational text of Western alchemy: twelve or thirteen cryptic lines that encapsulate the entire programme. <em>“As above, so below”</em> — the macrocosm-microcosm principle that undergirds both the planetary cosmology and the somatic theology of transformation. Every serious engagement with alchemy must begin here. Read Newton’s translation alongside Jabir’s Arabic version for the full range of the tradition.</p>
+            <p class="bib-entry__annotation">A brief, elusive text on the kinship of above and below. Read slowly through the images of the sun and moon in the version copied by Isaac Newton.</p>
           </li>
 
           <li class="bib-entry bib-entry--key">
@@ -159,9 +176,9 @@
             <p class="bib-entry__author">Zosimos of Panopolis</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Visions</span>
-              <span class="bib-entry__date">c. 300 CE · Trans. in Jung, Alchemical Studies, CW 13</span>
+              <span class="bib-entry__date"><a href="https://ora.ox.ac.uk/objects/uuid%3A45fed8a7-0777-4822-b4a2-0fcc788d0b64">Oxford · Text, translation and commentary</a></span>
             </div>
-            <p class="bib-entry__annotation">The earliest substantial alchemical writer whose works survive, a Graeco-Egyptian practitioner working in Upper Egypt. His visionary texts — in particular the disturbing dreams of a priest being dismembered, calcined, and reborn in a bowl of boiling water — contain the earliest explicit Nigredo imagery in the tradition and provided Jung with his richest material in <em>Alchemical Studies</em>. The Visions are simultaneously chemical notebook, gnostic theology, and proto-psychological revelation.</p>
+            <p class="bib-entry__annotation">One of the earliest alchemical writers whose work survives in substantial fragments. When we read these disturbing visions beside Jung, leave room for the late antique writer’s own world of apparatus, ritual and transformation.</p>
           </li>
 
           <li class="bib-entry bib-entry--key">
@@ -169,7 +186,7 @@
             <p class="bib-entry__author">Anonymous</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Rosarium Philosophorum</span>
-              <span class="bib-entry__date">1550 · Frankfurt · Facsimile: Akademie Verlag, 1992 (ed. Joachim Telle)</span>
+              <span class="bib-entry__date"><a href="https://merian-alchemie.ub.uni-frankfurt.de/ausstellung/i-merian-und-die-tradition-der-alchemica-illustrata-in-frankfurt/de-alchimia-mit-rosarium-philosophorum-1550/">Frankfurt · 1550 woodcut and catalogue</a></span>
             </div>
             <p class="bib-entry__annotation">Perhaps the single most important document for the psychological reading of alchemy. Its twenty woodcut images — depicting the progressive union of King and Queen, Sol and Luna, through bathing, death, putrefaction, and resurrection — provided Jung with the visual programme for <em>Psychology of the Transference</em> (1946). The Rosarium makes explicit what most alchemical texts encode: the central event of the Work is a sacred marriage, and its stages mirror both the Paschal mystery and the arc of individuation.</p>
           </li>
@@ -178,37 +195,37 @@
             <p class="bib-entry__author">Anonymous (attrib. Salomon Trismosin)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Splendor Solis</span>
-              <span class="bib-entry__date">c. 1530–1582 · British Library MS Harley 3469</span>
+              <span class="bib-entry__date"><a href="https://searcharchives.bl.uk/catalog/040-001616146">British Library · Harley MS 3469 · 1582</a></span>
             </div>
-            <p class="bib-entry__annotation">A magnificent illuminated alchemical manuscript combining Nigredo-to-Rubedo symbolism with extraordinary visual imagery. The painted series of vessels and kings within solar discs constitutes one of the most beautiful visual treatments of the Great Work. The British Library copy (1582) is digitised and freely accessible online.</p>
+            <p class="bib-entry__annotation">An illuminated sequence of extraordinary beauty. The date given here belongs to the British Library copy.</p>
           </li>
 
           <li class="bib-entry bib-entry--key">
             <span class="bib-entry__key-label">Key Text</span>
             <p class="bib-entry__author">Paracelsus (Theophrastus von Hohenheim, 1493–1541)</p>
             <div class="bib-entry__meta">
-              <span class="bib-entry__title">Opus Paramirum; De Natura Rerum; Astronomia Magna</span>
-              <span class="bib-entry__date">c. 1520–1540 · Selected Works trans. Jolande Jacobi, Princeton UP</span>
+              <span class="bib-entry__title">Opus Paramirum</span>
+              <span class="bib-entry__date"><a href="https://selfdefinition.org/magic/Paracelsus-Essential-Theoretical-Writings.pdf#page=332">Opus Paramirum · trans. Andrew Weeks</a></span>
             </div>
-            <p class="bib-entry__annotation">The great reformer of both medicine and alchemy, Paracelsus introduced the Tria Prima — Sulphur, Mercury, Salt — as a replacement for the classical four elements, giving the tradition a more explicitly Trinitarian symbolic structure. His alchemical theology insists that the physician must be also a theologian and that nature itself is a divine book — an anticipation of Bulgakov’s sophiology and Hopkins’s <em>inscape</em>. Jolande Jacobi’s selected edition is the most accessible English entry-point.</p>
+            <p class="bib-entry__annotation">Begin with a log in the fire. The flame, the smoke and the ash give us a way into the three principles, Sulphur, Mercury and Salt.</p>
           </li>
 
           <li class="bib-entry">
             <p class="bib-entry__author">Anonymous (attrib. Thomas Aquinas)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Aurora Consurgens</span>
-              <span class="bib-entry__date">c. 14th–15th century · Ed. and trans. Marie-Louise von Franz, Pantheon, 1966</span>
+              <span class="bib-entry__date"><a href="https://www.e-codices.ch/en/list/one/zbz/Ms-Rh-0172">Zürich · Ms. Rh. 172 · fifteenth century</a></span>
             </div>
-            <p class="bib-entry__annotation">A remarkable text long attributed to Aquinas, in which alchemical and biblical imagery interpenetrate completely — the Wisdom literature of Scripture becomes the language of the chemical Work. Von Franz’s edition and commentary remains the standard scholarly treatment and the finest example of the Jungian alchemical method at full stretch.</p>
+            <p class="bib-entry__annotation">Here the language of biblical Wisdom enters the workshop. The attribution to Aquinas is uncertain. The link identifies a manuscript witness rather than the date of composition.</p>
           </li>
 
           <li class="bib-entry">
             <p class="bib-entry__author">Michael Maier (1568–1622)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Atalanta Fugiens</span>
-              <span class="bib-entry__date">1617 · Trans. Joscelyn Godwin · Magnum Opus Hermetic Sourceworks, No. 22 · Phanes Press, 1989</span>
+              <span class="bib-entry__date"><a href="https://library.brown.edu/create/libnews/ff-uva/">Furnace and Fugue · the 1618 edition</a></span>
             </div>
-            <p class="bib-entry__annotation">An extraordinary multimedia alchemical work combining fifty emblems, fifty epigrams, and fifty fugues for three voices — the only alchemical text designed to be simultaneously read, seen, and sung. Maier was a physician at the court of Emperor Rudolf II, and his work represents the high-water mark of the Renaissance synthesis of music, image, and alchemical philosophy.</p>
+            <p class="bib-entry__annotation">The eye, the ear and the understanding are all invited to the Work. The modern digital edition brings the images, words and music back into conversation.</p>
           </li>
 
         </ul>
@@ -228,7 +245,7 @@
             <p class="bib-entry__author">Gregory of Nyssa (c. 335–395)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">The Life of Moses; Commentary on the Song of Songs</span>
-              <span class="bib-entry__date">c. 390 CE · Trans. Abraham Malherbe &amp; Everett Ferguson, Paulist Press</span>
+              <span class="bib-entry__date"><a href="https://www.cambridge.org/core/journals/journal-of-anglican-studies/article/almighty-god-give-us-grace-to-cast-away-the-works-of-darkness-and-put-on-the-armor-of-light-rethinking-advent-themes-of-darkness-with-gregory-of-nyssa/5CFDD6CAADF6F80F247DEE5A4D6BAD77">Divine darkness in Gregory · Journal of Anglican Studies</a></span>
             </div>
             <p class="bib-entry__annotation">Gregory’s <em>Life of Moses</em> is the supreme early Christian account of progressive spiritual transformation — tracing Moses’s ascent from the burning bush through the cloud of Sinai to the divine darkness, a movement from light through darkness to a deeper light that mirrors the alchemical stages with uncanny precision. His concept of <em>epektasis</em> — the soul’s infinite forward-stretching toward a God who is inexhaustibly beyond every attainment — anticipates the alchemical <em>circulatio</em> and the doctrine of ongoing deification.</p>
           </li>
@@ -237,7 +254,7 @@
             <p class="bib-entry__author">Origen of Alexandria (c. 184–253)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">On First Principles; Homilies on the Song of Songs</span>
-              <span class="bib-entry__date">c. 220–240 CE · <em>On First Principles</em> trans. G.W. Butterworth, Harper &amp; Row; selected works trans. Rowan Greer, Paulist Press</span>
+              <span class="bib-entry__date">For the account of the soul see <em>On First Principles</em> II.8</span>
             </div>
           </li>
 
@@ -246,7 +263,7 @@
             <p class="bib-entry__author">John Climacus (c. 579–649)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">The Ladder of Divine Ascent</span>
-              <span class="bib-entry__date">c. 600 CE · Trans. Colm Luibheid &amp; Norman Russell, Paulist Press</span>
+              <span class="bib-entry__date">Seventh century · English translation by Colm Luibheid and Norman Russell</span>
             </div>
             <p class="bib-entry__annotation">Written for the monks of Sinai, Climacus’s thirty-rung ladder of virtues and vices provides the most systematic Christian account of the soul’s ascent as an ordered progression through struggle and purification. The parallel with the seven-rung planetary ladder of the alchemists — Lead/Saturn at the base ascending to Gold/Sol — is direct and structural. The text remains a living influence in Orthodox contemplative communities and a touchstone of Christian ascetical theology.</p>
           </li>
@@ -265,7 +282,7 @@
             <p class="bib-entry__author">John of the Cross (1542–1591)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">The Dark Night of the Soul; The Ascent of Mount Carmel</span>
-              <span class="bib-entry__date">c. 1578–1585 · Trans. Kieran Kavanaugh OCD, ICS Publications</span>
+              <span class="bib-entry__date"><a href="https://ccel.org/ccel/j/john_cross/ascent/cache/ascent.pdf#page=115">Ascent I.13 · trans. E. Allison Peers</a></span>
             </div>
             <p class="bib-entry__annotation">John of the Cross provides the most rigorous Christian theological account of the Nigredo: the systematic stripping away of consolations, images, and false attachments that precedes genuine union with God. His distinction between the active and passive purgations of sense and spirit corresponds with remarkable precision to the successive operations of the alchemical Nigredo — <em>calcinatio</em>, <em>putrefactio</em>, <em>mortificatio</em>. Kavanaugh’s ICS translation is the standard English scholarly edition. Read <em>The Dark Night</em> first; the <em>Ascent</em> is its doctrinal complement.</p>
           </li>
@@ -274,26 +291,26 @@
             <p class="bib-entry__author">Thomas Aquinas (1225–1274)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Adoro Te Devote; Summa Theologiae, Part III (On Christ and the Sacraments)</span>
-              <span class="bib-entry__date">c. 1264–1274 · Various translations</span>
+              <span class="bib-entry__date"><a href="https://www.vatican.va/news_services/liturgy/libretti/2009/20090611.pdf#page=57">Adoro te devote · stanza six</a></span>
             </div>
-            <p class="bib-entry__annotation">Aquinas’s Eucharistic hymn <em>Adoro Te Devote</em> — particularly its sixth stanza on the Pelican (<em>Pie Pelicane, Jesu Domine</em>) — is a key text for the Rubedo theology of the alchemical tradition. The image of Christ feeding the Church from his own wound-side is one of the great Christian Rubedo symbols, and Aquinas gives it its finest theological expression. The <em>Summa’s</em> treatment of grace and the resurrection body repays patient alchemical reading alongside the primary sources.</p>
+            <p class="bib-entry__annotation">The pelican of the sixth stanza in this hymn traditionally attributed to Aquinas gives us a way into Rubedo. For the teaching on grace and nature see <a href="https://www.newadvent.org/summa/1001.htm"><em>Summa Theologiae</em> I, q. 1, a. 8, reply 2</a>.</p>
           </li>
 
           <li class="bib-entry bib-entry--key">
             <span class="bib-entry__key-label">Key Text</span>
             <p class="bib-entry__author">Sergei Bulgakov (1871–1944)</p>
             <div class="bib-entry__meta">
-              <span class="bib-entry__title">Sophia: The Wisdom of God; The Lamb of God</span>
-              <span class="bib-entry__date">1937; 1933 · Trans. Boris Jakim, Eerdmans</span>
+              <span class="bib-entry__title">Sophia: The Wisdom of God · The Lamb of God</span>
+              <span class="bib-entry__date"><a href="https://www.cambridge.org/core/journals/scottish-journal-of-theology/article/abs/between-god-and-the-world-a-critical-appraisal-of-the-sophiology-of-sergius-bulgakov/440EAAF665A81388058D0937E8C2F2E6">Critical response · Richard May, Scottish Journal of Theology</a></span>
             </div>
-            <p class="bib-entry__annotation">Bulgakov’s sophiology — his theology of divine Wisdom as the luminous, feminine medium of God’s self-communication in creation — provides one of the richest theological frameworks for the alchemical tradition’s persistent feminisation of the prima materia and the stone. His vision of creation as already suffused with divine Sophia resonates with the alchemists’ sense that the gold was always already present in the lead, waiting to be released rather than manufactured. <em>Sophia: The Wisdom of God</em> is the accessible entry to a demanding but rewarding body of work.</p>
+            <p class="bib-entry__annotation">Bulgakov asks how the wisdom of God is disclosed in creation. Read this searching and contested proposal beside the critical appraisal linked above. The dawn of Citrinitas is our image.</p>
           </li>
 
           <li class="bib-entry">
             <p class="bib-entry__author">Jacob Boehme (1575–1624)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Aurora; Mysterium Magnum</span>
-              <span class="bib-entry__date">1612; 1623 · Trans. John Sparrow, various</span>
+              <span class="bib-entry__date">Early seventeenth century</span>
             </div>
           </li>
 
@@ -301,9 +318,9 @@
             <p class="bib-entry__author">Anonymous (patristic)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Physiologus</span>
-              <span class="bib-entry__date">c. 2nd–4th century CE · Trans. Michael Curley, Chicago UP, 2009</span>
+              <span class="bib-entry__date"><a href="https://bestiary.ca/imagesources/imgsrc101581.htm">Compare the medieval pelican in art</a></span>
             </div>
-            <p class="bib-entry__annotation">The ancient Christian bestiary that established the pelican and phoenix as <em>figurae Christi</em>. The Pelican’s self-wounding to feed its young, and the Phoenix’s death and resurrection from its own ashes, became the most resonant Rubedo symbols in both Christian iconography and alchemical illustration. The standard modern English translation is Michael Curley’s.</p>
+            <p class="bib-entry__annotation">The bestiary invites its reader to pray with the stories told of animals. Compare its pelican with the phoenix in <a href="https://www.clerus.org/bibliaclerusonline/en/dqb.htm"><em>1 Clement</em> 25</a>.</p>
           </li>
 
         </ul>
@@ -323,7 +340,7 @@
             <p class="bib-entry__author">C.G. Jung (1875–1961)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Psychology and Alchemy</span>
-              <span class="bib-entry__date">1944 · Collected Works, Vol. 12 · Trans. R.F.C. Hull, Princeton UP</span>
+              <span class="bib-entry__date"><a href="https://www.routledge.com/Psychology-and-Alchemy/Jung/p/book/9780415034524">Collected Works 12 · publisher’s record</a></span>
             </div>
             <p class="bib-entry__annotation">Jung’s first systematic treatment of alchemical symbolism in relation to the psychology of the unconscious. Using a series of dreams from an anonymous patient, he demonstrates the structural parallels between medieval alchemical imagery and the spontaneous products of the deep unconscious. The stone, the king, the hermaphrodite, the <em>filius philosophorum</em> — all are shown to be symbols of the Self undergoing transformation. The most accessible of Jung’s major alchemical works and the necessary starting point.</p>
           </li>
@@ -335,7 +352,7 @@
               <span class="bib-entry__title">Mysterium Coniunctionis</span>
               <span class="bib-entry__date">1963 · Collected Works, Vol. 14 · Trans. R.F.C. Hull, Princeton UP</span>
             </div>
-            <p class="bib-entry__annotation">Jung’s magnum opus on alchemy and the summit of his life’s work, begun in his late seventies and completed after a serious illness. The fullest treatment of the <em>coniunctio</em> as the supreme symbol of psychological and metaphysical wholeness: the sacred marriage of Sol and Luna, Rex and Regina, conscious and unconscious. Dense and demanding, but inexhaustible for the patient reader who comes to it after the earlier works and the primary alchemical texts.</p>
+            <p class="bib-entry__annotation">A sustained meditation on the union of opposites. Read the encounter of Sol and Luna alongside the woodcuts of the <em>Rosarium Philosophorum</em>.</p>
           </li>
 
           <li class="bib-entry bib-entry--key">
@@ -343,7 +360,7 @@
             <p class="bib-entry__author">C.G. Jung</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Memories, Dreams, Reflections</span>
-              <span class="bib-entry__date">1962 · Ed. Aniela Jaffé · Trans. Richard &amp; Clara Winston, Pantheon</span>
+              <span class="bib-entry__date">Recorded and edited by Aniela Jaffé · English translation by Richard and Clara Winston</span>
             </div>
             <p class="bib-entry__annotation">Jung’s autobiographical reflections, dictated in his final years, provide the most accessible entry-point into his thought and the most revealing account of the spiritual and psychological journeys that shaped his alchemical work. His account of his 1944 near-death experience and the visions of the coniunctio he received are among the most remarkable passages in the literature of psychological autobiography. Read this before the technical volumes.</p>
           </li>
@@ -353,7 +370,7 @@
             <p class="bib-entry__author">Victor White OP (1902–1960)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">God and the Unconscious</span>
-              <span class="bib-entry__date">1952 · Harvill Press · Foreword by C.G. Jung</span>
+              <span class="bib-entry__date"><a href="https://www.routledge.com/The-Jung-White-Letters/Jung-White-Lammers-Cunningham-Stein/p/book/9781583911945">Companion reading · The Jung–White Letters</a></span>
             </div>
             <p class="bib-entry__annotation">The most sustained and theologically rigorous attempt to show where Jungian depth psychology and Christian theology can genuinely collaborate — and where the line of incompatibility must be drawn. White’s distinction between the psychological God-image and the metaphysical reality of God remains the model for any subsequent engagement. The companion volume of correspondence — <em>The Jung–White Letters</em>, ed. Lammers &amp; Cunningham (Routledge, 2007) — is essential for understanding the productive and ultimately tragic arc of their relationship.</p>
           </li>
@@ -380,7 +397,7 @@
             <p class="bib-entry__author">C.G. Jung</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Aion: Researches into the Phenomenology of the Self</span>
-              <span class="bib-entry__date">1951 · Collected Works, Vol. 9ii · Princeton UP</span>
+              <span class="bib-entry__date"><a href="https://www.routledge.com/Aion-Researches-Into-the-Phenomenology-of-the-Self/Jung/p/book/9781032602646">Collected Works 9ii · publisher’s contents</a></span>
             </div>
           </li>
 
@@ -401,7 +418,7 @@
             <p class="bib-entry__author">Lyndy Abraham</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">A Dictionary of Alchemical Imagery</span>
-              <span class="bib-entry__date">1998 · Cambridge University Press</span>
+              <span class="bib-entry__date"><a href="https://assets.cambridge.org/97805210/00000/frontmatter/9780521000000_frontmatter.pdf#page=1">Cambridge University Press · front matter</a></span>
             </div>
             <p class="bib-entry__annotation">The indispensable reference work for alchemical iconography. Comprehensive, scholarly, and beautifully organised — covering the major symbols, operations, substances, and figures of the Western alchemical tradition with extensive citation of primary sources in Latin and English. Every serious student of alchemy should keep this to hand when reading the primary texts. There is no comparable work.</p>
           </li>
@@ -411,7 +428,7 @@
             <p class="bib-entry__author">Lawrence Principe</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">The Secrets of Alchemy</span>
-              <span class="bib-entry__date">2013 · University of Chicago Press</span>
+              <span class="bib-entry__date"><a href="https://press.uchicago.edu/ucp/books/book/chicago/S/bo12335123.html">University of Chicago Press · catalogue</a></span>
             </div>
             <p class="bib-entry__annotation">A revisionist history by a practising chemist-historian, arguing that the alchemists were more serious as experimental scientists than is often assumed, and that much of their symbolic language encodes genuine laboratory procedures. Essential for the historical-chemical context and a necessary counterweight to purely symbolic readings. Principe’s scepticism about the spiritual dimension requires a balancing theological reading, but his scholarship is impeccable and his account of the tradition’s development is unrivalled.</p>
           </li>
@@ -431,14 +448,14 @@
               <span class="bib-entry__title">Les débuts de l’imagerie alchimique (XIVe–XVe siècles)</span>
               <span class="bib-entry__date">1982 · Le Sycomore, Paris</span>
             </div>
-            <p class="bib-entry__annotation">The leading French scholar of early medieval alchemical imagery. Obrist’s meticulous analysis of manuscript traditions establishes that the Christian transformation of alchemical symbolism was not a late accretion but a constitutive feature of the tradition from its earliest European forms. In French, but indispensable for the advanced student of medieval alchemical iconography.</p>
+            <p class="bib-entry__annotation">A study of late medieval alchemical imagery. Compare the manuscripts with the printed woodcuts of the following century.</p>
           </li>
 
           <li class="bib-entry">
             <p class="bib-entry__author">Titus Burckhardt</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Alchemy: Science of the Cosmos, Science of the Soul</span>
-              <span class="bib-entry__date">1960 · Trans. William Stoddart, Stuart &amp; Watkins</span>
+              <span class="bib-entry__date">Translated by William Stoddart</span>
             </div>
           </li>
 
@@ -459,7 +476,7 @@
             <p class="bib-entry__author">Dante Alighieri (1265–1321)</p>
             <div class="bib-entry__meta">
               <span class="bib-entry__title">Paradiso</span>
-              <span class="bib-entry__date">c. 1320 · Trans. Robin Kirkpatrick, Penguin Classics</span>
+              <span class="bib-entry__date"><a href="https://dante.princeton.edu/cgi-bin/dante/DispPoemByTitle.pl?LINE=28-39&amp;SECT=IV&amp;TITLE=Par">Princeton Dante Project · Paradiso IV.28–39</a></span>
             </div>
             <p class="bib-entry__annotation">Dante’s third canticle is the supreme Christian imaginative treatment of the soul’s ascent through the seven planetary spheres to the beatific vision — constituting what amounts to a Christian alchemical cosmology in verse. Each planetary heaven corresponds to a different virtue and a different quality of light. Cantos I–III (Moon/Silver, the lunar Albedo) and XXII–XXXIII (the ascent beyond the fixed stars to the Empyrean Rubedo) are especially rich for the alchemical reader. Kirkpatrick’s facing-text Penguin edition is the best for the non-specialist.</p>
           </li>
@@ -499,7 +516,7 @@
               <span class="bib-entry__title">Lilith; Phantastes</span>
               <span class="bib-entry__date">1895; 1858 · Various editions</span>
             </div>
-            <p class="bib-entry__annotation">MacDonald’s fantasy novels — which Lewis called his “master” — are among the most sustained literary enactments of the alchemical journey in English. <em>Lilith</em> in particular traces a full Nigredo-to-Albedo arc through dream, death, and resurrection in a manner that reads as though MacDonald had absorbed the Rosarium Philosophorum through the pores.</p>
+            <p class="bib-entry__annotation">Read these two fantasies alongside the themes of exile, the loosening of desire and the long road home.</p>
           </li>
 
         </ul>
@@ -523,6 +540,7 @@
     </div>
   </section>
 
+  </main>
   <footer class="footer" role="contentinfo">
     <div class="container">
       <p class="footer__text">
@@ -533,5 +551,9 @@
   </footer>
 
   <script src="../js/main.js"></script>
+  <script src="../js/diagrams.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/reader.js"></script>
+  <script src="../js/offline.js"></script>
 </body>
 </html>

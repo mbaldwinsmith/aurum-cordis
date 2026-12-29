@@ -4,7 +4,7 @@
   --xref-surface: #0e0e1a;
   --xref-card:    #131322;
   --xref-border:  rgba(130, 110, 200, 0.18);
-  --xref-accent:  #7a6abf;
+  --xref-accent:  #b6a6f4;
   --xref-gold:    var(--color-gold);
 }
 
@@ -66,7 +66,7 @@ body { background: var(--xref-bg); }
   border-radius: var(--radius-sm);
   color: var(--color-text-muted);
   font-family: var(--font-label);
-  font-size: 0.62rem;
+  font-size: var(--text-xs);
   letter-spacing: 0.15em;
   text-transform: uppercase;
   padding: var(--space-2) var(--space-3);
@@ -90,7 +90,7 @@ body { background: var(--xref-bg); }
 }
 .filter-label {
   font-family: var(--font-label);
-  font-size: 0.65rem;
+  font-size: var(--text-xs);
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--xref-accent);
@@ -119,7 +119,7 @@ body { background: var(--xref-bg); }
   border-radius: var(--radius-sm);
   color: var(--color-text-muted);
   font-family: var(--font-label);
-  font-size: 0.65rem;
+  font-size: var(--text-xs);
   letter-spacing: 0.15em;
   text-transform: uppercase;
   padding: var(--space-2) var(--space-4);
@@ -159,7 +159,7 @@ body { background: var(--xref-bg); }
   align-items: center;
   gap: var(--space-2);
   font-family: var(--font-label);
-  font-size: 0.62rem;
+  font-size: var(--text-xs);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--color-text-muted);
@@ -227,7 +227,7 @@ body { background: var(--xref-bg); }
   display: inline-block;
   margin-top: var(--space-2);
   font-family: var(--font-label);
-  font-size: 0.6rem;
+  font-size: var(--text-xs);
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--entry-accent, var(--xref-accent));
@@ -239,7 +239,7 @@ body { background: var(--xref-bg); }
 
 .entry-col__label {
   font-family: var(--font-label);
-  font-size: 0.6rem;
+  font-size: var(--text-xs);
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: color-mix(in srgb, var(--color-text-light) 82%, #a1a8c4 18%);
@@ -257,7 +257,7 @@ body { background: var(--xref-bg); }
 }
 .tag-list li {
   font-family: var(--font-body);
-  font-size: 0.78rem;
+  font-size: var(--text-xs);
   color: var(--color-text-light);
   line-height: 1.4;
 }
@@ -276,7 +276,7 @@ body { background: var(--xref-bg); }
 }
 .scripture-ref {
   font-family: var(--font-label);
-  font-size: 0.72rem;
+  font-size: var(--text-xs);
   letter-spacing: 0.06em;
   color: color-mix(in srgb, var(--xref-gold) 88%, #fff 12%);
   opacity: 1;
@@ -289,7 +289,7 @@ body { background: var(--xref-bg); }
 }
 .entry-link-btn {
   font-family: var(--font-label);
-  font-size: 0.6rem;
+  font-size: var(--text-xs);
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: color-mix(in srgb, var(--color-text-light) 86%, #9fa8c4 14%);
@@ -309,9 +309,9 @@ body { background: var(--xref-bg); }
 .cat-foundational { --entry-accent: #c9a227; }
 .cat-elements     { --entry-accent: #4a9870; }
 .cat-tria         { --entry-accent: #8b5c20; }
-.cat-stages       { --entry-accent: #7a6abf; }
-.cat-operations   { --entry-accent: #4a6880; }
-.cat-metals       { --entry-accent: #9a7840; }
+.cat-stages       { --entry-accent: #b6a6f4; }
+.cat-operations   { --entry-accent: #8db0ce; }
+.cat-metals       { --entry-accent: #d2a86d; }
 
 /* Empty state */
 .empty-state {
@@ -375,3 +375,7 @@ mark {
   background: var(--xref-surface);
   border-top-color: var(--xref-border);
 }
+
+.xref-hero { min-height: auto; padding: calc(var(--nav-height) + 40px) 16px 40px; }
+.xref-hero__desc { font-size: var(--text-sm); }
+.filter-input::placeholder { opacity: 1; }
